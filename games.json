@@ -1,0 +1,12 @@
+[
+  {"id":"prince-of-persia-the-lost-crown","name":"Prince of Persia: The Lost Crown","year":2024,"status":"impressions","subtitles":"ua","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLU_j-pKRjWf49Rgb-ybp8ld5Fw8SJzTs5","note":"демонстраційний запис"},
+  {"id":"alan-wake-2","name":"Alan Wake 2","year":2023,"status":"completed","subtitles":"ua","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU","note":"демонстраційні мови — треба уточнити"},
+  {"id":"baldurs-gate-3","name":"Baldur’s Gate 3","year":2023,"status":"unfinished","subtitles":"ua","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLU_j-pKRjWf77R0deJ_Q_go8nYZZFY76M","note":"демонстраційний запис"},
+  {"id":"the-last-of-us-archive","name":"The Last of Us — архівне проходження","year":2019,"status":"completed","subtitles":"ru","voice":"ru","playlistUrl":"https://www.youtube.com/playlist?list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP","note":"демонстраційні мови — треба уточнити"},
+  {"id":"the-stanley-parable-ultra-deluxe","name":"The Stanley Parable: Ultra Deluxe","year":2022,"status":"completed","subtitles":"ua","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLU_j-pKRjWf5n_eLniRFoDICsZ4KXY7Lj","note":"демонстраційний запис"},
+  {"id":"grand-theft-auto-v-ua","name":"Grand Theft Auto V — українське проходження","year":2021,"status":"completed","subtitles":"ua","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ki1x0Ctd9E27nxN0tA0NT","note":"демонстраційний запис"},
+  {"id":"silent-hill-2-remake","name":"Silent Hill 2 Remake","year":null,"status":"planned-completed","subtitles":"ua","voice":"en","playlistUrl":""},
+  {"id":"death-stranding-2","name":"Death Stranding 2","year":null,"status":"planned-impressions","subtitles":"en","voice":"en","playlistUrl":""},
+  {"id":"red-dead-redemption-2","name":"Red Dead Redemption 2","year":2018,"status":"completed","subtitles":"ru","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLo0GuC5uNXl-M5prSt3SrOtXEy47AYBM1","note":"демонстраційні мови — треба уточнити"},
+  {"id":"soma","name":"SOMA","year":2016,"status":"completed","subtitles":"ru","voice":"en","playlistUrl":"https://www.youtube.com/playlist?list=PLo0GuC5uNXl_vytixDDS1Ojf-N0VkjP59","note":"демонстраційні мови — треба уточнити"}
+]
