@@ -117,7 +117,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl84zQK0Xip3KK62MEkrciit",
-    "note": ""
+    "note": "",
+    "archived": true
   },
   {
     "id": "alien-isolation-2014-e3ae786c",
@@ -127,7 +128,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU",
-    "note": "Запис у збірному плейлисті жахастиків; окремий плейлист не підтверджено. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Запис у збірному плейлисті жахастиків; окремий плейлист не підтверджено. Окремий плейлист не підтверджено; посилання на відео.",
+    "archived": true
   },
   {
     "id": "alien-isolation-2024-ce521061",
@@ -1377,7 +1379,8 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8_plVatNGhlBHOjC7U-clx",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена.",
+    "archived": true
   },
   {
     "id": "fight-life-vanguard-c8cff13a",
@@ -1667,7 +1670,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl92VHu8ioC3dtQkgo_8PXDa",
-    "note": "Статус проходження потребує уточнення."
+    "note": "Статус проходження потребує уточнення.",
+    "archived": true
   },
   {
     "id": "grand-theft-auto-v-6d10a2ab",
@@ -3797,7 +3801,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_CfTiajSxN9dXpKp48KwAY",
-    "note": "Статус проходження потребує уточнення."
+    "note": "Статус проходження потребує уточнення.",
+    "archived": true
   },
   {
     "id": "sheep-dog-n-wolf-414b3ab6",
@@ -4487,7 +4492,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP",
-    "note": ""
+    "note": "",
+    "archived": true
   },
   {
     "id": "the-long-dark-f8673aa0",
@@ -4747,7 +4753,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=Z_sej-8TZPs",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Окремий плейлист не підтверджено; посилання на відео.",
+    "archived": true
   },
   {
     "id": "the-witness-7bb6d51e",
