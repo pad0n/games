@@ -117,7 +117,7 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU"
+    "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU",
     "archived": true
   },  
   {
@@ -3769,7 +3769,7 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=4Tk6DDW78-s",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
-	"archived: true
+	"archived": true
   },
   {
     "id": "sheep-dog-n-wolf-12976713",
