@@ -3,21 +3,19 @@
     "id": "140-00db0130",
     "name": "140",
     "year": 2013,
-    "status": "completed",
-    "subtitles": "none",
+    "status": "unfinished",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_dPGpgEbuV3vodJb8esVwH",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_dPGpgEbuV3vodJb8esVwH"
   },
   {
     "id": "a-hat-in-time-151fd56f",
     "name": "A Hat in Time",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=A1KL-gRY7Vw",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=A1KL-gRY7Vw"
   },
   {
     "id": "a-plague-tale-innocence-418557ea",
@@ -33,41 +31,19 @@
     "id": "abzu-18c3c641",
     "name": "ABZÛ",
     "year": 2018,
-    "status": "unfinished",
-    "subtitles": "ru",
+    "status": "completed",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IfmtLEOfT8NZuOVBEfV6b",
-    "note": "Статус проходження потребує уточнення."
-  },
-  {
-    "id": "agony-085f200d",
-    "name": "Agony",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=3psK2Qo3Qt4",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
-    "id": "akinator-3551ca0a",
-    "name": "Akinator",
-    "year": 2015,
-    "status": "impressions",
-    "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=Z4fc7wuYgmg",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IfmtLEOfT8NZuOVBEfV6b"
   },
   {
     "id": "alan-wake-b9d564f7",
     "name": "Alan Wake",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-"
   },
   {
     "id": "alan-wake-2-92eec689",
@@ -76,8 +52,7 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
-    "note": ""
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU"
   },
   {
     "id": "alan-wake-2-the-final-draft-new-game-77c62fc1",
