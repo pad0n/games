@@ -59,10 +59,9 @@
     "name": "Alan Wake 2: The Final Draft",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5vtbu7w4IPMdWLsEUZ5u9Y",
-    "note": "Мова субтитрів не встановлена. Окремий режим New Game+ з альтернативними сценами.",
     "parent": "alan-wake-2-92eec689",
     "dlc": true,
     "shortName": "The Final Draft"
@@ -72,10 +71,9 @@
     "name": "Alan Wake 2: Night Springs",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=Wla0NpqdMrg&list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
-    "note": "Мова субтитрів не встановлена.",
     "parent": "alan-wake-2-92eec689",
     "dlc": true,
     "shortName": "Night Springs"
@@ -85,10 +83,9 @@
     "name": "Alan Wake 2: The Lake House",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=7Y1KF4MhRew&list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
-    "note": "Мова субтитрів не встановлена.",
     "parent": "alan-wake-2-92eec689",
     "dlc": true,
     "shortName": "The Lake House"
@@ -101,8 +98,17 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl84zQK0Xip3KK62MEkrciit",
-    "note": "",
+    "note": "Старе перше проходження, тепер архівне",
     "archived": true
+  },
+  {
+    "id": "alien-isolation-2024-ce521061",
+    "name": "Alien: Isolation",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7ljVozJzDx8Lo2qx3UVOj9"
   },
   {
     "id": "alien-isolation-2014-e3ae786c",
@@ -111,49 +117,38 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU",
-    "note": "Запис у збірному плейлисті жахастиків; окремий плейлист не підтверджено. Окремий плейлист не підтверджено; посилання на відео.",
+    "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU"
     "archived": true
-  },
-  {
-    "id": "alien-isolation-2024-ce521061",
-    "name": "Alien: Isolation",
-    "year": 2024,
-    "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7ljVozJzDx8Lo2qx3UVOj9",
-    "note": "Мова субтитрів не встановлена."
-  },
+  },  
   {
     "id": "alone-in-the-dark-2e79074e",
     "name": "Alone in the Dark",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ESUC6AjZCQTbvMwOSrZE6",
-    "note": "Мова субтитрів не встановлена."
+    "note": "Останній стрім вже був з українізатором, якого не було на релізі"
   },
   {
     "id": "american-mcgees-alice-2018-cbecc0f5",
-    "name": "American McGee’s Alice",
+    "name": "American McGee’s Alice (ретромарафон 2018)",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=-Q-WUrZuGZI",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=15769",
+    "note": "Гра була на огляді в рамках 24 годинного ретромарафону"
   },
   {
     "id": "amnesia-the-bunker-98bf2ca0",
     "name": "Amnesia: The Bunker",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6VTO_Y46PerEjekqf5_oAA",
-    "note": "Мова субтитрів не встановлена."
+    "note":  "Останній стрім вже був з українізатором, якого не було на релізі"
   },
   {
     "id": "among-the-sleep-bdf2165f",
@@ -169,21 +164,20 @@
     "id": "among-us-00b2a233",
     "name": "Among Us",
     "year": 2020,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6jwap9OWpLp-2jLnF_uEyo",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6jwap9OWpLp-2jLnF_uEyo"
   },
   {
     "id": "anima-keeper-6892aad5",
     "name": "ANIMA KEEPER (демо)",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=4yneD8xHhso",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://youtu.be/4yneD8xHhso?t=6834",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "anno-1800-beta-ef608854",
@@ -192,28 +186,26 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=hJCM9N-nwEc",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=hJCM9N-nwEc"
   },
   {
     "id": "antventor-9733f3fa",
     "name": "Antventor",
     "year": 2018,
     "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MuOhOJYw6JjtMcqFThcKG",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "note": "Українська гра без озвучки. Писало далі буде, але ніколи так і не було"
   },
   {
     "id": "archaica-the-path-of-light-e7f79831",
     "name": "Archaica: The Path of Light",
     "year": 2017,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=42vgTbfzgJ0",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=42vgTbfzgJ0"
   },
   {
     "id": "aris-arcanum-bc3d1b3b",
@@ -223,7 +215,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=iUtlGtOgifY",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "arise-a-simple-story-f18ca398",
@@ -356,16 +348,6 @@
     "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
   },
   {
-    "id": "awita-journey-of-hope-46ec4441",
-    "name": "Awita: Journey of Hope (демо)",
-    "year": 2023,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=6zUNT2hmzYE",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
     "id": "baba-is-you-636b7e58",
     "name": "Baba Is You",
     "year": 2021,
@@ -383,7 +365,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=jfVuQgR9YJI",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "balan-wonderworld-2695b22f",
@@ -623,7 +605,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=jfVuQgR9YJI",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "chained-echoes-406a4b24",
@@ -869,7 +851,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=2JOQ1m6UgvM",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "dark-souls-2-cc4933da",
@@ -999,7 +981,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=g-ff_oejRX8",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "demons-souls-cb6d9325",
@@ -1380,7 +1362,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=4yneD8xHhso",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "finding-paradise-fa99d1a8",
@@ -1440,7 +1422,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=jfVuQgR9YJI",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "fortnite-b4ef5157",
@@ -1639,8 +1621,7 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=JMgggXn6kHI",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=JMgggXn6kHI"
   },
   {
     "id": "gothic-playable-teaser-12cea08d",
@@ -1811,7 +1792,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=l8c4AcLvMZg",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "hanna-must-run-23051db7",
@@ -2031,7 +2012,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=6zUNT2hmzYE",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "hogwarts-legacy-72e646ca",
@@ -2051,7 +2032,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "horizon-forbidden-west-9e46bffa",
@@ -2104,7 +2085,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=g-ff_oejRX8",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "icube-c013121a",
@@ -2877,7 +2858,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=g-ff_oejRX8",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "mortal-kombat-x-b51367ed",
@@ -3017,7 +2998,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=2JOQ1m6UgvM",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "observer-a5e42ac8",
@@ -3197,7 +3178,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "portal-acd42ebf",
@@ -3357,7 +3338,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=ZLwuFpu9gkM",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "quake-iii-arena-2018-5c67acbb",
@@ -3787,7 +3768,8 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=4Tk6DDW78-s",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+	"archived: true
   },
   {
     "id": "sheep-dog-n-wolf-12976713",
@@ -4048,7 +4030,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=l8c4AcLvMZg",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "spider-man-2018-b655fbcf",
@@ -4812,7 +4794,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=l8c4AcLvMZg",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "through-the-woods-15a3bd28",
@@ -4892,7 +4874,7 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
-    "note": "Спільний стрім Indie Cup; окремий запис цієї гри не підтверджено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note":"Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "twenty-second-history-from-underground-kharkiv-5f97311a",
@@ -5332,13 +5314,12 @@
   },
   {
     "id": "alan-wake-s-american-nightmare-4e15ff1a",
-    "name": "Alan Wake’s American Nightmare",
+    "name": "Alan Wake American Nightmare",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=3Bya8Xym5xA&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-",
-    "note": "Мова субтитрів не встановлена. Два останні відео в плейлисті Alan Wake."
+    "playlistUrl": "https://www.youtube.com/watch?v=3Bya8Xym5xA&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-"
   },
   {
     "id": "metro-exodus-the-two-colonels-9c21fa2e",
@@ -5700,15 +5681,5 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr",
     "note": "Мова субтитрів не встановлена."
-  },
-  {
-    "id": "reanimal-341b556e",
-    "name": "REANIMAL (демо)",
-    "year": 2025,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=vzZQcuusIP0&list=PLU_j-pKRjWf6p1twxVxaE4sRgpszi4uiH&t=7797s",
-    "note": "Мова субтитрів не встановлена. Демоверсія після фіналу Little Nightmares III."
   }
 ]
