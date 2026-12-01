@@ -196,7 +196,7 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MuOhOJYw6JjtMcqFThcKG",
-    "note": "Українська гра без озвучки. Писало далі буде, але ніколи так і не було"
+    "note": "Писало далі буде, але ніколи так і не було.Українська гра без озвучки."
   },
   {
     "id": "archaica-the-path-of-light-e7f79831",
@@ -340,7 +340,7 @@
     "year": 2025,
     "status": "unfinished",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4grf182HEZdCOO1bjL5IIx",
 	"note": "Українська гра без озвучки"
   },
@@ -538,7 +538,7 @@
     "year": 2023,
     "status": "completed",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-kAqrFErMNq6yoS8j1TQl",
     "note": "Українська гра без озвучки"
   },
@@ -1102,9 +1102,9 @@
     "year": 2022,
     "status": "impressions",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=ruPJeKB-n8A",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки."
   },
   {
     "id": "euro-truck-simulator-2-505c5609",
@@ -1241,7 +1241,7 @@
     "year": 2022,
     "status": "impressions",
     "subtitles": "en",
-    "voice": "en",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=f6UombZuuUc",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
   },
@@ -1251,7 +1251,7 @@
     "year": 2024,
     "status": "completed",
     "subtitles": "ua",
-    "voice": "en",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA",
     "note": "В грі немає озвучки."
   },
@@ -1261,9 +1261,8 @@
     "year": 2013,
     "status": "unfinished",
     "subtitles": "en",
-    "voice": "en",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8_plVatNGhlBHOjC7U-clx",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена.",
     "archived": true
   },
   {
@@ -1272,7 +1271,7 @@
     "year": 2024,
     "status": "impressions",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://youtu.be/4yneD8xHhso?t=922",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
   },
@@ -1329,7 +1328,7 @@
     "year": 2024,
     "status": "impressions",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=4497",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. Гра без озвучки"
   },
@@ -1348,7 +1347,7 @@
     "year": 2018,
     "status": "impressions",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=VvjlS_-xN4c",
     "note": "Українська гра, без озвучки"
   },
@@ -1535,70 +1534,65 @@
     "name": "Grand Theft Auto VI",
     "year": 2026,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLHxdsc08yhtc",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLHxdsc08yhtc"
   },
   {
     "id": "grand-theft-auto-san-andreas-2018-f29f77db",
     "name": "Grand Theft Auto: San Andreas",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=23109",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
   },
   {
     "id": "gray-dawn-b83156f8",
     "name": "Gray Dawn",
     "year": 2022,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5tmoQoveDiCbeSp-Z-uVET",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5tmoQoveDiCbeSp-Z-uVET"
   },
   {
     "id": "great-hopes-city-8ab6e1eb",
-    "name": "Great Hopes City",
+    "name": "Great Hopes City (демо)",
     "year": 2023,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=s3FPf069o5U",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
   },
   {
     "id": "greetings-c0d21c27",
     "name": "Greetings",
     "year": 2017,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=5WPG48KzpsI",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=5WPG48KzpsI"
   },
   {
     "id": "grow-home-7c615809",
     "name": "Grow Home",
     "year": 2015,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88AIObI3_t0ywoMmzXLtrR",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88AIObI3_t0ywoMmzXLtrR"
   },
   {
     "id": "grow-up-27b753c8",
     "name": "Grow Up",
     "year": 2016,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_PMfNSqlmXRQTxEK60Nzi5",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_PMfNSqlmXRQTxEK60Nzi5"
   },
   {
     "id": "guardians-of-the-galaxy-the-telltale-series-614ab207",
@@ -1615,10 +1609,10 @@
     "name": "Gym Simulator",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=UbPZAHj03Ck",
-    "note": "Спільний стрім кількох ігор; мову і факт завершення окремої гри не встановлено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=5353",
+    "note": "Стрім перегляду кількох ігор"
   },
   {
     "id": "half-life-bd3f7f6f",
@@ -1635,10 +1629,10 @@
     "name": "Half-Life 2",
     "year": 2020,
     "status": "completed",
-    "subtitles": "ru",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
-    "note": ""
+    "note": "Перша серія без українізатора, від другої і до кінця - з ним"
   },
   {
     "id": "half-life-alyx-2020-71fef7da",
@@ -1648,7 +1642,8 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4snChIJOqwnIROonHGB-s9",
-    "note": ""
+    "note": "Старе перше проходження, до виходу української локалізації",
+	"archived": true
   },
   {
     "id": "half-life-alyx-2026-e6200923",
@@ -1657,78 +1652,73 @@
     "status": "unfinished",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4RH9796IblCQxQ29MxK2oD",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4RH9796IblCQxQ29MxK2oD"
   },
   {
     "id": "hanako-s-flower-shop-51fbc62c",
     "name": "Hanako’s Flower Shop (демо)",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=l8c4AcLvMZg",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=14117",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
     "id": "hanna-must-run-23051db7",
     "name": "Hanna Must Run",
     "year": 2022,
-    "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5WV2jTQ7r1959uuXrHxil5",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5WV2jTQ7r1959uuXrHxil5"
   },
   {
     "id": "happy-wheels-fe48c281",
     "name": "Happy Wheels",
     "year": 2014,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl97y687wdCqEp3NUMJOb11M",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl97y687wdCqEp3NUMJOb11M"
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-ps1-a5ae9481",
     "name": "Harry Potter and the Chamber of Secrets (PS1)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6O_XdjstPY7BNzl6PiPs4n",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6O_XdjstPY7BNzl6PiPs4n"
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-ps2-446af184",
     "name": "Harry Potter and the Chamber of Secrets (PS2)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6w-WQe-rJM0OKmlgL9o-nO",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6w-WQe-rJM0OKmlgL9o-nO"
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-923fbcd8",
     "name": "Harry Potter and the Chamber of Secrets (PC)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TtNZmVMp98ocZ5gusRsRy",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TtNZmVMp98ocZ5gusRsRy"
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-pc-2018-2fc10ac4",
     "name": "Harry Potter and the Philosopher’s Stone (PC)",
     "year": 2018,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5kh9EeMFyqaOymNfP_npt",
-    "note": "Статус проходження потребує уточнення."
+    "note": "Старе перше проходження, тепер архівне",
+    "archived": true
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-pc-2025-3e038b1f",
@@ -1748,57 +1738,53 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5uk-Q_0CWP2UgB6nhlOUF3",
-    "note": ""
+    "note": "Старе перше проходження, тепер архівне",
+    "archived": true
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-ps1-2025-7a546fdd",
     "name": "Harry Potter and the Philosopher’s Stone (PS1)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aVH1nEt0zS1nEvRZQNBmW",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aVH1nEt0zS1nEvRZQNBmW"
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-ps2-7df22c0a",
     "name": "Harry Potter and the Philosopher’s Stone (PS2)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41HXw4tm1dnkBFgexWM5fJ",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41HXw4tm1dnkBFgexWM5fJ"
   },
   {
     "id": "harry-potter-and-the-prisoner-of-azkaban-ps2-aa4cfd81",
     "name": "Harry Potter and the Prisoner of Azkaban (PS2)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7tmLarbidskgAIg_TK87JA",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7tmLarbidskgAIg_TK87JA"
   },
   {
     "id": "harry-potter-and-the-prisoner-of-azkaban-9ca80ba6",
     "name": "Harry Potter and the Prisoner of Azkaban (PC)",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uTVEBTM0x5SkRqo1xSBA8",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uTVEBTM0x5SkRqo1xSBA8"
   },
   {
     "id": "hazy-mind-72501d0c",
     "name": "Hazy Mind",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4AyrGPzkV6bGdhiIIZxa_t",
-    "note": "Мова субтитрів не встановлена."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4AyrGPzkV6bGdhiIIZxa_t"
   },
   {
     "id": "heat-guardian-6b519b1f",
@@ -1958,9 +1944,9 @@
     "name": "I Want to Believe (демо)",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=g-ff_oejRX8",
+    "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=3390",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -2731,9 +2717,9 @@
     "name": "Missi (демо)",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=g-ff_oejRX8",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=1728",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -2901,10 +2887,10 @@
     "name": "One Hour One Life",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=UbPZAHj03Ck",
-    "note": "Спільний стрім кількох ігор; мову і факт завершення окремої гри не встановлено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=15995",
+    "note": "Стрім перегляду кількох ігор"
   },
   {
     "id": "ori-and-the-blind-forest-ee489486",
@@ -3722,21 +3708,21 @@
     "id": "silent-hill-544e294d",
     "name": "Silent Hill",
     "year": 2020,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EYSk4GmsS8m1J4kdsTdpq",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EYSk4GmsS8m1J4kdsTdpq"
   },
   {
     "id": "silent-hill-2018-76c84b50",
-    "name": "Silent Hill (спільний стрім 2018)",
+    "name": "Silent Hill",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=UbPZAHj03Ck",
-    "note": "Спільний стрім кількох ігор; мову і факт завершення окремої гри не встановлено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=11159",
+    "note": "Стрім перегляду кількох ігор",
+    "archived": true
   },
   {
     "id": "silent-hill-2-47aa2235",
@@ -3903,9 +3889,9 @@
     "name": "Space Me Out (демо)",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=l8c4AcLvMZg",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=1200",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -4637,10 +4623,10 @@
     "name": "Thief Simulator",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=UbPZAHj03Ck",
-    "note": "Спільний стрім кількох ігор; мову і факт завершення окремої гри не встановлено. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=7224",
+    "note": "Стрім перегляду кількох ігор"
   },
   {
     "id": "this-war-of-mine-2015-2bf3fb34",
@@ -4667,9 +4653,9 @@
     "name": "Through the Nightmares (демо)",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=l8c4AcLvMZg",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=3214",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -5386,8 +5372,7 @@
     "playlistUrl": "https://www.youtube.com/watch?v=TqTjBU-2DwM&list=PLU_j-pKRjWf5FzvCw1qQw7PGnCc2jvzLR",
     "parent": "life-is-strange-before-the-storm-7098ed53",
     "dlc": true,
-    "shortName": "Farewell",
-    "note": "Бонусний епізод; факт завершення потребує уточнення."
+    "shortName": "Farewell"
   },
   {
     "id": "ghost-of-tsushima-iki-island-59d5f662",
@@ -5395,7 +5380,7 @@
     "year": 2021,
     "status": "impressions",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "jp",
     "playlistUrl": "https://www.youtube.com/watch?v=JZHjWexAsjk&list=PLU_j-pKRjWf7OKMHRW_n1MoPd5QxRfnV6",
     "parent": "ghost-of-tsushima-9d5bbef1",
     "dlc": true,
@@ -5458,13 +5443,12 @@
     "name": "S.T.A.L.K.E.R. 2: Stories Untold",
     "year": 2025,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=lZfYF8BRcDA&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
     "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
-    "extra": "update",
-    "shortName": "Stories Untold",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "dlc": true,
+    "shortName": "Stories Untold"
   },
   {
     "id": "the-sinking-city-2-the-holloway-manor-7c178f41",
@@ -5501,7 +5485,6 @@
     "parent": "astro-bot-7bbf20cc",
     "extra": "update",
     "shortName": "Winter Wonder",
-    "note": "Новорічні та хардкорні рівні в одному відео."
   },
   {
     "id": "astro-bot-vicious-void-galaxy-25e8c273",
@@ -5531,29 +5514,27 @@
     "id": "half-life-2-episode-one-ee70dd6d",
     "name": "Half-Life 2: Episode One",
     "year": 2020,
-    "status": "impressions",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=8rF-CFp0vSM&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
-    "note": "Мова субтитрів не встановлена. Окремий епізод у спільному плейлисті. Факт завершення потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/watch?v=8rF-CFp0vSM&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n"
   },
   {
     "id": "half-life-2-episode-two-d5607af7",
     "name": "Half-Life 2: Episode Two",
     "year": 2020,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=EaRFEoYvOEc&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/watch?v=EaRFEoYvOEc&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n"
   },
   {
     "id": "kingdom-come-deliverance-ii-20c8720e",
     "name": "Kingdom Come: Deliverance II",
     "year": 2025,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "cz",
     "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr",
     "note": "Мова субтитрів не встановлена."
   }
