@@ -194,7 +194,7 @@
     "year": 2018,
     "status": "unfinished",
     "subtitles": "ua",
-    "voice": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MuOhOJYw6JjtMcqFThcKG",
     "note": "Українська гра без озвучки. Писало далі буде, але ніколи так і не було"
   },
@@ -1502,7 +1502,7 @@
     "name": "Gothic Playable Teaser",
     "year": 2019,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=EScYe_8rm8U",
     "note": "Перший тизер ремейка",
@@ -1517,7 +1517,7 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl92VHu8ioC3dtQkgo_8PXDa",
-    "note": "Статус проходження потребує уточнення.",
+    "note": "Перша спроба пройти гру, архів",
     "archived": true
   },
   {
@@ -1528,7 +1528,7 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ki1x0Ctd9E27nxN0tA0NT",
-    "note": "Статус проходження потребує уточнення."
+    "note": "Трохи погравши, вирішив закинути, не моє"
   },
   {
     "id": "grand-theft-auto-vi-c54c1b15",
@@ -5520,13 +5520,12 @@
     "name": "Sherlock Holmes Chapter One: DLC (справа на цвинтарі)",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=PsIC5As4i5k&list=PLU_j-pKRjWf5GxSZ54Fi7cYowARWbmCZe",
     "parent": "sherlock-holmes-chapter-one-3289b112",
     "dlc": true,
-    "shortName": "Справа на цвинтарі",
-    "note": "Мова субтитрів не встановлена. Ймовірно Mycroft’s Pride; точна назва DLC потребує перевірки."
+    "shortName": "Mycroft’s Pride"
   },
   {
     "id": "half-life-2-episode-one-ee70dd6d",
