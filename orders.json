@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "vampire-the-masquerade-bloodlines",
+    "name": "Vampire: The Masquerade – Bloodlines",
+    "releaseYear": 2004,
+    "requestedBy": "не пам'ятаю",
+    "format": "single-stream"
+  },
+  {
+    "id": "beat-saber",
+    "name": "Beat Saber",
+    "releaseYear": 2018,
+    "requestedBy": "EasySugar",
+    "format": "single-stream"
+  },
+  {
+    "id": "secret-agent-wizard-boy",
+    "name": "Secret Agent Wizard Boy and the International Crime Syndicate",
+    "releaseYear": 2025,
+    "requestedBy": "EasySugar",
+    "format": "completed"
+  },
+  {
+    "id": "need-for-speed-the-run",
+    "name": "Need for Speed: The Run",
+    "releaseYear": 2011,
+    "requestedBy": "Роман Гук",
+    "format": "single-stream"
+  },
+  {
+    "id": "lamb",
+    "name": "Cult of the Lamb",
+    "releaseYear": 2022,
+    "requestedBy": "RippS",
+    "format": "completed"
+  }
+]
