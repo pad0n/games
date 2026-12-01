@@ -911,39 +911,36 @@
     "name": "Death Stranding 2: On the Beach",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-L9TNIfLrp_M_NJdUaWZL",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-L9TNIfLrp_M_NJdUaWZL"
   },
   {
     "id": "deaths-door-57630c4e",
     "name": "Death’s Door",
     "year": 2021,
-    "status": "unfinished",
+    "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7-Lu1CGBL5riU7NfUmcehr",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7-Lu1CGBL5riU7NfUmcehr"
   },
   {
     "id": "deep-rock-galactic-25d353d7",
     "name": "Deep Rock Galactic",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "ru",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=8BP53Z7XW0o",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=8BP53Z7XW0o"
   },
   {
     "id": "delusion-out-of-space-6a24bf24",
     "name": "Delusion Out of Space (демо)",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=g-ff_oejRX8",
+    "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=7630",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -960,21 +957,10 @@
     "id": "detention-b5b2da85",
     "name": "Detention",
     "year": 2018,
-    "status": "unfinished",
-    "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gGdohV4i2oj_GgHUl4BAx",
-    "note": "Статус проходження потребує уточнення."
-  },
-  {
-    "id": "detroit-become-human-42207fe5",
-    "name": "Detroit: Become Human",
-    "year": 2019,
     "status": "completed",
-    "subtitles": "ru",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5_qehoKAsRnnSrJWMeLR7",
-    "note": "Проходження Лєри."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gGdohV4i2oj_GgHUl4BAx"
   },
   {
     "id": "detroit-become-human-d3ab4661",
@@ -982,7 +968,7 @@
     "year": 2019,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-D464oPGsn7OnS49Tp8tL8",
     "note": ""
   },
@@ -1001,10 +987,9 @@
     "name": "Diablo IV",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TFh4Cq0kXtJ4eIuYmYxXq",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TFh4Cq0kXtJ4eIuYmYxXq"
   },
   {
     "id": "dishonored-2-909bb955",
@@ -1012,19 +997,17 @@
     "year": 2016,
     "status": "unfinished",
     "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9LXR7ArOapSc3NIO1oT6GL",
-    "note": "Статус проходження потребує уточнення."
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9LXR7ArOapSc3NIO1oT6GL"
   },
   {
     "id": "dispatch-996840ff",
     "name": "DISPATCH",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf66VpOveXNBG9tnLsW_ugZY",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf66VpOveXNBG9tnLsW_ugZY"
   },
   {
     "id": "dmc-devil-may-cry-2013-10172a7f",
@@ -1033,8 +1016,7 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=ymk_yZ2IA1Q",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=ymk_yZ2IA1Q"
   },
   {
     "id": "doki-doki-literature-club-8840af79",
@@ -1052,7 +1034,7 @@
     "year": 2016,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_xa4HHTMIBdfrMxq9b3kfY",
     "note": ""
   },
@@ -1062,7 +1044,7 @@
     "year": 2020,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
     "note": ""
   },
@@ -1070,51 +1052,39 @@
     "id": "doom-the-dark-ages-673752b6",
     "name": "DOOM: The Dark Ages",
     "year": 2025,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4f9Wyf5Yn57AkhsfNpnOFM",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
-  },
-  {
-    "id": "dota-2-78160576",
-    "name": "Dota 2",
-    "year": 2013,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8Dz-epH7mpq_l_Nk2IxyoG",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4f9Wyf5Yn57AkhsfNpnOFM"
   },
   {
     "id": "dragons-dogma-2-d90c3033",
     "name": "Dragon’s Dogma 2",
     "year": 2024,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf512I8AYO4isocz5CHM1b8H",
-    "note": "Мова субтитрів не встановлена."
+	 "note": "Українізатор з'явився на 3му стрімі"
   },
   {
     "id": "dread-fields-0fbd6f94",
     "name": "Dread Fields",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLIStm45pKdsY",
-    "note": "Мова субтитрів не встановлена."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLIStm45pKdsY"
   },
   {
     "id": "dying-light-992bbab5",
     "name": "Dying Light",
     "year": 2015,
-    "status": "completed",
+    "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IjJuW3DbSrDsHtgPYR7Ts",
-    "note": ""
+    "note": "Остання серія не записалась через технічні неполадки, а сейвів вже не було"
   },
   {
     "id": "dying-light-2-a29618f1",
@@ -1122,69 +1092,60 @@
     "year": 2022,
     "status": "unfinished",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5ZW_LuPzlejdFWuyd1-V4u",
-    "note": "Статус проходження потребує уточнення."
+    "note": "Проходження перервалось повномашстабним вторгненням"
   },
   {
     "id": "erra-exordium-10b53618",
-    "name": "Erra: Exordium",
+    "name": "Erra: Exordium (демо)",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=ruPJeKB-n8A",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
   },
   {
     "id": "euro-truck-simulator-2-505c5609",
     "name": "Euro Truck Simulator 2",
     "year": 2019,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uhnIK38QrQYkXdG1cuuWx",
-    "note": "Статус проходження потребує уточнення."
+    "note": "Розмовні стріми подорожі Українською мапою"
   },
   {
     "id": "f-e-a-r-d47d00ab",
     "name": "F.E.A.R.",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ru",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_KzscReKsqc7Al-cvBk0k",
-    "note": "Мова субтитрів не встановлена."
-  },
-  {
-    "id": "f-e-a-r-2018-3ba3a6ff",
-    "name": "F.E.A.R.",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=26WMT0mCYgA",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Враження в межах 24-годинного ретромарафону 2018"
   },
   {
     "id": "fable-2018-d9d33408",
     "name": "Fable",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=26WMT0mCYgA",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=238",
+    "note": "Враження в межах 24-годинного ретромарафону 2018"
   },
   {
     "id": "fahrenheit-indigo-prophecy-2018-5ac96e21",
     "name": "Fahrenheit: Indigo Prophecy",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ru",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5oXKwyC_ApA-tes4jT6cMZ",
-    "note": "Мова субтитрів не встановлена."
+    "note": "Враження в межах 24-годинного ретромарафону 2018",
+	"archived": true
   },
   {
     "id": "fahrenheit-indigo-prophecy-2019-7087bc78",
@@ -1192,29 +1153,18 @@
     "year": 2018,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-EA-xGNPt1FSEjX0Of6tfD",
     "note": ""
-  },
-  {
-    "id": "fahrenheit-indigo-prophecy-2018-e3206931",
-    "name": "Fahrenheit: Indigo Prophecy",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=-Q-WUrZuGZI",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
   },
   {
     "id": "fall-guys-3c001d3c",
     "name": "Fall Guys",
     "year": 2020,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BFm5MphVkuIBST6q-_Cna",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BFm5MphVkuIBST6q-_Cna"
   },
   {
     "id": "fallout-4-f095ce11",
@@ -1224,7 +1174,7 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-TOZuy1pvyag4TsDPY8oOF",
-    "note": "Статус проходження потребує уточнення."
+    "note": "В якийсь момент зрозумів, що гра зовсім не така як попередні і дропнув"
   },
   {
     "id": "far-cry-3-defe7a39",
@@ -1232,7 +1182,7 @@
     "year": 2012,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_YL5cGimCr8M3v1V6Khq5y",
     "note": ""
   },
@@ -1242,7 +1192,7 @@
     "year": 2018,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8FLJ-MqTnvT85zfhnSGICa",
     "note": ""
   },
@@ -1250,7 +1200,7 @@
     "id": "far-cry-6-dfb403ff",
     "name": "Far Cry 6",
     "year": 2021,
-    "status": "unfinished",
+    "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5SRTao6rMlsQmEuVCOSrSV",
@@ -1262,9 +1212,8 @@
     "year": 2019,
     "status": "impressions",
     "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=GKKSUuWn_HY",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=GKKSUuWn_HY"
   },
   {
     "id": "far-cry-primal-d1ec06a7",
@@ -1291,27 +1240,27 @@
     "name": "Farlanders",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=f6UombZuuUc",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
   },
   {
     "id": "fez-ec254480",
     "name": "FEZ",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA",
-    "note": "Мова субтитрів не встановлена."
+    "note": "В грі немає озвучки."
   },
   {
     "id": "fez-7c022bbe",
     "name": "FEZ",
     "year": 2013,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8_plVatNGhlBHOjC7U-clx",
     "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена.",
@@ -1322,20 +1271,19 @@
     "name": "Fight Life: Vanguard (демо)",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=4yneD8xHhso",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://youtu.be/4yneD8xHhso?t=922",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
   },
   {
     "id": "finding-paradise-fa99d1a8",
     "name": "Finding Paradise",
     "year": 2018,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_uTw1uEIiisDesHY4ORaPd",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_uTw1uEIiisDesHY4ORaPd"
   },
   {
     "id": "firewatch-96b34fa9",
@@ -1352,60 +1300,57 @@
     "name": "Five Nights at Freddy’s",
     "year": 2015,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-scalsCSJyYkilFdciSCpL",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-scalsCSJyYkilFdciSCpL"
   },
   {
     "id": "five-nights-at-freddys-2-c003be52",
     "name": "Five Nights at Freddy’s 2",
     "year": 2015,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8V-C2dD3rOGcAU_JDMg0OA",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8V-C2dD3rOGcAU_JDMg0OA"
   },
   {
     "id": "flappy-padon-05a0a761",
     "name": "Flappy Padon",
     "year": 2014,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=NwS_IJ_qsDE",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Комедійна гра про мене"
   },
   {
     "id": "floralis-84d42fec",
     "name": "FLORALIS (демо)",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=jfVuQgR9YJI",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=4497",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. Гра без озвучки"
   },
   {
     "id": "fortnite-b4ef5157",
     "name": "Fortnite",
     "year": 2018,
-    "status": "unfinished",
+    "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=sIpxPg-B_bE",
-    "note": "Статус проходження потребує уточнення. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=sIpxPg-B_bE"
   },
   {
     "id": "foxtail-c7e12970",
     "name": "FoxTail",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=VvjlS_-xN4c",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Українська гра, без озвучки"
   },
   {
     "id": "fran-bow-6b3ba3fc",
@@ -1422,10 +1367,9 @@
     "name": "Freedom Planet",
     "year": 2013,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=FC7caVvkmyY",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=FC7caVvkmyY"
   },
   {
     "id": "frostpunk-c3238d97",
@@ -1442,10 +1386,9 @@
     "name": "Frostpunk 2",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=nDWapPbgGbo",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=nDWapPbgGbo"
   },
   {
     "id": "game-of-thrones-telltale-game-series-fc5decf9",
@@ -1458,54 +1401,22 @@
     "note": ""
   },
   {
-    "id": "gartic-phone-7dc1ebee",
-    "name": "Gartic Phone",
-    "year": 2021,
-    "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=rI909G9N9g0",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
-    "id": "gartic-show-c2b4fc6d",
-    "name": "Gartic Show",
-    "year": 2022,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=OQmTVcAabJE",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
     "id": "geoguessr-2014-4b44ce7b",
     "name": "GeoGuessr",
     "year": 2014,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=0qpoybcSdLg",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
-    "id": "geoguessr-2019-2cbb60fd",
-    "name": "GeoGuessr",
-    "year": 2019,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=ArLRY8qaI60",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLNxKCG_Gg43k"
   },
   {
     "id": "get-even-f7e63158",
     "name": "GET EVEN",
     "year": 2020,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=zOcB-nyaH7Q",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=zOcB-nyaH7Q"
   },
   {
     "id": "ghost-of-tsushima-9d5bbef1",
@@ -1513,7 +1424,7 @@
     "year": 2020,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "jp",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7OKMHRW_n1MoPd5QxRfnV6",
     "note": ""
   },
@@ -1522,20 +1433,18 @@
     "name": "Ghost of Yōtei",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf79Nc-HwPJNF9lOoPLDMM_v",
-    "note": "Мова субтитрів не встановлена."
+    "subtitles": "en",
+    "voice": "jp",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf79Nc-HwPJNF9lOoPLDMM_v"
   },
   {
     "id": "goat-simulator-9c448368",
     "name": "Goat Simulator",
     "year": 2020,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=2tJ3uOFxJMM",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=2tJ3uOFxJMM"
   },
   {
     "id": "god-of-war-2018-42e1f76d",
@@ -1543,7 +1452,7 @@
     "year": 2018,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_EypqhZwS96OipQC6jUmNv",
     "note": ""
   },
@@ -1552,10 +1461,9 @@
     "name": "God of War Ragnarök",
     "year": 2022,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ped21heWUCd0TJr7_CMu0",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ped21heWUCd0TJr7_CMu0"
   },
   {
     "id": "gothic-2014-389f3845",
@@ -1563,19 +1471,19 @@
     "year": 2013,
     "status": "unfinished",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_43lY-EA7PyH5yCTfyJFba",
-    "note": "Статус проходження потребує уточнення. Попередня назва запису: Gothic (2013–2014)."
+    "note": "Після оновлення ноутбука злетіли сейви",
+	"archived": true
   },
   {
     "id": "gothic-2021-0af1605b",
     "name": "Gothic",
     "year": 2021,
-    "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_M2PPEkivM3AHiY4Ux8E4",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена. Попередня назва запису: Gothic (2021)."
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "de",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_M2PPEkivM3AHiY4Ux8E4"
   },
   {
     "id": "gothic-1-remake-023e173b",
@@ -1584,7 +1492,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=JMgggXn6kHI"
+    "playlistUrl": "https://www.youtube.com/watch?v=JMgggXn6kHI",
+	"note": "Перші пару хв ремейка",
+	"parent": "gothic-2021-0af1605b",
+    "extra": "update"
   },
   {
     "id": "gothic-playable-teaser-12cea08d",
@@ -1594,7 +1505,9 @@
     "subtitles": "none",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=EScYe_8rm8U",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Перший тизер ремейка",
+	"parent": "gothic-2021-0af1605b",
+    "extra": "update"
   },
   {
     "id": "grand-theft-auto-v-b17d8d94",
