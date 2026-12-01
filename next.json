@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "007 First Light",
+    "status": "planned-completed"
+  },
+  {
+    "id": 2,
+    "name": "The Blood of Dawnwalker",
+    "status": "planned-impressions"
+  },
+  {
+    "id": 3,
+    "name": "Mixtape",
+    "status": "planned-completed"
+  }
+]
