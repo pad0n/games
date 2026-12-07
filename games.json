@@ -2954,10 +2954,9 @@
     "name": "Planet of Lana II: Children of the Leaf",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Y78q0Lrt6R9ejSCr5__6M",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Y78q0Lrt6R9ejSCr5__6M"
   },
   {
     "id": "plastomorphosis-a7be3db2",
@@ -3044,10 +3043,9 @@
     "name": "PRAGMATA",
     "year": 2026,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4pN5OxjvWoeu5ZvZuCmmo7",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4pN5OxjvWoeu5ZvZuCmmo7"
   },
   {
     "id": "prey-4f751ea9",
@@ -3144,10 +3142,9 @@
     "name": "Quantum Break",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mIv7lFXe2A1ALw10sb_Cd",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mIv7lFXe2A1ALw10sb_Cd"
   },
   {
     "id": "rage-2-bc371511",
@@ -3194,10 +3191,9 @@
     "name": "REANIMAL",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70L9dOfVjHXLsZWvbeRXeN",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70L9dOfVjHXLsZWvbeRXeN"
   },
   {
     "id": "red-alert-2-b00988df",
@@ -3776,20 +3772,20 @@
     "name": "Sonic Adventure DX",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf46wJy3RhwM45Vd-jt__upU",
-    "note": "Мова субтитрів не встановлена."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf46wJy3RhwM45Vd-jt__upU"
   },
   {
     "id": "sonic-adventure-dx-2018-b3648d5f",
     "name": "Sonic Adventure DX",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=-Q-WUrZuGZI",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=5048",
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+	 "archived": true
   },
   {
     "id": "south-park-the-stick-of-truth-5ee3582d",
@@ -5054,20 +5050,18 @@
     "name": "Harry Potter and the Goblet of Fire",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4PaNghlPrSzPhXmPym-gNL",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4PaNghlPrSzPhXmPym-gNL"
   },
   {
     "id": "harry-potter-and-the-order-of-the-phoenix-4240059e",
     "name": "Harry Potter and the Order of the Phoenix",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5i61bWGMT-fDywTJUSnfx5",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5i61bWGMT-fDywTJUSnfx5"
   },
   {
     "id": "freddi-fish-91e3c073",
