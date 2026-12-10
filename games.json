@@ -2974,6 +2974,5411 @@
     "note": "Складні кооп головоломки з підписниками",
 	"parent": "portal-2-coop",
     "dlc": true,
+    "shortName": "Кастомні кооп мапи"
+  },
+  {
+    "id": "portal-2-coop",
+    "name": "Portal 2 (кооператив)",
+    "year": 2012,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8R_Xkzwf2nXlN2E9qmgacC"
+  },
+  {
+    "id": "portal-2-minecraft-map-2e74ea2f",
+    "name": "Portal 2 – Minecraft Map",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_Qk-L5jOOTAC0vJcXeanPx",
+	"note": "Неофіційний мод",
+	"parent": "portal-2-coop",
+    "dlc": true,
+    "shortName": "Minecraft Map"
+  },
+  {
+    "id": "portal-revolution-73b7a9ab",
+    "name": "Portal: Revolution",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7J0NZTid-05A8N7025s-T1",
+    "note": "Неофіційний мод з сюжетом",
+	"parent": "portal-2-coop",
+    "dlc": true,
+    "shortName": "Portal: Revolution"
+  },
+  {
+    "id": "portal-stories-mel-2c7b8002",
+    "name": "Portal Stories: Mel",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7KdJg6dzN_UQRn0lJMMBDE",
+    "note": "Неофіційний мод з сюжетом",
+	"parent": "portal-2-coop",
+    "dlc": true,
+    "shortName": "Portal Stories: Mel"
+  },
+  {
+    "id": "portal-stories-vr-996b6d19",
+    "name": "Portal Stories: VR",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/o-xrlK1AQ5o?t=2392",
+    "note": "Неофіційний мод з сюжетом",
+	"parent": "portal-2-coop",
+    "dlc": true,
+    "shortName": "Portal Stories: VR"
+  },
+  {
+    "id": "pragmata-33ff47eb",
+    "name": "PRAGMATA",
+    "year": 2026,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4pN5OxjvWoeu5ZvZuCmmo7",
+	"note": "На другому стрімі вже був українізатор"
+  },
+  {
+    "id": "prey-4f751ea9",
+    "name": "Prey",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9wa1MrmFJA0RcDRRo_NhXu",
+    "note": ""
+  },
+  {
+    "id": "prince-of-persia-the-lost-crown-61c5fd25",
+    "name": "Prince of Persia: The Lost Crown",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf49Rgb-ybp8ld5Fw8SJzTs5"
+  },
+  {
+    "id": "prince-of-persia-the-sands-of-time-2018-5b05d2e3",
+    "name": "Prince of Persia: The Sands of Time",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=20325",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "prince-of-persia-warrior-within-2018-d438bf66",
+    "name": "Prince of Persia: Warrior Within",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=24600",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "pubg-battlegrounds-c864603d",
+    "name": "PUBG: BATTLEGROUNDS",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9BgYciR7njhpfCQyNCY0HH"
+  },
+  {
+    "id": "puss-2688180c",
+    "name": "PUSS!",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=QrnlN5BsUkA"
+  },
+  {
+    "id": "puzzles-for-clef",
+    "name": "Puzzles for Clef",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf68vTxaouH73IBf5vWjX6An",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "puzzles-for-clef-5d9bdec1",
+    "name": "Puzzles for Clef (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=ZLwuFpu9gkM",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+	"archived":true
+  },
+  {
+    "id": "quake-iii-arena-2018-5c67acbb",
+    "name": "Quake III Arena",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=17477",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "quantum-break-61756a59",
+    "name": "Quantum Break",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mIv7lFXe2A1ALw10sb_Cd"
+  },
+  {
+    "id": "rage-2-bc371511",
+    "name": "RAGE 2",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=Kd5EF9gY5cs"
+  },
+  {
+    "id": "ratchet-clank-2016-87952fa9",
+    "name": "Ratchet & Clank (2016)",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MZzlL4qR_T9X5nUIhOMvz",
+    "note": ""
+  },
+  {
+    "id": "ratchet-clank-rift-apart-d36d1944",
+    "name": "Ratchet & Clank: Rift Apart",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6eRY0kK-IAkCmkdX5hCvyq"
+  },
+  {
+    "id": "ravenlok-b4d9964e",
+    "name": "Ravenlok",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7sK_LfkMEqgf22opBgqgCl"
+  },
+  {
+    "id": "reanimal-08624b3c",
+    "name": "REANIMAL",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70L9dOfVjHXLsZWvbeRXeN"
+  },
+  {
+    "id": "red-alert-2-b00988df",
+    "name": "Command & Conquer: Red Alert 2",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "completed",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EkDOMIO8-HRyPyt0R_gKm",
+    "note": "Брав участь в озвученні цієї гри"
+  },
+  {
+    "id": "red-dead-online-d5eb99a7",
+    "name": "Red Dead Online",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=GGlfSeVAbTQ"
+  },
+  {
+    "id": "red-dead-redemption-1c8ad0b4",
+    "name": "Red Dead Redemption",
+    "year": 2019,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bpmWfs4f4jfDbthZ4JDqU"
+  },
+  {
+    "id": "red-dead-redemption-2-d6f504f6",
+    "name": "Red Dead Redemption 2",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-M5prSt3SrOtXEy47AYBM1",
+    "note": ""
+  },
+  {
+    "id": "remember-me-7316079b",
+    "name": "Remember Me",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=5LyYsj9MzwM"
+  },
+  {
+    "id": "resident-evil-2-remake-971fb5fd",
+    "name": "Resident Evil 2 (2019)",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-qfqoWzM3r_qEDS-Walak2",
+    "note": ""
+  },
+  {
+    "id": "resident-evil-3-remake-52bdd0ac",
+    "name": "Resident Evil 3 (2020)",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5HL2cfmZQvLPFxrCOW45ri"
+  },
+  {
+    "id": "resident-evil-4-remake-b941ee5a",
+    "name": "Resident Evil 4 (2023)",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Gw4JavV9cSsLPQsSCXMkj"
+  },
+  {
+    "id": "resident-evil-7-04b1e55a",
+    "name": "Resident Evil 7 biohazard",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-pZLETZPZuMSMgWwMUjfrO",
+    "note": ""
+  },
+  {
+    "id": "resident-evil-requiem-18de5184",
+    "name": "Resident Evil Requiem",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5S0UumQ_XlaEBWpjxE0QGx",
+    "note": "Українізатор з другої серії"
+  },
+  {
+    "id": "resident-evil-village-5f9d4395",
+    "name": "Resident Evil Village",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5FfoWiAmXFcYWLFwLb90Lm"
+  },
+  {
+    "id": "rick-and-morty-virtual-rick-ality-803af719",
+    "name": "Rick and Morty: Virtual Rick-ality",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/watch?v=m8w6JkDUz2U",
+    "note": "Ми з акторами озвучки переозвучили гру поверх стріму"
+  },
+  {
+    "id": "rime-6dc29594",
+    "name": "RiME",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41IJo7hYaCxu1RoD0ymMk9",
+    "note": "В рамках ШБТ турніру по спідранах."
+  },
+  {
+    "id": "rise-of-the-tomb-raider-6d115e03",
+    "name": "Rise of the Tomb Raider",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-D5G2-wIUNs0_4ITFhtmB4",
+    "note": ""
+  },
+  {
+    "id": "road-96-ad3a2b6d",
+    "name": "Road 96",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gfUGMoyfBa__tZBeU_K2L",
+    "note": ""
+  },
+  {
+    "id": "road-96-mile-0-d4fee35b",
+    "name": "Road 96: Mile 0",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5nBYldD0NwQYTHKwnaOSWh"
+  },
+  {
+    "id": "rocket-arena-dea7c7f2",
+    "name": "Rocket Arena",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=Iby9NfgHl1A"
+  },
+  {
+    "id": "s-t-a-l-k-e-r-shadow-of-chernobyl-02da972f",
+    "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_FyD8Dguj8YQ7DHh9QV-4G"
+  },
+  {
+    "id": "s-t-a-l-k-e-r-clear-sky-34b9a195",
+    "name": "S.T.A.L.K.E.R.: Clear Sky",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_6NjuzH9yLwDk0SfWx732W"
+  },
+  {
+    "id": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
+    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj"
+  },
+  {
+    "id": "s-t-a-l-k-e-r-3d7c4c62",
+    "name": "S.T.A.L.K.E.R.: Call of Pripyat",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-c5juURJ18eozdA_72FyWM"
+  },
+  {
+    "id": "sackboy-a-big-adventure-f484040a",
+    "name": "Sackboy: A Big Adventure",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5I6E0a_MzH-MrayrZZYHQN"
+  },
+  {
+    "id": "saints-row-the-third-98576307",
+    "name": "Saints Row: The Third (кооператив)",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-d6IBlaUj7U7CUTTGi9d42",
+    "note": ""
+  },
+  {
+    "id": "sally-face-5ad7a380",
+    "name": "Sally Face",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-GpdSrubYtKYf316CXtJg_"
+  },
+  {
+    "id": "savant-ascent-cbcecbb0",
+    "name": "Savant: Ascent",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=50upqDWkbEA"
+  },
+  {
+    "id": "sayonara-wild-hearts-808d3042",
+    "name": "Sayonara Wild Hearts",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hHOIizS4XJ8jneAxUVdqN"
+  },
+  {
+    "id": "scorn-60f5f06f",
+    "name": "Scorn",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_RMDiurL55xufSw6SaJxm"
+  },
+  {
+    "id": "scp-087-a5b866e2",
+    "name": "SCP-087",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=Cu04SlF5bek"
+  },
+  {
+    "id": "scribblenauts-unlimited-9161ad60",
+    "name": "Scribblenauts Unlimited",
+    "year": 2015,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8fe9QGu52hzcbCovFEaMdP"
+  },
+  {
+    "id": "serious-sam-hd-the-first-encounter-cfda3fb0",
+    "name": "Serious Sam HD: The First Encounter",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=jUBDcQpwwp8",
+	"note": "Стрім з підписниками"
+  },
+  {
+    "id": "shadow-of-the-tomb-raider-82a0beee",
+    "name": "Shadow of the Tomb Raider",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-4mAOyrkhcln8R1ggTUPv"
+  },
+  {
+    "id": "shakedown-hawaii-bb7e8815",
+    "name": "Shakedown: Hawaii",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-w3dXPT3hlQypBGfiUDdvh"
+  },
+  {
+    "id": "shapik-the-moon-quest-9d5ef7a3",
+    "name": "Shapik: The Moon Quest",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6n3QIq8vaZxgRwrG3QlsX4",
+	"note": "Українська гра без тексту"
+  },
+  {
+    "id": "shapik-the-quest-05d11694",
+    "name": "Shapik: The Quest",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5kDeyVHFwHQHEvYML9hwzf",
+    "note": "Українська гра без тексту"
+  },
+  {
+    "id": "shapik-the-quest-c46630ee",
+    "name": "Shapik: The Quest (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=4Tk6DDW78-s",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+	"archived": true
+  },
+  {
+    "id": "sheep-dog-n-wolf-12976713",
+    "name": "Sheep, Dog ’n’ Wolf",
+    "year": 2013,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_CfTiajSxN9dXpKp48KwAY",
+    "note": "Перша спроба пройти гру - тепер архів",
+    "archived": true
+  },
+  {
+    "id": "sheep-dog-n-wolf-414b3ab6",
+    "name": "Sheep, Dog ’n’ Wolf",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6D_TKoIxMFPg-aUMB_ZVZy",
+    "note": ""
+  },
+  {
+    "id": "sherlock-holmes-chapter-one-3289b112",
+    "name": "Sherlock Holmes Chapter One",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5GxSZ54Fi7cYowARWbmCZe"
+  },
+  {
+    "id": "sherlock-holmes-crimes-punishments-9cd90d3f",
+    "name": "Sherlock Holmes: Crimes & Punishments",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4qQFYmYyFfMlRHXPs6hKpX"
+  },
+  {
+    "id": "sherlock-holmes-the-awakened-2023-f1bcc0b3",
+    "name": "Sherlock Holmes: The Awakened (2023)",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6DX7xidtVEH0fXqZUxkozp",
+    "note": ""
+  },
+  {
+    "id": "sherlock-holmes-the-devils-daughter-75a62ecd",
+    "name": "Sherlock Holmes: The Devil’s Daughter",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf44x8AqGpQeqTB3RHmRD3Fz"
+  },
+  {
+    "id": "shrek-2-2018-2c429ba5",
+    "name": "Shrek 2",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=1610",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "silent-hill-544e294d",
+    "name": "Silent Hill",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EYSk4GmsS8m1J4kdsTdpq"
+  },
+  {
+    "id": "silent-hill-2018-76c84b50",
+    "name": "Silent Hill",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=11159",
+    "note": "Стрім перегляду кількох ігор",
+    "archived": true
+  },
+  {
+    "id": "silent-hill-2-47aa2235",
+    "name": "Silent Hill 2 (2001)",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5HO_YyY-mysT4y2Hn0SqgR"
+  },
+  {
+    "id": "silent-hill-2-remake-dfcfcccb",
+    "name": "Silent Hill 2 Remake (2024)",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IcNYGI2QnoxCsthv3IJqf"
+  },
+  {
+    "id": "silent-hill-3-8ab501cb",
+    "name": "Silent Hill 3",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UY942_r2gBIrH0nGtwugy"
+  },
+  {
+    "id": "silent-hill-4-30251e31",
+    "name": "Silent Hill 4: The Room",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5aucKPCbQPMYVfRVBShq7F"
+  },
+  {
+    "id": "silent-hill-f-fdae1ac3",
+    "name": "Silent Hill f",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "jp",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4d3A7O0QWPPpKH2PB-yNDK"
+  },
+  {
+    "id": "silent-hill-the-short-message-fb6223a7",
+    "name": "Silent Hill: The Short Message",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4NnTHKk-XcvySM6A5zogYo"
+  },
+  {
+    "id": "silent-hill-townfall-1317e0a6",
+    "name": "SILENT HILL: Townfall",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLac4w3S6-wxM",
+    "note": ""
+  },
+  {
+    "id": "simcity-babf50e2",
+    "name": "SimCity",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bi0BRMUGKyUZJZs5JV8NY"
+  },
+  {
+    "id": "skyrim-39ad82fe",
+    "name": "The Elder Scrolls V: Skyrim",
+    "year": 2016,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9CsAPfj52fTBcmcnnxu9q-"
+  },
+  {
+    "id": "slender-933e8203",
+    "name": "Slender",
+    "year": 2012,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9aNUeovwUYfq8ebmKmGiwr"
+  },
+  {
+    "id": "slither-io-fd2d2720",
+    "name": "Slither.io",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=2ZSfg27D7I8"
+  },
+  {
+    "id": "soma-c6188531",
+    "name": "SOMA",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_vytixDDS1Ojf-N0VkjP59"
+  },
+  {
+    "id": "sonic-adventure-dx-a2269e3a",
+    "name": "Sonic Adventure DX",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf46wJy3RhwM45Vd-jt__upU"
+  },
+  {
+    "id": "sonic-adventure-dx-2018-b3648d5f",
+    "name": "Sonic Adventure DX",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=5048",
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+	 "archived": true
+  },
+  {
+    "id": "south-park-the-stick-of-truth-5ee3582d",
+    "name": "South Park: The Stick of Truth",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl87p0EBunF9H7SH_CdTKx5T",
+    "note": ""
+  },
+  {
+    "id": "south-park-the-fractured-but-whole-45ce8b77",
+    "name": "South Park: The Fractured But Whole",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_vC79_fq12j3NhJBw7bOJj",
+    "note": ""
+  },
+  {
+    "id": "space-me-out-cfd5ea4a",
+    "name": "Space Me Out (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=1200",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "spider-man-2018-b655fbcf",
+    "name": "Spider-Man 2",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=19703",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "spider-man-homecoming-vr-experience-b67aa132",
+    "name": "Spider-Man: Homecoming — VR Experience",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=2P0N1-6WzsY"
+  },
+  {
+    "id": "split-fiction-e48bd905",
+    "name": "Split Fiction",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TZjahqMDNPk8S72nO6yYj",
+    "note": "Українізатор з 2 серії"
+  },
+  {
+    "id": "spongebob-squarepants-battle-for-bikini-bottom-93aceeaa",
+    "name": "SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6uyioJRQAnfHFwUzeTKsFT",
+    "note": ""
+  },
+  {
+    "id": "spyro-reignited-trilogy-b7d9d350",
+    "name": "Spyro Reignited Trilogy",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6cl_HK_AKrfbjQUNg_Yb-F",
+    "note": "Пройдено лише першу гру з трилогії"
+  },
+  {
+    "id": "star-wars-jedi-fallen-order-52e1687a",
+    "name": "Star Wars Jedi: Fallen Order",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8PmXWTwhi-4keiO_3Tblm_",
+    "note": ""
+  },
+  {
+    "id": "star-wars-jedi-survivor-4428f028",
+    "name": "Star Wars Jedi: Survivor",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5sXh_tpCl379guMW0SQJoB"
+  },
+  {
+    "id": "star-wars-outlaws-0707374a",
+    "name": "Star Wars Outlaws",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6rXQEvuwj8Ip9W1_xaYDBb"
+  },
+  {
+    "id": "starfield-76f96781",
+    "name": "Starfield",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UOYR0v1iqRhYX0Cao_wjQ",
+    "note": "Українізатор з'явився з 2 серії"
+  },
+  {
+    "id": "stray-eb4aa038",
+    "name": "Stray",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6p9eqLYwj8fA8_0pgSLCnd"
+  },
+  {
+    "id": "streets-of-rage-003e267b",
+    "name": "Streets of Rage",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=yOhU6uWageE&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk"
+  },
+  {
+    "id": "streets-of-rage-2-3b869dcb",
+    "name": "Streets of Rage 2",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=7eif99dEGZY&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk"
+  },
+  {
+    "id": "streets-of-rage-3-f648fb39",
+    "name": "Streets of Rage 3",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=D9bBQHd8t8A&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk"
+  },
+  {
+    "id": "streets-of-rage-4-47c31f95",
+    "name": "Streets of Rage 4",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLEWNYtykb-QU"
+  },
+  {
+    "id": "suicide-guy-ff5442ce",
+    "name": "Suicide Guy",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=j4gNwplMfjw"
+  },
+  {
+    "id": "super-hostile-12-inferno-mines-pad0n-mik787-207c5a56",
+    "name": "Minecraft: Super Hostile #12 – Inferno Mines (карта)",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl__dZpbRLM0Rl8G_0duK9OR",
+	"parent": "minecraft-2016-bd636ad9",
+    "dlc": true,
+    "shortName": "Super Hostile #12 – Inferno Mines (карта)"
+  },
+  {
+    "id": "super-hostile-14-waking-up-minecraft-mik787-325e4901",
+    "name": "Minecraft: Super Hostile #14 – Waking Up (карта)",
+    "year": 2012,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PL36B0D5098B2BA717",
+	"parent": "minecraft-2016-bd636ad9",
+    "dlc": true,
+    "shortName": "Super Hostile #14 – Waking Up (карта)"
+  },
+  {
+    "id": "super-seducer-2-a60205ca",
+    "name": "Super Seducer 2",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=jDPrKT-_3Ls"
+  },
+  {
+    "id": "superfighters-deluxe-e6ea3f29",
+    "name": "Superfighters Deluxe",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=TzPerWlSh9Q",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "superhot-76aaf3d2",
+    "name": "SUPERHOT",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_v8RoV0Uzga4U8Td9UIJfV",
+    "note": ""
+  },
+  {
+    "id": "superliminal-a8780d07",
+    "name": "Superliminal",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9hwsX_4P5ul4hLrYOWB4bQ",
+    "note": ""
+  },
+  {
+    "id": "syobon-no-action-9581ed6a",
+    "name": "Syobon No Action",
+    "year": 2012,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Z7M6aLxPXiXLppOFiHb23",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "tales-from-the-borderlands-telltale-game-series-c870ec1c",
+    "name": "Tales from the Borderlands",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8xxpCbYtjzJvR8Zf3r-9m1",
+    "note": ""
+  },
+  {
+    "id": "tales-of-monkey-island-b71862a8",
+    "name": "Tales of Monkey Island",
+    "year": 2021,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Lex_euIWbOxAz2CMEiHQ8",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-awesome-adventures-of-captain-spirit-49a6a0d7",
+    "name": "The Awesome Adventures of Captain Spirit",
+    "year": 2018,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-FAu_rbU6v_TRZRZDzIVI3",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "the-beginners-guide-e70b7606",
+    "name": "The Beginner’s Guide",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-mYU_7Av8ThkZ6_9pLsAKD",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-callisto-protocol-e40912f7",
+    "name": "The Callisto Protocol",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sOIwJe7m9IWQv4Sus5ZKH",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-casting-of-frank-stone-b03186a0",
+    "name": "The Casting of Frank Stone",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4OpqVXkI0XzgkBE6AVEhC6",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-conjuring-house-804416d5",
+    "name": "The Conjuring House",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=SZZRxnHaRes",
+    "note": "Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-dark-pictures-house-of-ashes-1565df58",
+    "name": "The Dark Pictures Anthology: House of Ashes",
+    "year": 2021,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60QycxKCq3_bP9TRMLaRSN",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-dark-pictures-little-hope-c4245845",
+    "name": "The Dark Pictures Anthology: Little Hope",
+    "year": 2020,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UtqMXe4jzjbZl0JmI7bDl",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-dark-pictures-man-of-medan-e2504048",
+    "name": "The Dark Pictures Anthology: Man of Medan",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8MpjAN5Uvo4KNl1l03nb70",
+    "note": ""
+  },
+  {
+    "id": "the-dark-pictures-the-devil-in-me-15be9752",
+    "name": "The Dark Pictures Anthology: The Devil in Me",
+    "year": 2022,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5MAKciy2cLZmY8OIHrUBDM",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-elder-scrolls-iv-oblivion-remastered-a611b5bd",
+    "name": "The Elder Scrolls IV: Oblivion Remastered",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60ukdG7Vd6NeuQ3iZ8WcwW",
+    "note": ""
+  },
+  {
+    "id": "the-escapists-76fd64aa",
+    "name": "The Escapists",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=sIksmj4Fgpg",
+    "note": "Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-forest-549224f3",
+    "name": "The Forest",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=fM1eYCNAyyw",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-gardens-between-c432237c",
+    "name": "The Gardens Between",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=XYkTkENVIEQ",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-invincible-b09c073e",
+    "name": "The Invincible",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-XmVx0GveGaI25-CJl6_r",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-jackbox-party-pack-da1c510b",
+    "name": "The Jackbox Party Pack",
+    "year": 2020,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf56YiA3gbNr-ZKNxJXwiCRF",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-lab-f2cd5330",
+    "name": "The Lab",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=o-xrlK1AQ5o",
+    "note": "Спільний стрім з Portal Stories: VR. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-last-guardian-e5d44d97",
+    "name": "The Last Guardian",
+    "year": 2022,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4b9wUC6VSl2PLK1fwHp981",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-last-of-us-7b2440a4",
+    "name": "The Last of Us Part I",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ngLdM5_b20MxW2GUPeEUn",
+    "note": ""
+  },
+  {
+    "id": "the-last-of-us-2-02aafc8b",
+    "name": "The Last of Us Part II",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf76mnGAI6NMIrs9sL7kdUe7",
+    "note": ""
+  },
+  {
+    "id": "the-last-of-us-2019-160823f4",
+    "name": "The Last of Us",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP",
+    "note": "",
+    "archived": true
+  },
+  {
+    "id": "the-long-dark-f8673aa0",
+    "name": "The Long Dark",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=t96jgHOf-Xk",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-looker-4c8aaf75",
+    "name": "The Looker",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ZLLH9AO_AyFSFw7QgmJRL",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-medium-9af8f9eb",
+    "name": "The Medium",
+    "year": 2021,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7vPWo-6ryXxgLpG5czYdoY",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "the-neverhood-2018-3ffa243a",
+    "name": "The Neverhood",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=26WMT0mCYgA",
+    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-outer-worlds-a815946e",
+    "name": "The Outer Worlds",
+    "year": 2019,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-nOXaCOZwX7foNOH0y69yQ",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "the-quarry-cdc64864",
+    "name": "The Quarry",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4yQZE3B-kwu1FdDCY1aSGq",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-safe-place-7ef93989",
+    "name": "The Safe Place",
+    "year": 2023,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LB3ElkSMkjyEgnr1BizKh",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-simpsons-hit-run-df751193",
+    "name": "The Simpsons: Hit & Run",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IgJiIz_lVOW9CRa_5APDT",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-simpsons-hit-run-2018-b555a2fb",
+    "name": "The Simpsons: Hit & Run",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
+    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-sims-4-37f71c9c",
+    "name": "The Sims 4",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=cwN4Kbultbs",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-sinking-city-e467ea8c",
+    "name": "The Sinking City",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60Bpxm7aT7T62iD807RynQ",
+    "note": ""
+  },
+  {
+    "id": "the-sinking-city-2-d0a15a25",
+    "name": "The Sinking City 2",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLaOZVBtazZM4",
+    "note": ""
+  },
+  {
+    "id": "the-stanley-parable-cd3f63a9",
+    "name": "The Stanley Parable",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_ttkFxLfS9k4jIbyLiaOoY",
+    "note": ""
+  },
+  {
+    "id": "the-stanley-parable-ultra-deluxe-5ee698ac",
+    "name": "The Stanley Parable: Ultra Deluxe",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5n_eLniRFoDICsZ4KXY7Lj",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-vanishing-of-ethan-carter-dba9af4d",
+    "name": "The Vanishing of Ethan Carter",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=Up_CwIaVP1I",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-very-organized-thief-a7016cca",
+    "name": "The Very Organized Thief",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=D5ll-zKji4Y",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "the-walking-dead-400-days-402c83b7",
+    "name": "The Walking Dead: 400 Days",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=JZBmIUKl_yU&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "parent": "the-walking-dead-season-one-9c01fd64",
+    "dlc": true,
+    "shortName": "400 Days"
+  },
+  {
+    "id": "the-walking-dead-a-new-frontier-79f68397",
+    "name": "The Walking Dead: A New Frontier",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=35RmGZrqWII&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+  },
+  {
+    "id": "the-walking-dead-michonne-5121b80f",
+    "name": "The Walking Dead: Michonne",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=K35V_kiqvLc&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+  },
+  {
+    "id": "the-walking-dead-season-one-9c01fd64",
+    "name": "The Walking Dead: Season One",
+    "year": 2012,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+  },
+  {
+    "id": "the-walking-dead-season-two-ea7f1dd2",
+    "name": "The Walking Dead: Season Two",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=jn6DqpRAj6k&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-walking-dead-the-final-season-8eff225f",
+    "name": "The Walking Dead: The Final Season",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=dk9fKu2CsVA&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+  },
+  {
+    "id": "the-witcher-bb8c8013",
+    "name": "The Witcher",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9c-Bnjw_azGQ7NHVmvLRxG",
+    "note": ""
+  },
+  {
+    "id": "the-witcher-2-06fee4af",
+    "name": "The Witcher 2: Assassins of Kings",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8UtfJUmGLDiQaqGUiqF6Ac",
+    "note": ""
+  },
+  {
+    "id": "the-witcher-3-remastered-e00bcb22",
+    "name": "The Witcher 3: Wild Hunt — Remastered",
+    "year": 2026,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLNztWZaw7z3E",
+    "note": ""
+  },
+  {
+    "id": "the-witcher-3-wild-hunt-b6ca9532",
+    "name": "The Witcher 3: Wild Hunt",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=Z_sej-8TZPs",
+    "note": "Окремий плейлист не підтверджено; посилання на відео.",
+    "archived": true
+  },
+  {
+    "id": "the-witness-7bb6d51e",
+    "name": "The Witness",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6PfkxiXLcYv0geBeJzd7oh",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "the-wolf-among-us-3eff8c5c",
+    "name": "The Wolf Among Us",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-5h9w_ipr5rDN-wRZ2ZCEw",
+    "note": ""
+  },
+  {
+    "id": "thief-simulator-436648f6",
+    "name": "Thief Simulator",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=7224",
+    "note": "Стрім перегляду кількох ігор"
+  },
+  {
+    "id": "this-war-of-mine-2015-2bf3fb34",
+    "name": "This War of Mine",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=a3GRlfbHnhA",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "this-war-of-mine-2020-25ccaf4d",
+    "name": "This War of Mine",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf73z0Ku5uObCy4Cwu7-lSaH",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "through-the-nightmares-a6f3597f",
+    "name": "Through the Nightmares (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=3214",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "through-the-woods-15a3bd28",
+    "name": "Through the Woods",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf42coCR2AAyOgdcjNj7tezs",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "timeloop-sink-again-beach-c2551559",
+    "name": "Timeloop: Sink Again Beach",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6XtNAvnwGwZGbAaN_aanFR",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "to-the-moon-7d086d1b",
+    "name": "To the Moon",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9pMXb1gfKSTD2wXNdt0rGJ",
+    "note": ""
+  },
+  {
+    "id": "tomato-way-0f2f8ef9",
+    "name": "Tomato Way",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=cS_hu_B2bxQ",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "tomb-raider-2013-0718ec6c",
+    "name": "Tomb Raider (2013)",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8gdklaLWUgHCO6KZ_4fs7l",
+    "note": ""
+  },
+  {
+    "id": "tony-hawks-pro-skater-1-2-0efbc0b1",
+    "name": "Tony Hawk’s Pro Skater 1 + 2",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7PwvSGO1lJHhRWrXcJwd80",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "tukoni-forest-keepers-b7c181fe",
+    "name": "Tukoni: Forest Keepers",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLbEXQ8iXfDXs",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "twelve-oclock-785f842d",
+    "name": "Twelve o’clock (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
+    "note":"Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "twenty-second-history-from-underground-kharkiv-5f97311a",
+    "name": "Twenty-second: Stories of Underground Kharkiv",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4tFXEoXl2PXahfF7RPF47y",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "typical-nightmare-9ae0cf25",
+    "name": "Typical Nightmare",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=cNOcwyJH9cA",
+    "note": "Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "uncharted-1-drakes-fortune-1037294d",
+    "name": "Uncharted: Drake’s Fortune",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7gMRmkuMK5POsvPA6314Sr",
+    "note": ""
+  },
+  {
+    "id": "uncharted-2-among-thieves-8be0f87b",
+    "name": "Uncharted 2: Among Thieves",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4m45D3QKbbHSKqxdT20mE9",
+    "note": ""
+  },
+  {
+    "id": "uncharted-3-drakes-deception-099ddc92",
+    "name": "Uncharted 3: Drake’s Deception",
+    "year": 2020,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hyjiuDG7TXuUMTahOL0By",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "uncharted-4-a-thiefs-end-452a3f15",
+    "name": "Uncharted 4: A Thief’s End",
+    "year": 2020,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sg04MY_0gNpIbHkpfJEv8",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "uncharted-the-lost-legacy-9fc2742e",
+    "name": "Uncharted: The Lost Legacy",
+    "year": 2022,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mebB9LBflAhaCtnILHnuT",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "undertale-80aeb8ed",
+    "name": "Undertale",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-NFzRMVO2xDpho2Z-8PHM-",
+    "note": ""
+  },
+  {
+    "id": "unravel-dffff9cb",
+    "name": "Unravel",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9EK9a3T0RG8riGCcKWFcws",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "unravel-two-4aa8c7e5",
+    "name": "Unravel Two",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70AAgOUScORReOE7Bvpxlm",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "until-dawn-32eb41ae",
+    "name": "Until Dawn (2015)",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=jw6iCfk-r4s",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "until-dawn-remake-2024-02b9c80e",
+    "name": "Until Dawn (2024)",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dUYiOyxySPY-kEqHnN93H",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "untitled-goose-game-c089a1f7",
+    "name": "Untitled Goose Game",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=9cCPC7hUZuo",
+    "note": "Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "valiant-hearts-the-great-war-95bec847",
+    "name": "Valiant Hearts: The Great War",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_ImF9x9l-AHskENnM8LTVw",
+    "note": ""
+  },
+  {
+    "id": "vampire-the-masquerade-bloodlines-2-023ff767",
+    "name": "Vampire: The Masquerade – Bloodlines 2",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6yiwIIHwCFyGD1MoPjNXFT",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "vampyr-910aef2f",
+    "name": "Vampyr",
+    "year": 2022,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HMZFUPSrwi79wG-GZaG7p",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "verlet-swing-adaba018",
+    "name": "Verlet Swing",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=VE_4hdkxBgc",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "viewfinder-7c0143bb",
+    "name": "Viewfinder",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LrJlsgr1NoliVwCoG1oYG",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "virginia-eb8fb97f",
+    "name": "Virginia",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl__xsYDmaYRLs1pg7PBBsAP",
+    "note": ""
+  },
+  {
+    "id": "vrchat-14c7c47d",
+    "name": "VRChat",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=WrG21a4WwQQ",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "warcraft-3-reforged-da9c1238",
+    "name": "Warcraft III: Reforged",
+    "year": 2020,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5YmnsqaikZ0AKvWQNDPmVG",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "warcraft-iii-2018-b6b87555",
+    "name": "Warcraft III",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
+    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "watch-dogs-2-ab9687f4",
+    "name": "Watch Dogs 2",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl83tPs-g1P6tVYWLf_uO9dr",
+    "note": ""
+  },
+  {
+    "id": "way-496ccc27",
+    "name": "Way",
+    "year": 2012,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=YGxapuJpaJk",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "we-are-eva-136e90f2",
+    "name": "We Are Eva",
+    "year": 2023,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "we-were-here-224d6780",
+    "name": "We Were Here",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=zVh0oTgIC_0&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
+    "note": "У спільному плейлисті We Were Here (1,2,3). Мова субтитрів не встановлена."
+  },
+  {
+    "id": "we-were-here-forever-4-e4bb7761",
+    "name": "We Were Here Forever",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5fRRhEjwz866pQxvHuN9R_",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "we-were-here-together-a824d656",
+    "name": "We Were Here Together",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=VIWA_cz3zB8&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
+    "note": "У спільному плейлисті We Were Here (1,2,3)."
+  },
+  {
+    "id": "we-were-here-too-19717bfd",
+    "name": "We Were Here Too",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=2fsMWqkCO_A&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
+    "note": "У спільному плейлисті We Were Here (1,2,3)."
+  },
+  {
+    "id": "what-remains-of-edith-finch-d8e30988",
+    "name": "What Remains of Edith Finch",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-MZgZkszh4Obd5YDtQvyCk",
+    "note": ""
+  },
+  {
+    "id": "witch-it-eb65d18f",
+    "name": "Witch It",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=gRiyo7pn8T4",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "wolfenstein-the-new-order-063b1d70",
+    "name": "Wolfenstein: The New Order",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9-hjqfBOSIa_gSgMhHYD27",
+    "note": ""
+  },
+  {
+    "id": "world-of-warcraft-c975e511",
+    "name": "World of Warcraft",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=UcUiuAMuh9c",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "world-war-z-8bba89f4",
+    "name": "World War Z",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=aP3XI-Mgr0k",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "would-you-rather-ce4ef487",
+    "name": "Would You Rather",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=nfJ-jrky9HM",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "youtubers-life-9910a1d4",
+    "name": "Youtubers Life",
+    "year": 2016,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HxRnFFyGy2u97zPphK1wo",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "zanzarah-the-hidden-portal-2018-8eed126a",
+    "name": "Zanzarah: The Hidden Portal",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
+    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "game-655c8a14",
+    "name": "Cryostasis: Sleep of Reason",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-F5qFn_cQWbEl_KlMNO-S9",
+    "note": ""
+  },
+  {
+    "id": "harry-potter-and-the-goblet-of-fire-b9ae2bab",
+    "name": "Harry Potter and the Goblet of Fire",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4PaNghlPrSzPhXmPym-gNL"
+  },
+  {
+    "id": "harry-potter-and-the-order-of-the-phoenix-4240059e",
+    "name": "Harry Potter and the Order of the Phoenix",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5i61bWGMT-fDywTJUSnfx5"
+  },
+  {
+    "id": "freddi-fish-91e3c073",
+    "name": "Freddi Fish",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CPsg8UKZp998Qtlql8mQl",
+    "note": "Мова субтитрів не встановлена. Конкретна частина серії потребує уточнення."
+  },
+  {
+    "id": "alan-wake-the-signal-cf0812e6",
+    "name": "Alan Wake: The Signal",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=S5FpJAQ1u3E&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-",
+    "parent": "alan-wake-b9d564f7",
+    "dlc": true,
+    "shortName": "The Signal",
+	"note": "Обидва DLC пройдені в рамках одного стріму"
+  },
+  {
+    "id": "alan-wake-the-writer-df13bb16",
+    "name": "Alan Wake: The Writer",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=S5FpJAQ1u3E&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-",
+    "parent": "alan-wake-b9d564f7",
+    "dlc": true,
+    "shortName": "The Writer",
+	"note": "Обидва DLC пройдені в рамках одного стріму"
+  },
+  {
+    "id": "alan-wake-s-american-nightmare-4e15ff1a",
+    "name": "Alan Wake American Nightmare",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=3Bya8Xym5xA&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-"
+  },
+  {
+    "id": "metro-exodus-the-two-colonels-9c21fa2e",
+    "name": "Metro Exodus: The Two Colonels",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=vR57YVyEQRY&list=PLo0GuC5uNXl-xt4BXBcuMq9pkYt-iaoob",
+    "parent": "metro-exodus-dlc-6cc9f09f",
+    "dlc": true,
+    "shortName": "The Two Colonels"
+  },
+  {
+    "id": "control-the-foundation-54049562",
+    "name": "Control: The Foundation",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=UaCf5iJx9R8&list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
+    "parent": "control-74d79d40",
+    "dlc": true,
+    "shortName": "The Foundation",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "control-awe-223b1e76",
+    "name": "Control: AWE",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=oFEc4EkRXHA&list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
+    "parent": "control-74d79d40",
+    "dlc": true,
+    "shortName": "AWE",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "outlast-whistleblower-480b6cae",
+    "name": "Outlast: Whistleblower",
+    "year": 2014,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=lw4WjVpoVJE&list=PLo0GuC5uNXl8erl23fRPyQX6brxqB1SZs",
+    "parent": "outlast-9a886a24",
+    "dlc": true,
+    "shortName": "Whistleblower",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "doom-eternal-the-ancient-gods-part-one-c1efc5d2",
+    "name": "DOOM Eternal: The Ancient Gods – Part One",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=RQDvCuv0KfI&list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
+    "parent": "doom-eternal-7577aa68",
+    "dlc": true,
+    "shortName": "The Ancient Gods – Part One"
+  },
+  {
+    "id": "doom-eternal-the-ancient-gods-part-two-4241fda8",
+    "name": "DOOM Eternal: The Ancient Gods – Part Two",
+    "year": 2021,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=4jClXlwtGys&list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
+    "parent": "doom-eternal-7577aa68",
+    "dlc": true,
+    "shortName": "The Ancient Gods – Part Two",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "little-nightmares-the-depths-0d7ce195",
+    "name": "Little Nightmares: The Depths",
+    "year": 2017,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=smADgnmZkyQ&list=PLo0GuC5uNXl8uksYc5-6pja7pJ27ErGQz",
+    "parent": "little-nightmares-832358d8",
+    "dlc": true,
+    "shortName": "The Depths",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена. Secrets of the Maw, перший розділ. Інші розділи не підтверджені."
+  },
+  {
+    "id": "resident-evil-7-biohazard-banned-footage-ce5e2814",
+    "name": "Resident Evil 7 biohazard: Banned Footage",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=MYomCwVBjHA&list=PLo0GuC5uNXl-pZLETZPZuMSMgWwMUjfrO",
+    "parent": "resident-evil-7-04b1e55a",
+    "dlc": true,
+    "shortName": "Banned Footage",
+    "note": "Точний том (Vol. 1 чи Vol. 2) потребує уточнення."
+  },
+  {
+    "id": "assassin-s-creed-origins-the-hidden-ones-c09d65d0",
+    "name": "Assassin’s Creed Origins: The Hidden Ones",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=fs8ZyiTBAyQ&list=PLo0GuC5uNXl_-0BRniARzq9We6vmjcnU9",
+    "parent": "assassins-creed-origins-56f2db9e",
+    "dlc": true,
+    "shortName": "The Hidden Ones",
+    "note": "Фінальний запис є окремим відео поза основним плейлистом."
+  },
+  {
+    "id": "marvel-s-spider-man-the-heist-18a6449a",
+    "name": "Marvel’s Spider-Man: The Heist",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=OwR8qur281A&list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
+    "parent": "marvels-spider-man-9c44446a",
+    "dlc": true,
+    "shortName": "The Heist",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "marvel-s-spider-man-turf-wars-8b8a9a37",
+    "name": "Marvel’s Spider-Man: Turf Wars",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=nMqAL6KhXlo&list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
+    "parent": "marvels-spider-man-9c44446a",
+    "dlc": true,
+    "shortName": "Turf Wars",
+    "note": "Мова субтитрів не встановлена. Опис відео повторює назву The Heist; завершення Turf Wars потребує уточнення."
+  },
+  {
+    "id": "the-last-of-us-part-i-left-behind-5587a943",
+    "name": "The Last of Us Part I: Left Behind",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=Vra_9qn09l8&list=PLU_j-pKRjWf6ngLdM5_b20MxW2GUPeEUn",
+    "parent": "the-last-of-us-7b2440a4",
+    "dlc": true,
+    "shortName": "Left Behind"
+  },
+  {
+    "id": "the-last-of-us-left-behind-103aeedc",
+    "name": "The Last of Us: Left Behind",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=MLqpKq6-TvY&list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP",
+    "parent": "the-last-of-us-2019-160823f4",
+    "dlc": true,
+    "shortName": "Left Behind",
+    "archived": true,
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "layers-of-fear-inheritance-b8848618",
+    "name": "Layers of Fear: Inheritance",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=4dB9ZC1VX8M&list=PLo0GuC5uNXl_H2bhJbAQ8EaD1k6S0std0",
+    "parent": "layers-of-fear-fd248362",
+    "dlc": true,
+    "shortName": "Inheritance"
+  },
+  {
+    "id": "life-is-strange-before-the-storm-farewell-2072c106",
+    "name": "Life is Strange: Before the Storm – Farewell",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=TqTjBU-2DwM&list=PLU_j-pKRjWf5FzvCw1qQw7PGnCc2jvzLR",
+    "parent": "life-is-strange-before-the-storm-7098ed53",
+    "dlc": true,
+    "shortName": "Farewell"
+  },
+  {
+    "id": "ghost-of-tsushima-iki-island-59d5f662",
+    "name": "Ghost of Tsushima: Iki Island",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "jp",
+    "playlistUrl": "https://www.youtube.com/watch?v=JZHjWexAsjk&list=PLU_j-pKRjWf7OKMHRW_n1MoPd5QxRfnV6",
+    "parent": "ghost-of-tsushima-9d5bbef1",
+    "dlc": true,
+    "shortName": "Iki Island"
+  },
+  {
+    "id": "lake-season-s-greetings-3f61bb82",
+    "name": "Lake: Season’s Greetings",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=bq5C8uFOLFw&list=PLU_j-pKRjWf7oQUMyofnQWGCp1qy_DjsP",
+    "parent": "lake-a1505da5",
+    "dlc": true,
+    "shortName": "Season’s Greetings"
+  },
+  {
+    "id": "to-the-moon-sigmund-minisode-1-holiday-special-dda34a38",
+    "name": "To the Moon: Sigmund Minisode 1 (Holiday Special)",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=gGG-B3htak8&list=PLo0GuC5uNXl9pMXb1gfKSTD2wXNdt0rGJ",
+    "parent": "to-the-moon-7d086d1b",
+    "dlc": true,
+    "shortName": "Sigmund Minisode 1",
+    "note": "Короткий бонусний епізод; факт завершення потребує уточнення."
+  },
+  {
+    "id": "to-the-moon-sigmund-minisode-2-holiday-special-2a4931d3",
+    "name": "To the Moon: Sigmund Minisode 2 (Holiday Special)",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=-LUqnp3BncI",
+    "parent": "to-the-moon-7d086d1b",
+    "dlc": true,
+    "shortName": "Sigmund Minisode 2",
+    "note": "Короткий бонусний епізод; факт завершення потребує уточнення. Окремий плейлист не підтверджено."
+  },
+  {
+    "id": "s-t-a-l-k-e-r-2-cost-of-hope-76e30c11",
+    "name": "S.T.A.L.K.E.R. 2: Cost of Hope",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=51fYvyXgkTE&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
+    "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
+    "dlc": true,
+    "shortName": "Cost of Hope",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "s-t-a-l-k-e-r-2-stories-untold-bbc4db68",
+    "name": "S.T.A.L.K.E.R. 2: Stories Untold",
+    "year": 2025,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=lZfYF8BRcDA&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
+    "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
+    "dlc": true,
+    "shortName": "Stories Untold"
+  },
+  {
+    "id": "the-sinking-city-2-the-holloway-manor-7c178f41",
+    "name": "The Sinking City 2 – The Holloway Manor",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=qtwic4dWVAs&list=PLaOZVBtazZM4",
+    "parent": "the-sinking-city-2-d0a15a25",
+    "dlc": true,
+    "shortName": "The Holloway Manor"
+  },
+  {
+    "id": "astro-bot-speedrun-levels-5dce4d67",
+    "name": "Astro Bot: Speedrun Levels",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=vtSEZGnpwY0&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
+    "parent": "astro-bot-7bbf20cc",
+    "extra": "update",
+    "shortName": "Speedrun Levels"
+  },
+  {
+    "id": "astro-bot-winter-wonder-78cdd63b",
+    "name": "Astro Bot: Winter Wonder",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=RRrbOh6ZOMM&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
+    "parent": "astro-bot-7bbf20cc",
+    "extra": "update",
+    "shortName": "Winter Wonder"
+  },
+  {
+    "id": "astro-bot-vicious-void-galaxy-25e8c273",
+    "name": "Astro Bot: Vicious Void Galaxy",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=RRrbOh6ZOMM&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
+    "parent": "astro-bot-7bbf20cc",
+    "extra": "update",
+    "shortName": "Vicious Void Galaxy"
+  },
+  {
+    "id": "sherlock-holmes-chapter-one-dlc-7d62e99b",
+    "name": "Sherlock Holmes Chapter One: DLC (справа на цвинтарі)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=PsIC5As4i5k&list=PLU_j-pKRjWf5GxSZ54Fi7cYowARWbmCZe",
+    "parent": "sherlock-holmes-chapter-one-3289b112",
+    "dlc": true,
+    "shortName": "Mycroft’s Pride"
+  },
+  {
+    "id": "half-life-2-episode-one-ee70dd6d",
+    "name": "Half-Life 2: Episode One",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=8rF-CFp0vSM&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n"
+  },
+  {
+    "id": "half-life-2-episode-two-d5607af7",
+    "name": "Half-Life 2: Episode Two",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=EaRFEoYvOEc&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n"
+  },
+  {
+    "id": "kingdom-come-deliverance-ii-20c8720e",
+    "name": "Kingdom Come: Deliverance II",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "cz",
+    "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr",
+    "note": "Мова субтитрів не встановлена."
+  }
+]
+[
+  {
+    "id": "140-00db0130",
+    "name": "140",
+    "year": 2013,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_dPGpgEbuV3vodJb8esVwH"
+  },
+  {
+    "id": "a-hat-in-time-151fd56f",
+    "name": "A Hat in Time",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=A1KL-gRY7Vw"
+  },
+  {
+    "id": "a-plague-tale-innocence-418557ea",
+    "name": "A Plague Tale: Innocence",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_kMtO6W-oiHRXi5R969ba1",
+    "note": ""
+  },
+  {
+    "id": "abzu-18c3c641",
+    "name": "ABZÛ",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IfmtLEOfT8NZuOVBEfV6b"
+  },
+  {
+    "id": "alan-wake-b9d564f7",
+    "name": "Alan Wake",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-"
+  },
+  {
+    "id": "alan-wake-2-92eec689",
+    "name": "Alan Wake 2",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU"
+  },
+  {
+    "id": "alan-wake-2-the-final-draft-new-game-77c62fc1",
+    "name": "Alan Wake 2: The Final Draft",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5vtbu7w4IPMdWLsEUZ5u9Y",
+    "parent": "alan-wake-2-92eec689",
+    "dlc": true,
+    "shortName": "The Final Draft"
+  },
+  {
+    "id": "alan-wake-2-night-springs-ee8ca3c1",
+    "name": "Alan Wake 2: Night Springs",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=Wla0NpqdMrg&list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
+    "parent": "alan-wake-2-92eec689",
+    "dlc": true,
+    "shortName": "Night Springs"
+  },
+  {
+    "id": "alan-wake-2-the-lake-house-d550b2ed",
+    "name": "Alan Wake 2: The Lake House",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=7Y1KF4MhRew&list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
+    "parent": "alan-wake-2-92eec689",
+    "dlc": true,
+    "shortName": "The Lake House"
+  },
+  {
+    "id": "alan-wake-c85ce285",
+    "name": "Alan Wake",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl84zQK0Xip3KK62MEkrciit",
+    "note": "Старе перше проходження, тепер архівне",
+    "archived": true
+  },
+  {
+    "id": "alien-isolation-2024-ce521061",
+    "name": "Alien: Isolation",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7ljVozJzDx8Lo2qx3UVOj9"
+  },
+  {
+    "id": "alien-isolation-2014-e3ae786c",
+    "name": "Alien: Isolation",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU",
+    "archived": true
+  },  
+  {
+    "id": "alone-in-the-dark-2e79074e",
+    "name": "Alone in the Dark",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ESUC6AjZCQTbvMwOSrZE6",
+    "note": "Останній стрім вже був з українізатором, якого не було на релізі"
+  },
+  {
+    "id": "american-mcgees-alice-2018-cbecc0f5",
+    "name": "American McGee’s Alice (ретромарафон 2018)",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=15769",
+    "note": "Гра була на огляді в рамках 24 годинного ретромарафону"
+  },
+  {
+    "id": "amnesia-the-bunker-98bf2ca0",
+    "name": "Amnesia: The Bunker",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6VTO_Y46PerEjekqf5_oAA",
+    "note":  "Останній стрім вже був з українізатором, якого не було на релізі"
+  },
+  {
+    "id": "among-the-sleep-bdf2165f",
+    "name": "Among the Sleep",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-HaOc3voAvtIdlCeqRhz41",
+    "note": ""
+  },
+  {
+    "id": "among-us-00b2a233",
+    "name": "Among Us",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6jwap9OWpLp-2jLnF_uEyo"
+  },
+  {
+    "id": "anima-keeper-6892aad5",
+    "name": "ANIMA KEEPER (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/4yneD8xHhso?t=6834",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "anno-1800-beta-ef608854",
+    "name": "Anno 1800 (бета)",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=hJCM9N-nwEc"
+  },
+  {
+    "id": "antventor-9733f3fa",
+    "name": "Antventor",
+    "year": 2018,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MuOhOJYw6JjtMcqFThcKG",
+    "note": "Писало далі буде, але ніколи так і не було.Українська гра без озвучки."
+  },
+  {
+    "id": "archaica-the-path-of-light-e7f79831",
+    "name": "Archaica: The Path of Light",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=42vgTbfzgJ0"
+  },
+  {
+    "id": "aris-arcanum-bc3d1b3b",
+    "name": "Aris Arcanum (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=iUtlGtOgifY",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "arise-a-simple-story-f18ca398",
+    "name": "Arise: A Simple Story",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6a6KUnjlSGnfpqX_xEr_Ks",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "arizona-sunshine-658844dc",
+    "name": "Arizona Sunshine",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=Og80nUsuN3A"
+  },
+  {
+    "id": "ark-survival-evolved-0291c2fc",
+    "name": "ARK: Survival Evolved",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7J6bmRna6bLtcKVvDylXky",
+    "note": "Перші 30 хв грав без українізатора"
+  },
+  {
+    "id": "ashen-e616a88b",
+    "name": "Ashen",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=UbPZAHj03Ck",
+    "note": "Стрім перегляду кількох ігор"
+  },
+  {
+    "id": "assassins-creed-ab37f6a0",
+    "name": "Assassin’s Creed",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-9Ck4mVL_zKmPCPn4_40L0",
+    "note": ""
+  },
+  {
+    "id": "assassins-creed-2-5a197b1d",
+    "name": "Assassin’s Creed II",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_bWtz5I5HLxawnno_UpTbQ",
+    "note": ""
+  },
+  {
+    "id": "assassins-creed-brotherhood-cd576f73",
+    "name": "Assassin’s Creed II Brotherhood",
+    "year": 2019,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8W1P2KJw0KvJ7ikJymGfrC"
+  },
+  {
+    "id": "assassins-creed-mirage-73c58a5b",
+    "name": "Assassin’s Creed Mirage",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7CNH_QwVWKI0RamLPQ5sH4",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "assassins-creed-odyssey-5dff923d",
+    "name": "Assassin’s Creed Odyssey",
+    "year": 2018,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9WGICr5AGkN1leG8l_Kdxo",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "assassins-creed-origins-56f2db9e",
+    "name": "Assassin’s Creed Origins",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_-0BRniARzq9We6vmjcnU9",
+    "note": ""
+  },
+  {
+    "id": "astro-bot-7bbf20cc",
+    "name": "Astro Bot",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT"
+  },
+  {
+    "id": "astros-playroom-5246b1b6",
+    "name": "Astro’s Playroom",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ughnMHM6ZAU6_qOCQKnQW",
+    "note": ""
+  },
+  {
+    "id": "awita-journey-of-hope-fcc2230c",
+    "name": "Awita: Journey of Hope",
+    "year": 2025,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4grf182HEZdCOO1bjL5IIx",
+	"note": "Українська гра без озвучки"
+  },
+  {
+    "id": "baba-is-you-636b7e58",
+    "name": "Baba Is You",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf648zBifcG2Ux4g05Y4F_mR"
+  },
+  {
+    "id": "back-to-hearth-06d8bc46",
+    "name": "Back to Hearth (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=2780",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "balan-wonderworld-2695b22f",
+    "name": "Balan Wonderworld",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=2RUUl7srAbk"
+  },
+  {
+    "id": "baldurs-gate-3-cadbf69f",
+    "name": "Baldur’s Gate 3",
+    "year": 2023,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf77R0deJ_Q_go8nYZZFY76M",
+    "note": ""
+  },
+  {
+    "id": "barbie-secret-agent-7e332480",
+    "name": "Secret Agent Barbie",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=ZSWo6d5uorM"
+  },
+  {
+    "id": "batman-the-enemy-within-dc9845e8",
+    "name": "Batman: The Enemy Within",
+    "year": 2017,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl948OF8bWaZe8M8t-RbWhbb"
+  },
+  {
+    "id": "batman-the-telltale-games-series-ba99c75f",
+    "name": "Batman: The Telltale Series",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_sXqlvAEGqYJOU5Eo9jna4",
+    "note": ""
+  },
+  {
+    "id": "battlefield-1-a8e98a33",
+    "name": "Battlefield 1",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88_Tmw9jNEa7oAau5zbFLO",
+    "note": ""
+  },
+  {
+    "id": "battlefield-3-aa2f085c",
+    "name": "Battlefield 3",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-KrYaQ3sUeeficv78LQdsi"
+  },
+  {
+    "id": "beat-saber-36c61366",
+    "name": "Beat Saber",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=YznkndEKsdE"
+  },
+  {
+    "id": "belko-escape-quest-vr-de56da1a",
+    "name": "Belko VR: An Escape Room Experiment",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=CPB9rqIvRRo"
+  },
+  {
+    "id": "bendy-and-the-ink-machine-831e8776",
+    "name": "Bendy and the Ink Machine",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf56fViSUnM5IFmNYSMIXffq"
+  },
+  {
+    "id": "beyond-good-and-evil-remastered-74c8d39f",
+    "name": "Beyond Good & Evil – 20th Anniversary Edition",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6kBMiHZueVtnwN9H_P9H0u"
+  },
+  {
+    "id": "beyond-two-souls-eedad5eb",
+    "name": "Beyond: Two Souls (PC)",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Kl9Lch8z2bjcq8uetdjcB",
+    "note": ""
+  },
+  {
+    "id": "biomutant-8f86d293",
+    "name": "Biomutant",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6DByT_h1hlzcf-m9eIwN7N"
+  },
+  {
+    "id": "bioshock-infinite-8b58dec1",
+    "name": "BioShock Infinite",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bTyFXFek4E2zB9RmpQEpa",
+    "note": ""
+  },
+  {
+    "id": "biped-c24d8e7e",
+    "name": "biped",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf78A-ziV_OlBFOj5wMjLDSY"
+  },
+  {
+    "id": "blacksad-under-the-skin-7ce98e34",
+    "name": "BLACKSAD: Under the Skin",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_BRSocK_8x04CR5fjKX9oB",
+    "note": ""
+  },
+  {
+    "id": "bloodborne-4f2fc070",
+    "name": "Bloodborne",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BptomCexfq4sMHN4BGmVS",
+    "note": ""
+  },
+  {
+    "id": "borderlands-3-04293364",
+    "name": "Borderlands 3",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=SU48rHBV0cQ"
+  },
+  {
+    "id": "boxville-dda8999b",
+    "name": "Boxville",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-kAqrFErMNq6yoS8j1TQl",
+    "note": "Українська гра без озвучки"
+  },
+  {
+    "id": "brothers-a-tale-of-two-sons-remake-e2b8cad7",
+    "name": "Brothers: A Tale of Two Sons (Remake)",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UrfnimZZPru7pzTFO020e"
+  },
+  {
+    "id": "call-of-duty-modern-warfare-2019-a04e927f",
+    "name": "Call of Duty: Modern Warfare (2019)",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl87Rh6pbhopuLzzBPE7q7GZ"
+  },
+  {
+    "id": "call-of-duty-modern-warfare-remastered-74b6b8de",
+    "name": "Call of Duty: Modern Warfare Remastered",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl90Iuosr2zKn0hOFiKtujCu",
+    "note": ""
+  },
+  {
+    "id": "call-of-duty-ww-ii-629b8dd1",
+    "name": "Call of Duty: WWII",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5N1cYA8S7TQXKSYMuN7SNk",
+    "note": ""
+  },
+  {
+    "id": "catfall-236e46d4",
+    "name": "CATFALL (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=1397",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "chained-echoes-406a4b24",
+    "name": "Chained Echoes",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-mTHFyqqq-BAF-mnoYax9"
+  },
+  {
+    "id": "chronicles-of-vipers-65152636",
+    "name": "Chronicles of Vipers",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4R8AYybayqUPj2pFgbxBpS"
+  },
+  {
+    "id": "cities-skylines-e77ce60a",
+    "name": "Cities: Skylines",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl81Pg9A6q_8clR_b2gbz2vg",
+    "note": ""
+  },
+  {
+    "id": "clair-obscur-expedition-33-24b57c9a",
+    "name": "Clair Obscur: Expedition 33",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HVVaX9uTDWsaJgRTGiH0v"
+  },
+  {
+    "id": "clarc-b20ddf9e",
+    "name": "CLARC",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=tZR94CPBbCY"
+  },
+  {
+    "id": "close-to-the-sun-b5ca76fa",
+    "name": "Close to the Sun",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_lZp-HNvIxeSmjfucDkGh2",
+    "note": ""
+  },
+  {
+    "id": "constant-c-457c1c11",
+    "name": "Constant C",
+    "year": 2013,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-ltOX5qjtoTKpLsvTSGucQ"
+  },
+  {
+    "id": "content-warning-cd3b891a",
+    "name": "Content Warning",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=8LQkS99_1ao"
+  },
+  {
+    "id": "control-74d79d40",
+    "name": "Control",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw"
+  },
+  {
+    "id": "control-071a8fdc",
+    "name": "Control",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=UFB5Y8Gx5QY",
+    "archived": true
+  },
+  {
+    "id": "control-resonant-a6d046ea",
+    "name": "CONTROL Resonant",
+    "year": 2026,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLORt1KezRQe0"
+  },
+  {
+    "id": "cooking-simulator-f857bdc6",
+    "name": "Cooking Simulator",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=jPico3AseI0"
+  },
+  {
+    "id": "cossacks-3-3-6025962b",
+    "name": "Cossacks 3",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8-ffk7M5dAoYjd_h3TqsrW"
+  },
+  {
+    "id": "counter-strike-global-offensive-48025967",
+    "name": "Counter-Strike: Global Offensive",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=b83ggD--N-s",
+    "note": "Не повірите, грав тоді, коли ще не було українізатора"
+  },
+  {
+    "id": "cradle-741527e6",
+    "name": "Cradle",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9bUtkFNSQOyH-pq4Lh8qwx"
+  },
+  {
+    "id": "crash-bandicoot-4-94962eb8",
+    "name": "Crash Bandicoot 4: It’s About Time",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf59btoqgOMxJM5c6VIv6S3b",
+    "note": ""
+  },
+  {
+    "id": "crimson-desert-ff95855e",
+    "name": "Crimson Desert",
+    "year": 2026,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6LKvUuwoh9IdMzPECkeIHF"
+  },
+  {
+    "id": "cronos-the-new-dawn-c7f0b384",
+    "name": "Cronos: The New Dawn",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dxJfZ1_aam2Vqvm96jTu6"
+  },
+  {
+    "id": "cuphead-b5e7f22e",
+    "name": "Cuphead",
+    "year": 2017,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_cBnTl_Ql8BfUPh2dDbdy9"
+  },
+  {
+    "id": "cyberpunk-2077-7c6a3995",
+    "name": "Cyberpunk 2077",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4gipQyN5xIfT-29l3CZ5ex",
+    "note": ""
+  },
+  {
+    "id": "cyberpunk-2077-2-0-0a57e895",
+    "name": "Cyberpunk 2077: Update 2.0",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=tqAD0stbivc&list=PLU_j-pKRjWf4gipQyN5xIfT-29l3CZ5ex",
+    "note": "Окремий погляд на оновлення й українську локалізацію 2023 року.",
+    "parent": "cyberpunk-2077-7c6a3995",
+    "extra": "update",
+    "shortName": "Update 2.0"
+  },
+  {
+    "id": "cyberpunk-2077-phantom-liberty-9d244bea",
+    "name": "Cyberpunk 2077: Phantom Liberty",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ezwLNEKgGaEefOqr7wf3t",
+    "note": "",
+    "parent": "cyberpunk-2077-7c6a3995",
+    "dlc": true,
+    "shortName": "Phantom Liberty"
+  },
+  {
+    "id": "dangerous-driving-215466fe",
+    "name": "Dangerous Driving",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=uzK3GM0FoR4"
+  },
+  {
+    "id": "dark-carrot-bdc3f6ee",
+    "name": "DARK CARROT (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=2JOQ1m6UgvM",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "dark-souls-2-cc4933da",
+    "name": "Dark Souls II",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6YWNGFYMnnLgpPOlgY-N3s",
+    "note": ""
+  },
+  {
+    "id": "darksiders-iii-1fae9472",
+    "name": "Darksiders III",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7JBvwOA8kq3-B8Uzq1QPmR",
+    "note": ""
+  },
+  {
+    "id": "days-gone-f7c79dcb",
+    "name": "Days Gone",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70P44u9ESXPpKJbb_tJx44"
+  },
+  {
+    "id": "dead-island-2-f9555a98",
+    "name": "Dead Island 2",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5ACGEGsguKAlPAe-Fbuaj_"
+  },
+  {
+    "id": "dead-island-riptide-0c6f5661",
+    "name": "Dead Island: Riptide",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=K8wRRPM6Dqo"
+  },
+  {
+    "id": "dead-space-d48d46ed",
+    "name": "Dead Space (2008)",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=vyruqHnjzT4",
+    "note": "Погляд в рамках 24 годинного стріму 2021"
+  },
+  {
+    "id": "dead-space-remake-151f9821",
+    "name": "Dead Space (2023)",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5U_WVinrBiEI5_IBWHIEZW"
+  },
+  {
+    "id": "death-from-above-1cb002ed",
+    "name": "Death From Above",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6xVy13g74cshjyZhsiN6kF"
+  },
+  {
+    "id": "death-stranding-aa736948",
+    "name": "Death Stranding",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9snPS85keyYudNKnNRlMel",
+    "note": ""
+  },
+  {
+    "id": "death-stranding-2-on-the-beach-3b81701b",
+    "name": "Death Stranding 2: On the Beach",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-L9TNIfLrp_M_NJdUaWZL"
+  },
+  {
+    "id": "deaths-door-57630c4e",
+    "name": "Death’s Door",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7-Lu1CGBL5riU7NfUmcehr"
+  },
+  {
+    "id": "deep-rock-galactic-25d353d7",
+    "name": "Deep Rock Galactic",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=8BP53Z7XW0o"
+  },
+  {
+    "id": "delusion-out-of-space-6a24bf24",
+    "name": "Delusion Out of Space (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=7630",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "demons-souls-cb6d9325",
+    "name": "Demon’s Souls",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7gUPa2V-AV-y7k5akkQEve",
+    "note": ""
+  },
+  {
+    "id": "detention-b5b2da85",
+    "name": "Detention",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gGdohV4i2oj_GgHUl4BAx"
+  },
+  {
+    "id": "detroit-become-human-d3ab4661",
+    "name": "Detroit: Become Human",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-D464oPGsn7OnS49Tp8tL8",
+    "note": ""
+  },
+  {
+    "id": "devil-may-cry-5-7c487a9b",
+    "name": "Devil May Cry 5",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9ZRSG35IOiZ-vqWhhqIWX_",
+    "note": ""
+  },
+  {
+    "id": "diablo-iv-dbbe2069",
+    "name": "Diablo IV",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TFh4Cq0kXtJ4eIuYmYxXq"
+  },
+  {
+    "id": "dishonored-2-909bb955",
+    "name": "Dishonored 2",
+    "year": 2016,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9LXR7ArOapSc3NIO1oT6GL"
+  },
+  {
+    "id": "dispatch-996840ff",
+    "name": "DISPATCH",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf66VpOveXNBG9tnLsW_ugZY"
+  },
+  {
+    "id": "dmc-devil-may-cry-2013-10172a7f",
+    "name": "DmC: Devil May Cry (2013)",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=ymk_yZ2IA1Q"
+  },
+  {
+    "id": "doki-doki-literature-club-8840af79",
+    "name": "Doki Doki Literature Club!",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-GlrCGiR6jYf7PWWUVOmfm",
+    "note": ""
+  },
+  {
+    "id": "doom-2016-b35e0f8b",
+    "name": "DOOM (2016)",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_xa4HHTMIBdfrMxq9b3kfY",
+    "note": ""
+  },
+  {
+    "id": "doom-eternal-7577aa68",
+    "name": "DOOM Eternal",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
+    "note": ""
+  },
+  {
+    "id": "doom-the-dark-ages-673752b6",
+    "name": "DOOM: The Dark Ages",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4f9Wyf5Yn57AkhsfNpnOFM"
+  },
+  {
+    "id": "dragons-dogma-2-d90c3033",
+    "name": "Dragon’s Dogma 2",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf512I8AYO4isocz5CHM1b8H",
+	 "note": "Українізатор з'явився на 3му стрімі"
+  },
+  {
+    "id": "dread-fields-0fbd6f94",
+    "name": "Dread Fields",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLIStm45pKdsY"
+  },
+  {
+    "id": "dying-light-992bbab5",
+    "name": "Dying Light",
+    "year": 2015,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IjJuW3DbSrDsHtgPYR7Ts",
+    "note": "Остання серія не записалась через технічні неполадки, а сейвів вже не було"
+  },
+  {
+    "id": "dying-light-2-a29618f1",
+    "name": "Dying Light 2 Stay Human",
+    "year": 2022,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5ZW_LuPzlejdFWuyd1-V4u",
+    "note": "Проходження перервалось повномашстабним вторгненням"
+  },
+  {
+    "id": "erra-exordium-10b53618",
+    "name": "Erra: Exordium (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=ruPJeKB-n8A",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки."
+  },
+  {
+    "id": "euro-truck-simulator-2-505c5609",
+    "name": "Euro Truck Simulator 2",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uhnIK38QrQYkXdG1cuuWx",
+    "note": "Розмовні стріми подорожі Українською мапою"
+  },
+  {
+    "id": "f-e-a-r-d47d00ab",
+    "name": "F.E.A.R.",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_KzscReKsqc7Al-cvBk0k",
+    "note": "Враження в межах 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "fable-2018-d9d33408",
+    "name": "Fable",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=238",
+    "note": "Враження в межах 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "fahrenheit-indigo-prophecy-2018-5ac96e21",
+    "name": "Fahrenheit: Indigo Prophecy",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5oXKwyC_ApA-tes4jT6cMZ",
+    "note": "Враження в межах 24-годинного ретромарафону 2018",
+	"archived": true
+  },
+  {
+    "id": "fahrenheit-indigo-prophecy-2019-7087bc78",
+    "name": "Fahrenheit: Indigo Prophecy",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-EA-xGNPt1FSEjX0Of6tfD",
+    "note": ""
+  },
+  {
+    "id": "fall-guys-3c001d3c",
+    "name": "Fall Guys",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BFm5MphVkuIBST6q-_Cna"
+  },
+  {
+    "id": "fallout-4-f095ce11",
+    "name": "Fallout 4",
+    "year": 2015,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-TOZuy1pvyag4TsDPY8oOF",
+    "note": "В якийсь момент зрозумів, що гра зовсім не така як попередні і дропнув"
+  },
+  {
+    "id": "far-cry-3-defe7a39",
+    "name": "Far Cry 3",
+    "year": 2012,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_YL5cGimCr8M3v1V6Khq5y",
+    "note": ""
+  },
+  {
+    "id": "far-cry-5-7254e1b1",
+    "name": "Far Cry 5",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8FLJ-MqTnvT85zfhnSGICa",
+    "note": ""
+  },
+  {
+    "id": "far-cry-6-dfb403ff",
+    "name": "Far Cry 6",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5SRTao6rMlsQmEuVCOSrSV",
+    "note": ""
+  },
+  {
+    "id": "far-cry-new-dawn-37a758f0",
+    "name": "Far Cry New Dawn",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=GKKSUuWn_HY"
+  },
+  {
+    "id": "far-cry-primal-d1ec06a7",
+    "name": "Far Cry Primal",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9IzomFapL3gURtVEErhtva",
+    "note": ""
+  },
+  {
+    "id": "far-lone-sails-ec97d9be",
+    "name": "FAR: Lone Sails",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4wbGUcF-0HdUospBFEmZC5",
+    "note": ""
+  },
+  {
+    "id": "farlanders-0228c2e9",
+    "name": "Farlanders",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=f6UombZuuUc",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+  },
+  {
+    "id": "fez-ec254480",
+    "name": "FEZ",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA",
+    "note": "В грі немає озвучки."
+  },
+  {
+    "id": "fez-7c022bbe",
+    "name": "FEZ",
+    "year": 2013,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8_plVatNGhlBHOjC7U-clx",
+    "archived": true
+  },
+  {
+    "id": "fight-life-vanguard-c8cff13a",
+    "name": "Fight Life: Vanguard (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/4yneD8xHhso?t=922",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+  },
+  {
+    "id": "finding-paradise-fa99d1a8",
+    "name": "Finding Paradise",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_uTw1uEIiisDesHY4ORaPd"
+  },
+  {
+    "id": "firewatch-96b34fa9",
+    "name": "Firewatch",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_jQc2yOHjGbgvK0tHJ4Zrb",
+    "note": ""
+  },
+  {
+    "id": "five-nights-at-freddys-3b7c0482",
+    "name": "Five Nights at Freddy’s",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-scalsCSJyYkilFdciSCpL"
+  },
+  {
+    "id": "five-nights-at-freddys-2-c003be52",
+    "name": "Five Nights at Freddy’s 2",
+    "year": 2015,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8V-C2dD3rOGcAU_JDMg0OA"
+  },
+  {
+    "id": "flappy-padon-05a0a761",
+    "name": "Flappy Padon",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/watch?v=NwS_IJ_qsDE",
+    "note": "Комедійна гра про мене"
+  },
+  {
+    "id": "floralis-84d42fec",
+    "name": "FLORALIS (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=4497",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. Гра без озвучки"
+  },
+  {
+    "id": "fortnite-b4ef5157",
+    "name": "Fortnite",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=sIpxPg-B_bE"
+  },
+  {
+    "id": "foxtail-c7e12970",
+    "name": "FoxTail",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=VvjlS_-xN4c",
+    "note": "Українська гра, без озвучки"
+  },
+  {
+    "id": "fran-bow-6b3ba3fc",
+    "name": "Fran Bow",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9ySgAYMBIhfCyb1Nt2iTA4",
+    "note": ""
+  },
+  {
+    "id": "freedom-planet-8bee9e66",
+    "name": "Freedom Planet",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=FC7caVvkmyY"
+  },
+  {
+    "id": "frostpunk-c3238d97",
+    "name": "Frostpunk",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6apUEScK5bHl97XULLIyXZ",
+    "note": ""
+  },
+  {
+    "id": "frostpunk-2-bcfc553c",
+    "name": "Frostpunk 2",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=nDWapPbgGbo"
+  },
+  {
+    "id": "game-of-thrones-telltale-game-series-fc5decf9",
+    "name": "Game of Thrones: A Telltale Games Series",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8MfRaR06wuoZUaziBrmx0L",
+    "note": ""
+  },
+  {
+    "id": "geoguessr-2014-4b44ce7b",
+    "name": "GeoGuessr",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLNxKCG_Gg43k"
+  },
+  {
+    "id": "get-even-f7e63158",
+    "name": "GET EVEN",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=zOcB-nyaH7Q"
+  },
+  {
+    "id": "ghost-of-tsushima-9d5bbef1",
+    "name": "Ghost of Tsushima",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "jp",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7OKMHRW_n1MoPd5QxRfnV6",
+    "note": ""
+  },
+  {
+    "id": "ghost-of-yotei-9564379c",
+    "name": "Ghost of Yōtei",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "jp",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf79Nc-HwPJNF9lOoPLDMM_v"
+  },
+  {
+    "id": "goat-simulator-9c448368",
+    "name": "Goat Simulator",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=2tJ3uOFxJMM"
+  },
+  {
+    "id": "god-of-war-2018-42e1f76d",
+    "name": "God of War (2018)",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_EypqhZwS96OipQC6jUmNv",
+    "note": ""
+  },
+  {
+    "id": "god-of-war-ragnarok-37fbc808",
+    "name": "God of War Ragnarök",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ped21heWUCd0TJr7_CMu0"
+  },
+  {
+    "id": "gothic-2014-389f3845",
+    "name": "Gothic",
+    "year": 2013,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_43lY-EA7PyH5yCTfyJFba",
+    "note": "Після оновлення ноутбука злетіли сейви",
+	"archived": true
+  },
+  {
+    "id": "gothic-2021-0af1605b",
+    "name": "Gothic",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "de",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_M2PPEkivM3AHiY4Ux8E4"
+  },
+  {
+    "id": "gothic-1-remake-023e173b",
+    "name": "Gothic 1 Remake (демо)",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=JMgggXn6kHI",
+	"note": "Перші пару хв ремейка",
+	"parent": "gothic-2021-0af1605b",
+    "extra": "update"
+  },
+  {
+    "id": "gothic-playable-teaser-12cea08d",
+    "name": "Gothic Playable Teaser",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=EScYe_8rm8U",
+    "note": "Перший тизер ремейка",
+	"parent": "gothic-2021-0af1605b",
+    "extra": "update"
+  },
+  {
+    "id": "grand-theft-auto-v-b17d8d94",
+    "name": "Grand Theft Auto V",
+    "year": 2015,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl92VHu8ioC3dtQkgo_8PXDa",
+    "note": "Перша спроба пройти гру, архів",
+    "archived": true
+  },
+  {
+    "id": "grand-theft-auto-v-6d10a2ab",
+    "name": "Grand Theft Auto V",
+    "year": 2020,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ki1x0Ctd9E27nxN0tA0NT",
+    "note": "Трохи погравши, вирішив закинути, не моє"
+  },
+  {
+    "id": "grand-theft-auto-vi-c54c1b15",
+    "name": "Grand Theft Auto VI",
+    "year": 2026,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLHxdsc08yhtc"
+  },
+  {
+    "id": "grand-theft-auto-san-andreas-2018-f29f77db",
+    "name": "Grand Theft Auto: San Andreas",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=23109",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "gray-dawn-b83156f8",
+    "name": "Gray Dawn",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5tmoQoveDiCbeSp-Z-uVET"
+  },
+  {
+    "id": "great-hopes-city-8ab6e1eb",
+    "name": "Great Hopes City (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=s3FPf069o5U",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+  },
+  {
+    "id": "greetings-c0d21c27",
+    "name": "Greetings",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=5WPG48KzpsI"
+  },
+  {
+    "id": "grow-home-7c615809",
+    "name": "Grow Home",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88AIObI3_t0ywoMmzXLtrR"
+  },
+  {
+    "id": "grow-up-27b753c8",
+    "name": "Grow Up",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_PMfNSqlmXRQTxEK60Nzi5"
+  },
+  {
+    "id": "guardians-of-the-galaxy-the-telltale-series-614ab207",
+    "name": "Guardians of the Galaxy: The Telltale Series",
+    "year": 2017,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9mEqXMeN4fjJG9MNfqdwgT",
+    "note": ""
+  },
+  {
+    "id": "gym-simulator-ebc29814",
+    "name": "Gym Simulator",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=5353",
+    "note": "Стрім перегляду кількох ігор"
+  },
+  {
+    "id": "half-life-bd3f7f6f",
+    "name": "Half-Life",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9YD4Bu_72N4473NGiIuvgV",
+    "note": ""
+  },
+  {
+    "id": "half-life-2-b5387a46",
+    "name": "Half-Life 2",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
+    "note": "Перша серія без українізатора, від другої і до кінця - з ним"
+  },
+  {
+    "id": "half-life-alyx-2020-71fef7da",
+    "name": "Half-Life: Alyx",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4snChIJOqwnIROonHGB-s9",
+    "note": "Старе перше проходження, до виходу української локалізації",
+	"archived": true
+  },
+  {
+    "id": "half-life-alyx-2026-e6200923",
+    "name": "Half-Life: Alyx",
+    "year": 2026,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4RH9796IblCQxQ29MxK2oD"
+  },
+  {
+    "id": "hanako-s-flower-shop-51fbc62c",
+    "name": "Hanako’s Flower Shop (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=14117",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "hanna-must-run-23051db7",
+    "name": "Hanna Must Run",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5WV2jTQ7r1959uuXrHxil5"
+  },
+  {
+    "id": "happy-wheels-fe48c281",
+    "name": "Happy Wheels",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl97y687wdCqEp3NUMJOb11M"
+  },
+  {
+    "id": "harry-potter-and-the-chamber-of-secrets-ps1-a5ae9481",
+    "name": "Harry Potter and the Chamber of Secrets (PS1)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6O_XdjstPY7BNzl6PiPs4n"
+  },
+  {
+    "id": "harry-potter-and-the-chamber-of-secrets-ps2-446af184",
+    "name": "Harry Potter and the Chamber of Secrets (PS2)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6w-WQe-rJM0OKmlgL9o-nO"
+  },
+  {
+    "id": "harry-potter-and-the-chamber-of-secrets-923fbcd8",
+    "name": "Harry Potter and the Chamber of Secrets (PC)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TtNZmVMp98ocZ5gusRsRy"
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone-pc-2018-2fc10ac4",
+    "name": "Harry Potter and the Philosopher’s Stone (PC)",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5kh9EeMFyqaOymNfP_npt",
+    "note": "Старе перше проходження, тепер архівне",
+    "archived": true
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone-pc-2025-3e038b1f",
+    "name": "Harry Potter and the Philosopher’s Stone (PC)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5y_eZu_UIGkFabmQmTozmN",
+    "note": ""
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone-ps1-2021-a5b4499b",
+    "name": "Harry Potter and the Philosopher’s Stone (PS1)",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5uk-Q_0CWP2UgB6nhlOUF3",
+    "note": "Старе перше проходження, тепер архівне",
+    "archived": true
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone-ps1-2025-7a546fdd",
+    "name": "Harry Potter and the Philosopher’s Stone (PS1)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aVH1nEt0zS1nEvRZQNBmW"
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone-ps2-7df22c0a",
+    "name": "Harry Potter and the Philosopher’s Stone (PS2)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41HXw4tm1dnkBFgexWM5fJ"
+  },
+  {
+    "id": "harry-potter-and-the-prisoner-of-azkaban-ps2-aa4cfd81",
+    "name": "Harry Potter and the Prisoner of Azkaban (PS2)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7tmLarbidskgAIg_TK87JA"
+  },
+  {
+    "id": "harry-potter-and-the-prisoner-of-azkaban-9ca80ba6",
+    "name": "Harry Potter and the Prisoner of Azkaban (PC)",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uTVEBTM0x5SkRqo1xSBA8"
+  },
+  {
+    "id": "hazy-mind-72501d0c",
+    "name": "Hazy Mind",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4AyrGPzkV6bGdhiIIZxa_t"
+  },
+  {
+    "id": "heat-guardian-6b519b1f",
+    "name": "Heat Guardian",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5EfUbeLUMh0pQVImo2UrCr",
+    "note": ""
+  },
+  {
+    "id": "heavy-rain-6703c3a5",
+    "name": "Heavy Rain",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_bYoql-BIJbUQyVw8Eb__P",
+    "note": ""
+  },
+  {
+    "id": "hellblade-2-senuas-saga-c127ec8b",
+    "name": "Senua’s Saga: Hellblade II",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6mhVRH93pbCjMku-EC1U-2",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "hellblade-senuas-sacrifice-e5516eb5",
+    "name": "Hellblade: Senua’s Sacrifice",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl84OW_EHj2wJUP2nxBA1PvS",
+    "note": ""
+  },
+  {
+    "id": "heralds-of-the-avirentes-c30c05dc",
+    "name": "Heralds of the Avirentes",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Uy7NbmNIRbAEggqHqYVw7",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "higher-or-lower-9a29ee0a",
+    "name": "Higher or Lower",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=8p0QKGRuGLA",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "hitman-2016-04e37187",
+    "name": "HITMAN (2016)",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4M3gRUPIjDIpF3xU_zXA3L",
+    "note": ""
+  },
+  {
+    "id": "hitman-iii-2021-d55af86f",
+    "name": "HITMAN 3",
+    "year": 2021,
+    "status": "unfinished",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6WwLKxnP0Hs9iK_PK0v6Ok",
+    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+  },
+  {
+    "id": "hoglands-796cd0fa",
+    "name": "HOGLANDS (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=6zUNT2hmzYE",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "hogwarts-legacy-72e646ca",
+    "name": "Hogwarts Legacy",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Jatg1y0dtwpULtn-ecWYG",
+    "note": "Мова субтитрів не встановлена."
+  },
+  {
+    "id": "hollow-home-6f1065d8",
+    "name": "Hollow Home (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "horizon-forbidden-west-9e46bffa",
+    "name": "Horizon Forbidden West",
+    "year": 2022,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gZNsb9uum5bpSIPjCaek4",
+    "note": "Статус проходження потребує уточнення."
+  },
+  {
+    "id": "horizon-zero-dawn-baf36e84",
+    "name": "Horizon Zero Dawn",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-2xZEl3JQ_BVgwG2ih1BtL",
+    "note": ""
+  },
+  {
+    "id": "horizon-zero-dawn-frozen-wilds-444ae4c9",
+    "name": "Horizon Zero Dawn: The Frozen Wilds",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6JBYq4Scm-BFDRA5q35CPd",
+    "note": "",
+    "parent": "horizon-zero-dawn-baf36e84",
+    "dlc": true,
+    "shortName": "The Frozen Wilds"
+  },
+  {
+    "id": "house-party-b3b9cc47",
+    "name": "House Party",
+    "year": null,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=x8CYq3wyow0",
+    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+  },
+  {
+    "id": "i-want-to-believe-540f5849",
+    "name": "I Want to Believe (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=3390",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "impostor-factory-80bd2ac1",
+    "name": "Impostor Factory",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf71PFV8diWKHUHo7wzNBI92"
+  },
+  {
+    "id": "in-memory-vr-447cbd97",
+    "name": "In Memory (VR)",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=EDyRqDra4u8"
+  },
+  {
+    "id": "indiana-jones-and-the-great-circle-b0f129c2",
+    "name": "Indiana Jones and the Great Circle",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4YljyZKHLTs5npFRz4f2Ba"
+  },
+  {
+    "id": "industries-of-titan-892f2372",
+    "name": "Industries of Titan",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=b3rj7sa6AZs"
+  },
+  {
+    "id": "inside-c6ac9272",
+    "name": "INSIDE",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl89TmLSjJByDaxJn_QhjLWB"
+  },
+  {
+    "id": "it-takes-two-cef27462",
+    "name": "It Takes Two",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pjB1TtI_g3pnFcxhJsrK1"
+  },
+  {
+    "id": "journey-8dfee727",
+    "name": "Journey",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9fnMZGJuCxJN_jRSEUHLWp"
+  },
+  {
+    "id": "jurassic-world-evolution-032e15a3",
+    "name": "Jurassic World Evolution",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4Y23vPFg-GlnQkWWjErfsj"
+  },
+  {
+    "id": "jusant-b9214067",
+    "name": "Jusant",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-aBEJEBEPGsLWchwknaxJ"
+  },
+  {
+    "id": "kena-bridge-of-spirits-139dc055",
+    "name": "Kena: Bridge of Spirits",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7fs3CEAbmmd8NIx_QI5HXm"
+  },
+  {
+    "id": "kingdom-come-deliverance-5eb512af",
+    "name": "Kingdom Come: Deliverance",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "cz",
+    "playlistUrl": "https://www.youtube.com/watch?v=GQEMPssPIEI&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr"
+  },
+  {
+    "id": "knights-of-the-temple-infernal-crusade-342dd013",
+    "name": "Knights of the Temple: Infernal Crusade",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EpIzqyuKVPwkX4vLKcE4B",
+    "note": "Я в цій грі озвучив антагоніста"
+  },
+  {
+    "id": "knock-knock-60e84057",
+    "name": "Knock-Knock",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=AgnJkpyGEec"
+  },
+  {
+    "id": "kona-fdc9d488",
+    "name": "Kona",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8XEBTYIS4zkm0Gxal25U4l"
+  },
+  {
+    "id": "l-a-noire-03f655b2",
+    "name": "L.A. Noire",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4oyS3vdslD32rTiEfqirGE"
+  },
+  {
+    "id": "lake-a1505da5",
+    "name": "Lake",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7oQUMyofnQWGCp1qy_DjsP",
+    "note": "Основну частину пройшов якраз до повномашстабки, тому субтитри смердючою ще"
+  },
+  {
+    "id": "last-day-of-june-bae1cc6d",
+    "name": "Last Day of June",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9oNLsALZtBSV7gTF3wAAQ2",
+    "note": ""
+  },
+  {
+    "id": "layers-of-fear-fd248362",
+    "name": "Layers of Fear (2016)",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_H2bhJbAQ8EaD1k6S0std0"
+  },
+  {
+    "id": "layers-of-fear-2-46b73e00",
+    "name": "Layers of Fear 2",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-FgzXqxsC96tyVxUmKZjmU",
+    "note": ""
+  },
+  {
+    "id": "layers-of-fear-2023-72f5889e",
+    "name": "Layers of Fear (2023)",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4XXKTMmlfpOXkpBhjWCK3O",
+    "note": ""
+  },
+  {
+    "id": "lethal-company-08bbc116",
+    "name": "Lethal Company",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=LakbnBIQDQs"
+  },
+  {
+    "id": "lies-of-p-1f485b8d",
+    "name": "Lies of P",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7j7e_IwVbIzuGV27qptHVZ"
+  },
+  {
+    "id": "life-is-strange-9f3534de",
+    "name": "Life is Strange",
+    "year": 2015,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-1HgsSOQhjjVhd7IObPuFz",
+    "note": ""
+  },
+  {
+    "id": "life-is-strange-2-cb1d381a",
+    "name": "Life is Strange 2",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7n5WHkyXz5l4Tp1WTos8Hy",
+    "note": ""
+  },
+  {
+    "id": "life-is-strange-before-the-storm-7098ed53",
+    "name": "Life is Strange: Before the Storm",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5FzvCw1qQw7PGnCc2jvzLR",
+    "note": ""
+  },
+  {
+    "id": "life-is-strange-double-exposure-a363f414",
+    "name": "Life is Strange: Double Exposure",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7cYxqvna-OfIyqMH9bHbrC"
+  },
+  {
+    "id": "life-is-strange-reunion-c9c2b1cf",
+    "name": "Life is Strange: Reunion",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5awa8yeU9_7wxNU9TtQxOv"
+  },
+  {
+    "id": "life-is-strange-true-colors-b33d06ea",
+    "name": "Life is Strange: True Colors",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UARxth9r_L8USiC3swsap"
+  },
+  {
+    "id": "lifeless-planet-83dba677",
+    "name": "Lifeless Planet",
+    "year": 2014,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5JYxT8OhnE1fSMOAMiimx"
+  },
+  {
+    "id": "lilly-looking-through-760ccb69",
+    "name": "Lilly Looking Through",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=yPh2Uby3SF8"
+  },
+  {
+    "id": "limbo-9a32199e",
+    "name": "Limbo",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ldu95YkgPpaZFjkp0IVAA"
+	},
+  {
+    "id": "little-inferno-817a96f7",
+    "name": "Little Inferno",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=TRge1dXWwFo"
+  },
+  {
+    "id": "little-kite-111fd56a",
+    "name": "Little Kite",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7KryKt8EMoHwQsdmiC_QcS"
+  },
+  {
+    "id": "little-misfortune-7787f820",
+    "name": "Little Misfortune",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf57YGWTNpUQoQI6rBeFXuTj"
+  },
+  {
+    "id": "little-nightmares-832358d8",
+    "name": "Little Nightmares",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8uksYc5-6pja7pJ27ErGQz",
+    "note": "В грі майже немає тексту, але я тоді ідіот все ще обрав грати кацапетівською, мда"
+  },
+  {
+    "id": "little-nightmares-2-ad213b20",
+    "name": "Little Nightmares II",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5GhQ_NvD0T6d18iTfNgmQA"
+  },
+  {
+    "id": "little-nightmares-3-cdd40559",
+    "name": "Little Nightmares III",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6p1twxVxaE4sRgpszi4uiH"
+  },
+  {
+    "id": "little-thieves-72519251",
+    "name": "Little Thieves",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=FIZUZd4D33s",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+  },
+  {
+    "id": "littlebigplanet-efffe335",
+    "name": "LittleBigPlanet",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=lzmzhl2FaZE"
+  },
+  {
+    "id": "lucius-13d55958",
+    "name": "Lucius",
+    "year": 2013,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=iAA0gD7ANYE"
+  },
+  {
+    "id": "mad-nords-probably-an-epic-quest-b6c7e220",
+    "name": "Mad Nords: Probably an Epic Quest",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9JxWnTwXbqgyqHjHKy12Oi",
+    "note": "Українська гра без озвучки"
+  },
+  {
+    "id": "madagascar-104b0c99",
+    "name": "Madagascar",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4sjax5qWdILEQUvlqCWN8q"
+  },
+  {
+    "id": "madagascar-2018-c2eeca18",
+    "name": "Madagascar",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=6147",
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+	"archived": true
+  },
+  {
+    "id": "mafia-2-31aa02fe",
+    "name": "Mafia II",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4X5nZA7twKXVJwQfpOZduy"
+  },
+  {
+    "id": "mafia-definitive-edition-41572c51",
+    "name": "Mafia: Definitive Edition",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6QD2zKMEh_PeOiW4KZf_U2"
+  },
+  {
+    "id": "mafia-the-city-of-lost-heaven-28f9d4e2",
+    "name": "Mafia: The City of Lost Heaven",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aY2wBboBD5xhig8zF_uHN"
+  },
+  {
+    "id": "mafia-the-city-of-lost-heaven-2018-a32b101d",
+    "name": "Mafia: The City of Lost Heaven",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=9863",
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+	"archived": true
+  },
+  {
+    "id": "mafia-the-old-country-e8cfbc3b",
+    "name": "Mafia: The Old Country",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "it",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7AstJQYGleznb-JCoCDjOO"
+  },
+  {
+    "id": "manor-lords-c691a806",
+    "name": "Manor Lords",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf61fLrT8KykPIIuDGa4R4iG",
+    "note": ""
+  },
+  {
+    "id": "marvel-s-wolverine-a788355d",
+    "name": "Marvel’s Wolverine",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLHnECbOHgjuE"
+  },
+  {
+    "id": "marvels-guardians-of-the-galaxy-22b10639",
+    "name": "Marvel’s Guardians of the Galaxy",
+    "year": 2021,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf59OYk0oCj-AIJUu5jA11cV",
+    "note": ""
+  },
+  {
+    "id": "marvels-spider-man-9c44446a",
+    "name": "Marvel’s Spider-Man",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
+    "note": ""
+  },
+  {
+    "id": "marvels-spider-man-2-a22598e1",
+    "name": "Marvel’s Spider-Man 2",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf602raL2MsfqfJtkQTMiGZk"
+  },
+  {
+    "id": "marvels-spider-man-miles-morales-1e494a96",
+    "name": "Marvel’s Spider-Man: Miles Morales",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6LxHzxxHnV3CT8_xHs7TSX",
+    "note": ""
+  },
+  {
+    "id": "max-payne-2018-aff06bf5",
+    "name": "Max Payne",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=4827",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
+  },
+  {
+    "id": "max-the-curse-of-brotherhood-517ea270",
+    "name": "Max: The Curse of Brotherhood",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_p_PmhpTmGej9yh8rK9GBE",
+    "note": ""
+  },
+  {
+    "id": "mcpixel-ce4511f1",
+    "name": "McPixel",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8r5hXCT1qsR1BMAt7iPtgI"
+  },
+  {
+    "id": "metal-gear-solid-56f38207",
+    "name": "Metal Gear Solid",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7DNveUo-Bd2LiYcQJNCpDi",
+    "note": ""
+  },
+  {
+    "id": "metal-gear-solid-delta-snake-eater-8326fa4d",
+    "name": "Metal Gear Solid Δ: Snake Eater",
+    "year": 2025,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6e1k9CrxZD3a2bIg4shNbO",
+    "note": "Українізатор з'явився уже в 2 серії"
+  },
+  {
+    "id": "metal-hellsinger-8d136ed8",
+    "name": "Metal: Hellsinger",
+    "year": 2022,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ESsKnxOzrt7e30wnKlDbk"
+  },
+  {
+    "id": "metro-2033-redux-9650ee86",
+    "name": "Metro 2033 Redux",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8guabijwSv3V4eOJ7itBpQ"
+  },
+  {
+    "id": "metro-exodus-dlc-6cc9f09f",
+    "name": "Metro Exodus",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-xt4BXBcuMq9pkYt-iaoob",
+    "note": ""
+  },
+  {
+    "id": "metro-exodus-sam-s-story-d2ed4072",
+    "name": "Metro Exodus: Sam’s Story",
+    "year": 2020,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4-SRSqoK5raDjc0oQxsg7M",
+    "parent": "metro-exodus-dlc-6cc9f09f",
+    "dlc": true,
+    "shortName": "Sam’s Story"
+  },
+  {
+    "id": "metro-last-light-redux-16a59698",
+    "name": "Metro: Last Light Redux",
+    "year": 2016,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_nNNBoVdN8KjJE5-ICtlll"
+  },
+  {
+    "id": "minecraft-2016-bd636ad9",
+    "name": "Minecraft",
+    "year": 2012,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9VhaFgpyn6BJsfCK2xYf4B"
+  },
+  {
+    "id": "minecraft-2020-6de3bbac",
+    "name": "Minecraft VR",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLFtPQU_qN1GI",
+	"parent": "minecraft-2016-bd636ad9",
+    "dlc": true,
+    "shortName": "Minecraft VR"
+  },
+  {
+    "id": "minecraft-kill-the-runner-41c9506c",
+    "name": "Minecraft: Kill the Runner (карта)",
+    "year": 2012,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8M-bKPNxhUIvBJXh02qSqF",
+	"parent": "minecraft-2016-bd636ad9",
+    "dlc": true,
+    "shortName": "Kill the Runner (карта)"
+  },
+  {
+    "id": "minecraft-abd32d9a",
+    "name": "Minecraft: Ultra Hardcore",
+    "year": 2012,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLC7D221D9496CAD48",
+	"parent": "minecraft-2016-bd636ad9",
+    "dlc": true,
+    "shortName": "Ultra Hardcore"
+  },
+  {
+    "id": "minez-5622cbbb",
+    "name": "MineZ",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HnME-8zgoQbKYyVF-MDoO",
+	"parent": "minecraft-2016-bd636ad9",
+    "dlc": true,
+    "shortName": "MineZ"
+  },
+  {
+    "id": "mirrors-edge-7b4d17aa",
+    "name": "Mirror’s Edge",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9iVNlbSDwmEHZHP075ec29",
+    "note": ""
+  },
+  {
+    "id": "mirrors-edge-catalyst-c7b48f6a",
+    "name": "Mirror’s Edge Catalyst",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8Sv2OdkvykgDMmnI67zGiT",
+    "note": ""
+  },
+  {
+    "id": "mirrors-edge-catalyst-5b71c381",
+    "name": "Mirror’s Edge Catalyst (бета)",
+    "year": 2016,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=ukxWrovGZMg",
+	"parent": "mirrors-edge-catalyst-c7b48f6a",
+    "dlc": true,
+    "shortName": "Catalyst (демо)",
+	"note": "Дорелізна демка"
+  },
+  {
+    "id": "missi-30697875",
+    "name": "Missi (демо)",
+    "year": 2024,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=1728",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "mortal-kombat-x-b51367ed",
+    "name": "Mortal Kombat X",
+    "year": 2015,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=y8Jfu_pdcwM"
+  },
+  {
+    "id": "mouse-p-i-for-hire-b0c65df7",
+    "name": "MOUSE: P.I. For Hire",
+    "year": 2026,
+    "status": "unfinished",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Sc_3ZWZEo1aGFAp2gIXQ3"
+  },
+  {
+    "id": "mutant-year-zero-b157615d",
+    "name": "Mutant Year Zero: Road to Eden",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=uqd-PHgOsm0",
+    "note": "Враження під час 24-годинного стріму 2021"
+  },
+  {
+    "id": "my-friend-pedro-c0c44047",
+    "name": "My Friend Pedro",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_kXF3HtoumNFzvPmNj-ak1"
+  },
+  {
+    "id": "need-for-speed-most-wanted-2005-8aabfc8f",
+    "name": "Need for Speed: Most Wanted (2005)",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=w49Gc22I_0Y"
+  },
+  {
+    "id": "need-for-speed-payback-2191b26d",
+    "name": "Need for Speed: Payback",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=3S7TDyjog08",
+    "note": "Враження під час 24-годинного стріму 2021"
+  },
+  {
+    "id": "neurosa-prelude-b8692d40",
+    "name": "Nevrosa: Prelude",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=W4tz11Ttpgg"
+  },
+  {
+    "id": "neverending-nightmares-61b7adc9",
+    "name": "Neverending Nightmares",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-tVDNst0xkV20XtSzWhiD3"
+  },
+  {
+    "id": "neverhood-e06529fa",
+    "name": "The Neverhood",
+    "year": 2018,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7oiw7Q8AOUulmJCUqsdYqV",
+    "note": ""
+  },
+  {
+    "id": "nier-replicant-d9afe165",
+    "name": "NieR Replicant",
+    "year": 2023,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "jp",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5393ZMwm3z5Clx1yF3JzNL"
+  },
+  {
+    "id": "night-in-the-woods-9bb6548c",
+    "name": "Night in the Woods",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl81biuJE4Rup-JUifZGCGp8"
+  },
+  {
+    "id": "njorun-s-will-ff6141d5",
+    "name": "Njorun’s Will (демо)",
+    "year": 2022,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=L-wp9KgtxxI",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+  },
+  {
+    "id": "nobody-wants-to-die-fc91d437",
+    "name": "Nobody Wants to Die",
+    "year": 2024,
+    "status": "completed",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CJneKJppAsXZPaqL3jmGI"
+  },
+  {
+    "id": "oberty-11eebac7",
+    "name": "Oberty (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/2JOQ1m6UgvM?t=4694",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+  },
+  {
+    "id": "observer-a5e42ac8",
+    "name": "Observer",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-2mKyeSalqrtRJIli7EVSk",
+    "note": ""
+  },
+  {
+    "id": "octodad-dadliest-catch-7531f3c7",
+    "name": "Octodad: Dadliest Catch",
+    "year": 2014,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-fiyFWHatsnRzjiIDQY5WW",
+    "note": ""
+  },
+  {
+    "id": "one-hour-one-life-509323af",
+    "name": "One Hour One Life",
+    "year": 2018,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=15995",
+    "note": "Стрім перегляду кількох ігор"
+  },
+  {
+    "id": "ori-and-the-blind-forest-ee489486",
+    "name": "Ori and the Blind Forest",
+    "year": 2015,
+    "status": "unfinished",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9auX75k3ZceA_H-Mi3bJw2",
+    "note": "Бомбануло і я закинув. Перепройшов сам для себе через 12 років і теж ледь не розбив геймпад"
+  },
+  {
+    "id": "ostriv-640fa231",
+    "name": "Ostriv",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7H8Md2s6tCGX1rv46qx-xW"
+  },
+  {
+    "id": "outer-wilds-3a525344",
+    "name": "Outer Wilds",
+    "year": 2019,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ftOhq4bcv-pu91zhwzmDJ",
+    "note": ""
+  },
+  {
+    "id": "outlast-9a886a24",
+    "name": "Outlast",
+    "year": 2013,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8erl23fRPyQX6brxqB1SZs"
+  },
+  {
+    "id": "outlast-2-e54ddf7d",
+    "name": "Outlast 2",
+    "year": 2017,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_YL-iJKZMVsBQRb0JEtq_d",
+    "note": "Демка була англійською, саму гру проходив з ру сабами :("
+  },
+  {
+    "id": "outriders-edbe2b3f",
+    "name": "Outriders",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "pl",
+    "playlistUrl": "https://www.youtube.com/watch?v=90JzP6z5YFM"
+  },
+  {
+    "id": "overcooked-2-7bd581b7",
+    "name": "Overcooked! 2",
+    "year": 2025,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=0iIejsUTXI8"
+  },
+  {
+    "id": "owlboy-91b065e6",
+    "name": "Owlboy",
+    "year": 2017,
+    "status": "unfinished",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl849ze87BaeKQ9_RpcJjxIa"
+  },
+  {
+    "id": "oxenfree-64788337",
+    "name": "Oxenfree",
+    "year": 2019,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-B72XRApHA3y-R6wr4sRDR"
+  },
+  {
+    "id": "oxenfree-ii-lost-signals-b549b28f",
+    "name": "Oxenfree II: Lost Signals",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5K904lPUWUrAFVNGfXn3Kp",
+    "note": ""
+  },
+  {
+    "id": "papers-please-1a32de5f",
+    "name": "Papers, Please",
+    "year": 2014,
+    "status": "impressions",
+    "subtitles": "ru",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=eiRx3_pI2lo"
+  },
+  {
+    "id": "penumbra-overture-13619d1c",
+    "name": "Penumbra: Overture",
+    "year": 2021,
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HzUST45MgYmInGFEOcbzZ",
+    "note": "Брав участь в озвученні цієї гри"
+  },
+  {
+    "id": "planet-of-lana-6f3bd309",
+    "name": "Planet of Lana",
+    "year": 2023,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf51i-wzdhVxTvKUUaFexren"
+  },
+  {
+    "id": "planet-of-lana-2-f208b16f",
+    "name": "Planet of Lana II: Children of the Leaf",
+    "year": 2026,
+    "status": "completed",
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Y78q0Lrt6R9ejSCr5__6M"
+  },
+  {
+    "id": "plastomorphosis-a7be3db2",
+    "name": "Plastomorphosis (демо)",
+    "year": 2023,
+    "status": "impressions",
+    "subtitles": "en",
+    "voice": "en",
+    "playlistUrl": "https://youtu.be/g5ezXZ8xMR4?t=2908",
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+  },
+  {
+    "id": "portal-acd42ebf",
+    "name": "Portal",
+    "year": 2012,
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=145nh3xiiMc"
+  },
+  {
+    "id": "portal-2-1ced8522",
+    "name": "Portal 2 (кооператив)",
+    "year": 2020,
+    "status": "impressions",
+    "subtitles": "none",
+    "voice": "en",
+    "playlistUrl": "https://www.youtube.com/watch?v=RmfRy9tQqaU",
+    "note": "Складні кооп головоломки з підписниками",
+	"parent": "portal-2-coop",
+    "dlc": true,
     "shortName": "Portal: Revolution"
   },
   {
