@@ -5294,13 +5294,12 @@
     "name": "S.T.A.L.K.E.R. 2: Cost of Hope",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=51fYvyXgkTE&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
     "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
     "dlc": true,
-    "shortName": "Cost of Hope",
-    "note": "Мова субтитрів не встановлена."
+    "shortName": "Cost of Hope"
   },
   {
     "id": "s-t-a-l-k-e-r-2-stories-untold-bbc4db68",
@@ -5308,7 +5307,7 @@
     "year": 2025,
     "status": "unfinished",
     "subtitles": "ua",
-    "voice": "en",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=lZfYF8BRcDA&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
     "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
     "dlc": true,
