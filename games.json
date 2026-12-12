@@ -3946,10 +3946,9 @@
     "name": "Superfighters Deluxe",
     "year": 2014,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=TzPerWlSh9Q",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=TzPerWlSh9Q"
   },
   {
     "id": "superhot-76aaf3d2",
@@ -3975,11 +3974,10 @@
     "id": "syobon-no-action-9581ed6a",
     "name": "Syobon No Action",
     "year": 2012,
-    "status": "unfinished",
+    "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Z7M6aLxPXiXLppOFiHb23",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Z7M6aLxPXiXLppOFiHb23"
   },
   {
     "id": "tales-from-the-borderlands-telltale-game-series-c870ec1c",
@@ -3995,51 +3993,46 @@
     "id": "tales-of-monkey-island-b71862a8",
     "name": "Tales of Monkey Island",
     "year": 2021,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Lex_euIWbOxAz2CMEiHQ8",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Lex_euIWbOxAz2CMEiHQ8"
   },
   {
     "id": "the-awesome-adventures-of-captain-spirit-49a6a0d7",
     "name": "The Awesome Adventures of Captain Spirit",
     "year": 2018,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-FAu_rbU6v_TRZRZDzIVI3",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/watch?v=4S5XbbosPKs"
   },
   {
     "id": "the-beginners-guide-e70b7606",
     "name": "The Beginner’s Guide",
     "year": 2017,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-mYU_7Av8ThkZ6_9pLsAKD",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-mYU_7Av8ThkZ6_9pLsAKD"
   },
   {
     "id": "the-callisto-protocol-e40912f7",
     "name": "The Callisto Protocol",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sOIwJe7m9IWQv4Sus5ZKH",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sOIwJe7m9IWQv4Sus5ZKH"
   },
   {
     "id": "the-casting-of-frank-stone-b03186a0",
     "name": "The Casting of Frank Stone",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4OpqVXkI0XzgkBE6AVEhC6",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4OpqVXkI0XzgkBE6AVEhC6"
   },
   {
     "id": "the-conjuring-house-804416d5",
@@ -4048,28 +4041,25 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=SZZRxnHaRes",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=SZZRxnHaRes"
   },
   {
     "id": "the-dark-pictures-house-of-ashes-1565df58",
     "name": "The Dark Pictures Anthology: House of Ashes",
     "year": 2021,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60QycxKCq3_bP9TRMLaRSN",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60QycxKCq3_bP9TRMLaRSN"
   },
   {
     "id": "the-dark-pictures-little-hope-c4245845",
     "name": "The Dark Pictures Anthology: Little Hope",
     "year": 2020,
-    "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UtqMXe4jzjbZl0JmI7bDl",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UtqMXe4jzjbZl0JmI7bDl"
   },
   {
     "id": "the-dark-pictures-man-of-medan-e2504048",
@@ -4077,7 +4067,7 @@
     "year": 2019,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8MpjAN5Uvo4KNl1l03nb70",
     "note": ""
   },
@@ -4085,11 +4075,10 @@
     "id": "the-dark-pictures-the-devil-in-me-15be9752",
     "name": "The Dark Pictures Anthology: The Devil in Me",
     "year": 2022,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5MAKciy2cLZmY8OIHrUBDM",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5MAKciy2cLZmY8OIHrUBDM"
   },
   {
     "id": "the-elder-scrolls-iv-oblivion-remastered-a611b5bd",
@@ -4099,7 +4088,7 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60ukdG7Vd6NeuQ3iZ8WcwW",
-    "note": ""
+    "note": "Українізатор в другому стрімі"
   },
   {
     "id": "the-escapists-76fd64aa",
@@ -4108,78 +4097,63 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=sIksmj4Fgpg",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=sIksmj4Fgpg"
   },
   {
     "id": "the-forest-549224f3",
     "name": "The Forest",
     "year": 2014,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=fM1eYCNAyyw",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=fM1eYCNAyyw"
   },
   {
     "id": "the-gardens-between-c432237c",
     "name": "The Gardens Between",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=XYkTkENVIEQ",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=XYkTkENVIEQ"
   },
   {
     "id": "the-invincible-b09c073e",
     "name": "The Invincible",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-XmVx0GveGaI25-CJl6_r",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-XmVx0GveGaI25-CJl6_r"
   },
   {
     "id": "the-jackbox-party-pack-da1c510b",
     "name": "The Jackbox Party Pack",
     "year": 2020,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf56YiA3gbNr-ZKNxJXwiCRF",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
-  },
-  {
-    "id": "the-lab-f2cd5330",
-    "name": "The Lab",
-    "year": 2020,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=o-xrlK1AQ5o",
-    "note": "Спільний стрім з Portal Stories: VR. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Перші стріми (2020) російською, після появи українізатора в 2023 - рідною"
   },
   {
     "id": "the-last-guardian-e5d44d97",
     "name": "The Last Guardian",
     "year": 2022,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4b9wUC6VSl2PLK1fwHp981",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4b9wUC6VSl2PLK1fwHp981"
   },
   {
     "id": "the-last-of-us-7b2440a4",
-    "name": "The Last of Us Part I",
+    "name": "The Last of Us Part I (2022)",
     "year": 2023,
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ngLdM5_b20MxW2GUPeEUn",
-    "note": ""
+    "note": "Ремейк"
   },
   {
     "id": "the-last-of-us-2-02aafc8b",
@@ -4193,13 +4167,13 @@
   },
   {
     "id": "the-last-of-us-2019-160823f4",
-    "name": "The Last of Us",
+    "name": "The Last of Us (2013)",
     "year": 2019,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP",
-    "note": "",
+    "note": "Старе перше проходження, тепер архівне",
     "archived": true
   },
   {
@@ -4207,40 +4181,27 @@
     "name": "The Long Dark",
     "year": 2015,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=t96jgHOf-Xk",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=t96jgHOf-Xk"
   },
   {
     "id": "the-looker-4c8aaf75",
     "name": "The Looker",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ZLLH9AO_AyFSFw7QgmJRL",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ZLLH9AO_AyFSFw7QgmJRL"
   },
   {
     "id": "the-medium-9af8f9eb",
     "name": "The Medium",
     "year": 2021,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7vPWo-6ryXxgLpG5czYdoY",
-    "note": "Статус проходження потребує уточнення."
-  },
-  {
-    "id": "the-neverhood-2018-3ffa243a",
-    "name": "The Neverhood",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=26WMT0mCYgA",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7vPWo-6ryXxgLpG5czYdoY"
   },
   {
     "id": "the-outer-worlds-a815946e",
@@ -4249,68 +4210,64 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-nOXaCOZwX7foNOH0y69yQ",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-nOXaCOZwX7foNOH0y69yQ"
   },
   {
     "id": "the-quarry-cdc64864",
     "name": "The Quarry",
     "year": 2022,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4yQZE3B-kwu1FdDCY1aSGq",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4yQZE3B-kwu1FdDCY1aSGq"
   },
   {
     "id": "the-safe-place-7ef93989",
     "name": "The Safe Place",
     "year": 2023,
     "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LB3ElkSMkjyEgnr1BizKh",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LB3ElkSMkjyEgnr1BizKh"
   },
   {
     "id": "the-simpsons-hit-run-df751193",
     "name": "The Simpsons: Hit & Run",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IgJiIz_lVOW9CRa_5APDT",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IgJiIz_lVOW9CRa_5APDT"
   },
   {
     "id": "the-simpsons-hit-run-2018-b555a2fb",
     "name": "The Simpsons: Hit & Run",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "archived": true
   },
   {
     "id": "the-sims-4-37f71c9c",
     "name": "The Sims 4",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=cwN4Kbultbs",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/watch?v=cwN4Kbultbs"
   },
   {
     "id": "the-sinking-city-e467ea8c",
     "name": "The Sinking City",
     "year": 2019,
-    "status": "completed",
+    "status": "unfinished",
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60Bpxm7aT7T62iD807RynQ",
-    "note": ""
+    "note": "Через невелику залученість глядачів допройшов гру сам"
   },
   {
     "id": "the-sinking-city-2-d0a15a25",
@@ -4330,37 +4287,35 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_ttkFxLfS9k4jIbyLiaOoY",
-    "note": ""
+    "note": "Старе перше проходження, тепер архівне",
+    "archived": true
   },
   {
     "id": "the-stanley-parable-ultra-deluxe-5ee698ac",
     "name": "The Stanley Parable: Ultra Deluxe",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5n_eLniRFoDICsZ4KXY7Lj",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5n_eLniRFoDICsZ4KXY7Lj"
   },
   {
     "id": "the-vanishing-of-ethan-carter-dba9af4d",
     "name": "The Vanishing of Ethan Carter",
     "year": 2014,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=Up_CwIaVP1I",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=Up_CwIaVP1I"
   },
   {
     "id": "the-very-organized-thief-a7016cca",
     "name": "The Very Organized Thief",
     "year": 2014,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=D5ll-zKji4Y",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=D5ll-zKji4Y"
   },
   {
     "id": "the-walking-dead-400-days-402c83b7",
@@ -4381,8 +4336,7 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=35RmGZrqWII&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
-    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+    "playlistUrl": "https://www.youtube.com/watch?v=35RmGZrqWII&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
   },
   {
     "id": "the-walking-dead-michonne-5121b80f",
@@ -4392,7 +4346,9 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=K35V_kiqvLc&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
-    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+    "parent": "the-walking-dead-season-two-ea7f1dd2",
+	"dlc": true,
+    "shortName": "Michonne"
   },
   {
     "id": "the-walking-dead-season-one-9c01fd64",
@@ -4401,18 +4357,16 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
-    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
   },
   {
     "id": "the-walking-dead-season-two-ea7f1dd2",
     "name": "The Walking Dead: Season Two",
     "year": 2013,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=jn6DqpRAj6k&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
-    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/watch?v=jn6DqpRAj6k&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
   },
   {
     "id": "the-walking-dead-the-final-season-8eff225f",
@@ -4421,8 +4375,7 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=dk9fKu2CsVA&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
-    "note": "Окрема гра/сезон у спільному плейлисті The Walking Dead."
+    "playlistUrl": "https://www.youtube.com/watch?v=dk9fKu2CsVA&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
   },
   {
     "id": "the-witcher-bb8c8013",
@@ -4430,7 +4383,7 @@
     "year": 2018,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9c-Bnjw_azGQ7NHVmvLRxG",
     "note": ""
   },
@@ -4440,7 +4393,7 @@
     "year": 2019,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8UtfJUmGLDiQaqGUiqF6Ac",
     "note": ""
   },
@@ -4460,9 +4413,8 @@
     "year": 2015,
     "status": "impressions",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/watch?v=Z_sej-8TZPs",
-    "note": "Окремий плейлист не підтверджено; посилання на відео.",
     "archived": true
   },
   {
@@ -4470,10 +4422,9 @@
     "name": "The Witness",
     "year": 2020,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6PfkxiXLcYv0geBeJzd7oh",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6PfkxiXLcYv0geBeJzd7oh"
   },
   {
     "id": "the-wolf-among-us-3eff8c5c",
@@ -4500,20 +4451,20 @@
     "name": "This War of Mine",
     "year": 2015,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=a3GRlfbHnhA",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "note": "Старі перші враження, архів",
+    "archived": true
   },
   {
     "id": "this-war-of-mine-2020-25ccaf4d",
     "name": "This War of Mine",
     "year": 2020,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf73z0Ku5uObCy4Cwu7-lSaH",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf73z0Ku5uObCy4Cwu7-lSaH"
   },
   {
     "id": "through-the-nightmares-a6f3597f",
@@ -4530,20 +4481,19 @@
     "name": "Through the Woods",
     "year": 2020,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf42coCR2AAyOgdcjNj7tezs",
-    "note": "Мова субтитрів не встановлена."
+    "note": "Українізатор встановлено після першої години гри"
   },
   {
     "id": "timeloop-sink-again-beach-c2551559",
     "name": "Timeloop: Sink Again Beach",
     "year": 2022,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6XtNAvnwGwZGbAaN_aanFR",
-    "note": "Мова субтитрів не встановлена."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6XtNAvnwGwZGbAaN_aanFR"
   },
   {
     "id": "to-the-moon-7d086d1b",
@@ -4560,10 +4510,9 @@
     "name": "Tomato Way",
     "year": 2016,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=cS_hu_B2bxQ",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/watch?v=cS_hu_B2bxQ"
   },
   {
     "id": "tomb-raider-2013-0718ec6c",
@@ -4571,7 +4520,7 @@
     "year": 2013,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8gdklaLWUgHCO6KZ_4fs7l",
     "note": ""
   },
@@ -4580,29 +4529,27 @@
     "name": "Tony Hawk’s Pro Skater 1 + 2",
     "year": 2020,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7PwvSGO1lJHhRWrXcJwd80",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7PwvSGO1lJHhRWrXcJwd80"
   },
   {
     "id": "tukoni-forest-keepers-b7c181fe",
     "name": "Tukoni: Forest Keepers",
     "year": 2026,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLbEXQ8iXfDXs",
-    "note": "Мова субтитрів не встановлена."
+    "subtitles": "ua",
+    "voice": "none",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLbEXQ8iXfDXs"
   },
   {
     "id": "twelve-oclock-785f842d",
     "name": "Twelve o’clock (демо)",
     "year": 2023,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
+    "playlistUrl": "https://youtu.be/g5ezXZ8xMR4?t=870",
     "note":"Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -4610,20 +4557,9 @@
     "name": "Twenty-second: Stories of Underground Kharkiv",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4tFXEoXl2PXahfF7RPF47y",
-    "note": "Мова субтитрів не встановлена."
-  },
-  {
-    "id": "typical-nightmare-9ae0cf25",
-    "name": "Typical Nightmare",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=cNOcwyJH9cA",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4tFXEoXl2PXahfF7RPF47y"
   },
   {
     "id": "uncharted-1-drakes-fortune-1037294d",
@@ -4631,7 +4567,7 @@
     "year": 2020,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7gMRmkuMK5POsvPA6314Sr",
     "note": ""
   },
@@ -4641,7 +4577,7 @@
     "year": 2020,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4m45D3QKbbHSKqxdT20mE9",
     "note": ""
   },
@@ -4649,31 +4585,28 @@
     "id": "uncharted-3-drakes-deception-099ddc92",
     "name": "Uncharted 3: Drake’s Deception",
     "year": 2020,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hyjiuDG7TXuUMTahOL0By",
-    "note": "Статус проходження потребує уточнення."
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hyjiuDG7TXuUMTahOL0By"
   },
   {
     "id": "uncharted-4-a-thiefs-end-452a3f15",
     "name": "Uncharted 4: A Thief’s End",
     "year": 2020,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sg04MY_0gNpIbHkpfJEv8",
-    "note": "Статус проходження потребує уточнення."
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sg04MY_0gNpIbHkpfJEv8"
   },
   {
     "id": "uncharted-the-lost-legacy-9fc2742e",
     "name": "Uncharted: The Lost Legacy",
     "year": 2022,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mebB9LBflAhaCtnILHnuT",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mebB9LBflAhaCtnILHnuT"
   },
   {
     "id": "undertale-80aeb8ed",
@@ -4681,7 +4614,7 @@
     "year": 2016,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-NFzRMVO2xDpho2Z-8PHM-",
     "note": ""
   },
@@ -4690,20 +4623,18 @@
     "name": "Unravel",
     "year": 2016,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9EK9a3T0RG8riGCcKWFcws",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9EK9a3T0RG8riGCcKWFcws"
   },
   {
     "id": "unravel-two-4aa8c7e5",
     "name": "Unravel Two",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70AAgOUScORReOE7Bvpxlm",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70AAgOUScORReOE7Bvpxlm"
   },
   {
     "id": "until-dawn-32eb41ae",
