@@ -4635,26 +4635,14 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70AAgOUScORReOE7Bvpxlm"
-  },
-  {
-    "id": "until-dawn-32eb41ae",
-    "name": "Until Dawn (2015)",
-    "year": 2015,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=jw6iCfk-r4s",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
+  },  {
     "id": "until-dawn-remake-2024-02b9c80e",
-    "name": "Until Dawn (2024)",
+    "name": "Until Dawn Remake (2024)",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dUYiOyxySPY-kEqHnN93H",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dUYiOyxySPY-kEqHnN93H"
   },
   {
     "id": "untitled-goose-game-c089a1f7",
@@ -4663,8 +4651,7 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=9cCPC7hUZuo",
-    "note": "Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=9cCPC7hUZuo"
   },
   {
     "id": "valiant-hearts-the-great-war-95bec847",
@@ -4672,7 +4659,7 @@
     "year": 2015,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_ImF9x9l-AHskENnM8LTVw",
     "note": ""
   },
@@ -4681,40 +4668,37 @@
     "name": "Vampire: The Masquerade – Bloodlines 2",
     "year": 2025,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6yiwIIHwCFyGD1MoPjNXFT",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6yiwIIHwCFyGD1MoPjNXFT"
   },
   {
     "id": "vampyr-910aef2f",
     "name": "Vampyr",
     "year": 2022,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HMZFUPSrwi79wG-GZaG7p",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "note": "Виявив згодом, що видавець гри дуже любить росіян і вирішив не продовжувати далі"
   },
   {
     "id": "verlet-swing-adaba018",
     "name": "Verlet Swing",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=VE_4hdkxBgc",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=VE_4hdkxBgc"
   },
   {
     "id": "viewfinder-7c0143bb",
     "name": "Viewfinder",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LrJlsgr1NoliVwCoG1oYG",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LrJlsgr1NoliVwCoG1oYG"
   },
   {
     "id": "virginia-eb8fb97f",
@@ -4727,34 +4711,23 @@
     "note": ""
   },
   {
-    "id": "vrchat-14c7c47d",
-    "name": "VRChat",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=WrG21a4WwQQ",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
     "id": "warcraft-3-reforged-da9c1238",
     "name": "Warcraft III: Reforged",
     "year": 2020,
     "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5YmnsqaikZ0AKvWQNDPmVG",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5YmnsqaikZ0AKvWQNDPmVG"
   },
   {
     "id": "warcraft-iii-2018-b6b87555",
     "name": "Warcraft III",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=27521",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
   },
   {
     "id": "watch-dogs-2-ab9687f4",
@@ -4762,7 +4735,7 @@
     "year": 2017,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl83tPs-g1P6tVYWLf_uO9dr",
     "note": ""
   },
@@ -4771,7 +4744,7 @@
     "name": "Way",
     "year": 2012,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=YGxapuJpaJk",
     "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
@@ -4780,9 +4753,9 @@
     "id": "we-are-eva-136e90f2",
     "name": "We Are Eva",
     "year": 2023,
-    "status": "unfinished",
-    "subtitles": "none",
-    "voice": "en",
+    "status": "impressions",
+    "subtitles": "ua",
+    "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI",
     "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
   },
@@ -4791,40 +4764,36 @@
     "name": "We Were Here",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=zVh0oTgIC_0&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
-    "note": "У спільному плейлисті We Were Here (1,2,3). Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/watch?v=zVh0oTgIC_0&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb"
   },
   {
     "id": "we-were-here-forever-4-e4bb7761",
     "name": "We Were Here Forever",
     "year": 2022,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5fRRhEjwz866pQxvHuN9R_",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5fRRhEjwz866pQxvHuN9R_"
   },
   {
     "id": "we-were-here-together-a824d656",
     "name": "We Were Here Together",
     "year": 2020,
-    "status": "impressions",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=VIWA_cz3zB8&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
-    "note": "У спільному плейлисті We Were Here (1,2,3)."
+    "playlistUrl": "https://www.youtube.com/watch?v=VIWA_cz3zB8&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb"
   },
   {
     "id": "we-were-here-too-19717bfd",
     "name": "We Were Here Too",
     "year": 2020,
-    "status": "impressions",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=2fsMWqkCO_A&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
-    "note": "У спільному плейлисті We Were Here (1,2,3)."
+    "playlistUrl": "https://www.youtube.com/watch?v=2fsMWqkCO_A&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb"
   },
   {
     "id": "what-remains-of-edith-finch-d8e30988",
