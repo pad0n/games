@@ -224,8 +224,7 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6a6KUnjlSGnfpqX_xEr_Ks",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6a6KUnjlSGnfpqX_xEr_Ks"
   },
   {
     "id": "arizona-sunshine-658844dc",
@@ -292,8 +291,7 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7CNH_QwVWKI0RamLPQ5sH4",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7CNH_QwVWKI0RamLPQ5sH4"
   },
   {
     "id": "assassins-creed-odyssey-5dff923d",
@@ -302,8 +300,7 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9WGICr5AGkN1leG8l_Kdxo",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9WGICr5AGkN1leG8l_Kdxo"
   },
   {
     "id": "assassins-creed-origins-56f2db9e",
@@ -1791,7 +1788,7 @@
     "name": "Heat Guardian",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "ru",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5EfUbeLUMh0pQVImo2UrCr",
     "note": ""
@@ -1802,7 +1799,7 @@
     "year": 2019,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_bYoql-BIJbUQyVw8Eb__P",
     "note": ""
   },
@@ -1811,10 +1808,9 @@
     "name": "Senua’s Saga: Hellblade II",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6mhVRH93pbCjMku-EC1U-2",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6mhVRH93pbCjMku-EC1U-2"
   },
   {
     "id": "hellblade-senuas-sacrifice-e5516eb5",
@@ -1831,26 +1827,15 @@
     "name": "Heralds of the Avirentes",
     "year": 2024,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Uy7NbmNIRbAEggqHqYVw7",
-    "note": "Мова субтитрів не встановлена."
-  },
-  {
-    "id": "higher-or-lower-9a29ee0a",
-    "name": "Higher or Lower",
-    "year": 2016,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=8p0QKGRuGLA",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ua",
+    "voice": "ua",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Uy7NbmNIRbAEggqHqYVw7"
   },
   {
     "id": "hitman-2016-04e37187",
     "name": "HITMAN (2016)",
     "year": 2019,
-    "status": "completed",
+    "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4M3gRUPIjDIpF3xU_zXA3L",
@@ -1860,11 +1845,10 @@
     "id": "hitman-iii-2021-d55af86f",
     "name": "HITMAN 3",
     "year": 2021,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "impressions",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6WwLKxnP0Hs9iK_PK0v6Ok",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6WwLKxnP0Hs9iK_PK0v6Ok"
   },
   {
     "id": "hoglands-796cd0fa",
@@ -1873,7 +1857,7 @@
     "status": "impressions",
     "subtitles": "none",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=6zUNT2hmzYE",
+    "playlistUrl": "https://youtu.be/6zUNT2hmzYE?t=3858",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -1881,19 +1865,19 @@
     "name": "Hogwarts Legacy",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Jatg1y0dtwpULtn-ecWYG",
-    "note": "Мова субтитрів не встановлена."
+    "note": "Із 7 стріму - додано українізатор"
   },
   {
     "id": "hollow-home-6f1065d8",
     "name": "Hollow Home (демо)",
     "year": 2023,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=g5ezXZ8xMR4",
+    "subtitles": "en",
+    "voice": "none",
+    "playlistUrl": "https://youtu.be/g5ezXZ8xMR4?t=9063",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
   {
@@ -1903,8 +1887,7 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gZNsb9uum5bpSIPjCaek4",
-    "note": "Статус проходження потребує уточнення."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gZNsb9uum5bpSIPjCaek4"
   },
   {
     "id": "horizon-zero-dawn-baf36e84",
@@ -1912,7 +1895,7 @@
     "year": 2017,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-2xZEl3JQ_BVgwG2ih1BtL",
     "note": ""
   },
@@ -1932,12 +1915,11 @@
   {
     "id": "house-party-b3b9cc47",
     "name": "House Party",
-    "year": null,
+    "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=x8CYq3wyow0",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=x8CYq3wyow0"
   },
   {
     "id": "i-want-to-believe-540f5849",
@@ -3111,8 +3093,7 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf68vTxaouH73IBf5vWjX6An",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf68vTxaouH73IBf5vWjX6An"
   },
   {
     "id": "puzzles-for-clef-5d9bdec1",
@@ -4746,8 +4727,7 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=YGxapuJpaJk",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=YGxapuJpaJk"
   },
   {
     "id": "we-are-eva-136e90f2",
@@ -4756,8 +4736,7 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI"
   },
   {
     "id": "we-were-here-224d6780",
@@ -4810,10 +4789,9 @@
     "name": "Witch It",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=gRiyo7pn8T4",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=gRiyo7pn8T4"
   },
   {
     "id": "wolfenstein-the-new-order-063b1d70",
@@ -4830,57 +4808,44 @@
     "name": "World of Warcraft",
     "year": 2019,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=UcUiuAMuh9c",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/watch?v=UcUiuAMuh9c"
   },
   {
     "id": "world-war-z-8bba89f4",
     "name": "World War Z",
     "year": 2019,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=aP3XI-Mgr0k",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
-  },
-  {
-    "id": "would-you-rather-ce4ef487",
-    "name": "Would You Rather",
-    "year": 2018,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=nfJ-jrky9HM",
-    "note": "Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "playlistUrl": "https://www.youtube.com/watch?v=aP3XI-Mgr0k"
   },
   {
     "id": "youtubers-life-9910a1d4",
     "name": "Youtubers Life",
     "year": 2016,
     "status": "unfinished",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HxRnFFyGy2u97zPphK1wo",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HxRnFFyGy2u97zPphK1wo"
   },
   {
     "id": "zanzarah-the-hidden-portal-2018-8eed126a",
     "name": "Zanzarah: The Hidden Portal",
     "year": 2018,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
-    "note": "Гра зазначена в тегах відповідної частини 24-годинного ретромарафону; окремий запис/завершення потребує перевірки. Мова субтитрів не встановлена. Окремий плейлист не підтверджено; посилання на відео."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=10588",
+    "note": "Враження під час 24-годинного ретромарафону 2018"
   },
   {
     "id": "game-655c8a14",
-    "name": "Cryostasis: Sleep of Reason",
+    "name": "Анабіоз: Сон розуму",
     "year": 2018,
     "status": "completed",
-    "subtitles": "ru",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-F5qFn_cQWbEl_KlMNO-S9",
     "note": ""
@@ -4908,10 +4873,9 @@
     "name": "Freddi Fish",
     "year": 2020,
     "status": "completed",
-    "subtitles": "none",
-    "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CPsg8UKZp998Qtlql8mQl",
-    "note": "Мова субтитрів не встановлена. Конкретна частина серії потребує уточнення."
+    "subtitles": "ru",
+    "voice": "ru",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CPsg8UKZp998Qtlql8mQl"
   },
   {
     "id": "alan-wake-the-signal-cf0812e6",
@@ -4954,7 +4918,7 @@
     "year": 2019,
     "status": "completed",
     "subtitles": "ua",
-    "voice": "en",
+    "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=vR57YVyEQRY&list=PLo0GuC5uNXl-xt4BXBcuMq9pkYt-iaoob",
     "parent": "metro-exodus-dlc-6cc9f09f",
     "dlc": true,
@@ -4965,39 +4929,36 @@
     "name": "Control: The Foundation",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=UaCf5iJx9R8&list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
     "parent": "control-74d79d40",
     "dlc": true,
-    "shortName": "The Foundation",
-    "note": "Мова субтитрів не встановлена."
+    "shortName": "The Foundation"
   },
   {
     "id": "control-awe-223b1e76",
     "name": "Control: AWE",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=oFEc4EkRXHA&list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
     "parent": "control-74d79d40",
     "dlc": true,
-    "shortName": "AWE",
-    "note": "Мова субтитрів не встановлена."
+    "shortName": "AWE"
   },
   {
     "id": "outlast-whistleblower-480b6cae",
     "name": "Outlast: Whistleblower",
     "year": 2014,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=lw4WjVpoVJE&list=PLo0GuC5uNXl8erl23fRPyQX6brxqB1SZs",
     "parent": "outlast-9a886a24",
     "dlc": true,
-    "shortName": "Whistleblower",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена."
+    "shortName": "Whistleblower"
   },
   {
     "id": "doom-eternal-the-ancient-gods-part-one-c1efc5d2",
@@ -5005,7 +4966,7 @@
     "year": 2020,
     "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/watch?v=RQDvCuv0KfI&list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
     "parent": "doom-eternal-7577aa68",
     "dlc": true,
@@ -5015,31 +4976,29 @@
     "id": "doom-eternal-the-ancient-gods-part-two-4241fda8",
     "name": "DOOM Eternal: The Ancient Gods – Part Two",
     "year": 2021,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/watch?v=4jClXlwtGys&list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
     "parent": "doom-eternal-7577aa68",
     "dlc": true,
-    "shortName": "The Ancient Gods – Part Two",
-    "note": "Статус проходження потребує уточнення."
+    "shortName": "The Ancient Gods – Part Two"
   },
   {
     "id": "little-nightmares-the-depths-0d7ce195",
-    "name": "Little Nightmares: The Depths",
+    "name": "Little Nightmares: Secrets of the Maw",
     "year": 2017,
-    "status": "unfinished",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=smADgnmZkyQ&list=PLo0GuC5uNXl8uksYc5-6pja7pJ27ErGQz",
     "parent": "little-nightmares-832358d8",
     "dlc": true,
-    "shortName": "The Depths",
-    "note": "Статус проходження потребує уточнення. Мова субтитрів не встановлена. Secrets of the Maw, перший розділ. Інші розділи не підтверджені."
+    "shortName": "Secrets of the Maw"
   },
   {
     "id": "resident-evil-7-biohazard-banned-footage-ce5e2814",
-    "name": "Resident Evil 7 biohazard: Banned Footage",
+    "name": "Resident Evil 7 biohazard: Banned Footage Vol 1",
     "year": 2017,
     "status": "impressions",
     "subtitles": "ru",
@@ -5047,54 +5006,50 @@
     "playlistUrl": "https://www.youtube.com/watch?v=MYomCwVBjHA&list=PLo0GuC5uNXl-pZLETZPZuMSMgWwMUjfrO",
     "parent": "resident-evil-7-04b1e55a",
     "dlc": true,
-    "shortName": "Banned Footage",
-    "note": "Точний том (Vol. 1 чи Vol. 2) потребує уточнення."
+    "shortName": "Banned Footage Vol 1"
   },
   {
     "id": "assassin-s-creed-origins-the-hidden-ones-c09d65d0",
     "name": "Assassin’s Creed Origins: The Hidden Ones",
     "year": 2018,
-    "status": "completed",
+    "status": "impressions",
     "subtitles": "ru",
-    "voice": "en",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/watch?v=fs8ZyiTBAyQ&list=PLo0GuC5uNXl_-0BRniARzq9We6vmjcnU9",
     "parent": "assassins-creed-origins-56f2db9e",
     "dlc": true,
-    "shortName": "The Hidden Ones",
-    "note": "Фінальний запис є окремим відео поза основним плейлистом."
+    "shortName": "The Hidden Ones"
   },
   {
     "id": "marvel-s-spider-man-the-heist-18a6449a",
     "name": "Marvel’s Spider-Man: The Heist",
     "year": 2023,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=OwR8qur281A&list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
     "parent": "marvels-spider-man-9c44446a",
     "dlc": true,
-    "shortName": "The Heist",
-    "note": "Мова субтитрів не встановлена."
+    "shortName": "The Heist"
   },
   {
     "id": "marvel-s-spider-man-turf-wars-8b8a9a37",
     "name": "Marvel’s Spider-Man: Turf Wars",
     "year": 2023,
-    "status": "impressions",
-    "subtitles": "none",
+    "status": "completed",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=nMqAL6KhXlo&list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
     "parent": "marvels-spider-man-9c44446a",
     "dlc": true,
-    "shortName": "Turf Wars",
-    "note": "Мова субтитрів не встановлена. Опис відео повторює назву The Heist; завершення Turf Wars потребує уточнення."
+    "shortName": "Turf Wars"
   },
   {
     "id": "the-last-of-us-part-i-left-behind-5587a943",
     "name": "The Last of Us Part I: Left Behind",
     "year": 2023,
     "status": "completed",
-    "subtitles": "ua",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=Vra_9qn09l8&list=PLU_j-pKRjWf6ngLdM5_b20MxW2GUPeEUn",
     "parent": "the-last-of-us-7b2440a4",
@@ -5105,15 +5060,15 @@
     "id": "the-last-of-us-left-behind-103aeedc",
     "name": "The Last of Us: Left Behind",
     "year": 2019,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "status": "completed",
+    "subtitles": "ru",
+    "voice": "ru",
     "playlistUrl": "https://www.youtube.com/watch?v=MLqpKq6-TvY&list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP",
     "parent": "the-last-of-us-2019-160823f4",
     "dlc": true,
     "shortName": "Left Behind",
     "archived": true,
-    "note": "Мова субтитрів не встановлена."
+    "note": "Старе перше проходження, тепер архівне"
   },
   {
     "id": "layers-of-fear-inheritance-b8848618",
@@ -5131,7 +5086,7 @@
     "id": "life-is-strange-before-the-storm-farewell-2072c106",
     "name": "Life is Strange: Before the Storm – Farewell",
     "year": 2018,
-    "status": "impressions",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=TqTjBU-2DwM&list=PLU_j-pKRjWf5FzvCw1qQw7PGnCc2jvzLR",
@@ -5167,27 +5122,25 @@
     "id": "to-the-moon-sigmund-minisode-1-holiday-special-dda34a38",
     "name": "To the Moon: Sigmund Minisode 1 (Holiday Special)",
     "year": 2016,
-    "status": "impressions",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=gGG-B3htak8&list=PLo0GuC5uNXl9pMXb1gfKSTD2wXNdt0rGJ",
     "parent": "to-the-moon-7d086d1b",
     "dlc": true,
-    "shortName": "Sigmund Minisode 1",
-    "note": "Короткий бонусний епізод; факт завершення потребує уточнення."
+    "shortName": "Sigmund Minisode 1"
   },
   {
     "id": "to-the-moon-sigmund-minisode-2-holiday-special-2a4931d3",
     "name": "To the Moon: Sigmund Minisode 2 (Holiday Special)",
     "year": 2016,
-    "status": "impressions",
+    "status": "completed",
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=-LUqnp3BncI",
     "parent": "to-the-moon-7d086d1b",
     "dlc": true,
-    "shortName": "Sigmund Minisode 2",
-    "note": "Короткий бонусний епізод; факт завершення потребує уточнення. Окремий плейлист не підтверджено."
+    "shortName": "Sigmund Minisode 2"
   },
   {
     "id": "s-t-a-l-k-e-r-2-cost-of-hope-76e30c11",
@@ -5241,7 +5194,7 @@
     "id": "astro-bot-winter-wonder-78cdd63b",
     "name": "Astro Bot: Winter Wonder",
     "year": 2025,
-    "status": "impressions",
+    "status": "completed",
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=RRrbOh6ZOMM&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
@@ -5298,7 +5251,6 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "cz",
-    "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr",
-    "note": "Мова субтитрів не встановлена."
+    "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr"
   }
 ]
