@@ -192,11 +192,11 @@
     "id": "antventor-9733f3fa",
     "name": "Antventor",
     "year": 2018,
-    "status": "unfinished",
+    "status": "completed",
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MuOhOJYw6JjtMcqFThcKG",
-    "note": "Писало далі буде, але ніколи так і не було.Українська гра без озвучки."
+    "note": "Українська гра без озвучки. Писало далі буде, але ніколи так і не було."
   },
   {
     "id": "archaica-the-path-of-light-e7f79831",
@@ -1234,7 +1234,7 @@
   },
   {
     "id": "farlanders-0228c2e9",
-    "name": "Farlanders",
+    "name": "Farlanders (демо)",
     "year": 2022,
     "status": "impressions",
     "subtitles": "en",
@@ -1249,8 +1249,7 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA",
-    "note": "В грі немає озвучки."
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA"
   },
   {
     "id": "fez-7c022bbe",
@@ -1855,8 +1854,8 @@
     "name": "HOGLANDS (демо)",
     "year": 2023,
     "status": "impressions",
-    "subtitles": "none",
-    "voice": "en",
+    "subtitles": "ua",
+    "voice": "none",
     "playlistUrl": "https://youtu.be/6zUNT2hmzYE?t=3858",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
   },
@@ -2812,7 +2811,8 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7H8Md2s6tCGX1rv46qx-xW"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7H8Md2s6tCGX1rv46qx-xW",
+	"note": "Українська гра без озвучки"
   },
   {
     "id": "outer-wilds-3a525344",
@@ -2950,7 +2950,7 @@
     "name": "Portal 2 (кооператив)",
     "year": 2020,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=RmfRy9tQqaU",
     "note": "Складні кооп головоломки з підписниками",
@@ -3093,7 +3093,8 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf68vTxaouH73IBf5vWjX6An"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf68vTxaouH73IBf5vWjX6An",
+	"note": "Українська гра без озвучки"
   },
   {
     "id": "puzzles-for-clef-5d9bdec1",
@@ -3290,7 +3291,7 @@
     "name": "RiME",
     "year": 2021,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41IJo7hYaCxu1RoD0ymMk9",
     "note": "В рамках ШБТ турніру по спідранах."
@@ -3475,27 +3476,27 @@
     "name": "Shapik: The Moon Quest",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6n3QIq8vaZxgRwrG3QlsX4",
-	"note": "Українська гра без тексту"
+	"note": "Українська гра без тексту та озвучки"
   },
   {
     "id": "shapik-the-quest-05d11694",
     "name": "Shapik: The Quest",
     "year": 2024,
     "status": "completed",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5kDeyVHFwHQHEvYML9hwzf",
-    "note": "Українська гра без тексту"
+    "note": "Українська гра без тексту та озвучки"
   },
   {
     "id": "shapik-the-quest-c46630ee",
     "name": "Shapik: The Quest (демо)",
     "year": 2022,
     "status": "impressions",
-    "subtitles": "none",
+    "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=4Tk6DDW78-s",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
@@ -3679,15 +3680,6 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9aNUeovwUYfq8ebmKmGiwr"
-  },
-  {
-    "id": "slither-io-fd2d2720",
-    "name": "Slither.io",
-    "year": 2016,
-    "status": "impressions",
-    "subtitles": "none",
-    "voice": "none",
-    "playlistUrl": "https://www.youtube.com/watch?v=2ZSfg27D7I8"
   },
   {
     "id": "soma-c6188531",
@@ -4521,7 +4513,8 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLbEXQ8iXfDXs"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLbEXQ8iXfDXs",
+	"note": "Українська гра без озвучки"
   },
   {
     "id": "twelve-oclock-785f842d",
@@ -4736,7 +4729,8 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI",
+	"note": "Українська гра без озвучки"
   },
   {
     "id": "we-were-here-224d6780",
