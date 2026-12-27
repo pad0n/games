@@ -8,7 +8,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_dPGpgEbuV3vodJb8esVwH"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_dPGpgEbuV3vodJb8esVwH",
+    "aliases": [
+      "сто сорок"
+    ]
   },
   {
     "id": "a-hat-in-time-151fd56f",
@@ -19,7 +22,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=A1KL-gRY7Vw"
+    "playlistUrl": "https://www.youtube.com/watch?v=A1KL-gRY7Vw",
+    "aliases": [
+      "капелюх у часі"
+    ]
   },
   {
     "id": "a-plague-tale-innocence-418557ea",
@@ -31,7 +37,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_kMtO6W-oiHRXi5R969ba1",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "чумна історія невинність",
+      "плейг тейл"
+    ]
   },
   {
     "id": "abzu-18c3c641",
@@ -42,7 +52,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IfmtLEOfT8NZuOVBEfV6b"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IfmtLEOfT8NZuOVBEfV6b",
+    "aliases": [
+      "абзу"
+    ]
   },
   {
     "id": "alan-wake-b9d564f7",
@@ -53,7 +66,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-",
+    "aliases": [
+      "Алан Вейк",
+      "алан вейк 1"
+    ]
   },
   {
     "id": "alan-wake-2-92eec689",
@@ -64,7 +81,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
+    "aliases": [
+      "Алан Вейк 2"
+    ]
   },
   {
     "id": "alan-wake-2-the-final-draft-new-game-77c62fc1",
@@ -78,7 +98,12 @@
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5vtbu7w4IPMdWLsEUZ5u9Y",
     "parent": "alan-wake-2-92eec689",
     "dlc": true,
-    "shortName": "The Final Draft"
+    "shortName": "The Final Draft",
+    "aliases": [
+      "Алан Вейк 2: The Final Draft",
+      "фінальна чернетка",
+      "нью гейм плюс"
+    ]
   },
   {
     "id": "alan-wake-2-night-springs-ee8ca3c1",
@@ -92,7 +117,11 @@
     "playlistUrl": "https://www.youtube.com/watch?v=Wla0NpqdMrg&list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
     "parent": "alan-wake-2-92eec689",
     "dlc": true,
-    "shortName": "Night Springs"
+    "shortName": "Night Springs",
+    "aliases": [
+      "Алан Вейк 2: Night Springs",
+      "найт спрінгс"
+    ]
   },
   {
     "id": "alan-wake-2-the-lake-house-d550b2ed",
@@ -106,7 +135,11 @@
     "playlistUrl": "https://www.youtube.com/watch?v=7Y1KF4MhRew&list=PLU_j-pKRjWf7pCTMCex94Lo7bM29VXosU",
     "parent": "alan-wake-2-92eec689",
     "dlc": true,
-    "shortName": "The Lake House"
+    "shortName": "The Lake House",
+    "aliases": [
+      "Алан Вейк 2: The Lake House",
+      "будинок біля озера"
+    ]
   },
   {
     "id": "alan-wake-c85ce285",
@@ -119,7 +152,11 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl84zQK0Xip3KK62MEkrciit",
     "note": "Старе перше проходження, тепер архівне",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "Алан Вейк",
+      "алан вейк архів"
+    ]
   },
   {
     "id": "alien-isolation-2024-ce521061",
@@ -130,7 +167,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7ljVozJzDx8Lo2qx3UVOj9"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7ljVozJzDx8Lo2qx3UVOj9",
+    "aliases": [
+      "чужий ізоляція"
+    ]
   },
   {
     "id": "alien-isolation-2014-e3ae786c",
@@ -142,8 +182,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=hSPXSznpHMU",
-    "archived": true
-  },  
+    "archived": true,
+    "aliases": [
+      "чужий ізоляція"
+    ]
+  },
   {
     "id": "alone-in-the-dark-2e79074e",
     "name": "Alone in the Dark",
@@ -154,7 +197,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ESUC6AjZCQTbvMwOSrZE6",
-    "note": "Останній стрім вже був з українізатором, якого не було на релізі"
+    "note": "Останній стрім вже був з українізатором, якого не було на релізі",
+    "aliases": [
+      "сам у темряві"
+    ]
   },
   {
     "id": "american-mcgees-alice-2018-cbecc0f5",
@@ -166,7 +212,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=15769",
-    "note": "Гра була на огляді в рамках 24 годинного ретромарафону"
+    "note": "Гра була на огляді в рамках 24 годинного ретромарафону",
+    "aliases": [
+      "аліса макгі"
+    ]
   },
   {
     "id": "amnesia-the-bunker-98bf2ca0",
@@ -178,7 +227,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6VTO_Y46PerEjekqf5_oAA",
-    "note":  "Останній стрім вже був з українізатором, якого не було на релізі"
+    "note": "Останній стрім вже був з українізатором, якого не було на релізі",
+    "aliases": [
+      "амнезія бункер"
+    ]
   },
   {
     "id": "among-the-sleep-bdf2165f",
@@ -190,7 +242,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-HaOc3voAvtIdlCeqRhz41",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "серед сну"
+    ]
   },
   {
     "id": "among-us-00b2a233",
@@ -201,7 +256,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6jwap9OWpLp-2jLnF_uEyo"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6jwap9OWpLp-2jLnF_uEyo",
+    "aliases": [
+      "амонг ас"
+    ]
   },
   {
     "id": "anima-keeper-6892aad5",
@@ -213,7 +271,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://youtu.be/4yneD8xHhso?t=6834",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "аніма кіпер"
+    ]
   },
   {
     "id": "anno-1800-beta-ef608854",
@@ -224,7 +285,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=hJCM9N-nwEc"
+    "playlistUrl": "https://www.youtube.com/watch?v=hJCM9N-nwEc",
+    "aliases": [
+      "анно 1800"
+    ]
   },
   {
     "id": "antventor-9733f3fa",
@@ -236,7 +300,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MuOhOJYw6JjtMcqFThcKG",
-    "note": "Українська гра без озвучки. Писало далі буде, але ніколи так і не було."
+    "note": "Українська гра без озвучки. Писало далі буде, але ніколи так і не було.",
+    "aliases": [
+      "антвентор"
+    ]
   },
   {
     "id": "archaica-the-path-of-light-e7f79831",
@@ -247,7 +314,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=42vgTbfzgJ0"
+    "playlistUrl": "https://www.youtube.com/watch?v=42vgTbfzgJ0",
+    "aliases": [
+      "архаїка шлях світла"
+    ]
   },
   {
     "id": "aris-arcanum-bc3d1b3b",
@@ -259,7 +329,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=iUtlGtOgifY",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "аріс арканум"
+    ]
   },
   {
     "id": "arise-a-simple-story-f18ca398",
@@ -270,7 +343,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6a6KUnjlSGnfpqX_xEr_Ks"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6a6KUnjlSGnfpqX_xEr_Ks",
+    "aliases": [
+      "арайз проста історія"
+    ]
   },
   {
     "id": "arizona-sunshine-658844dc",
@@ -281,7 +357,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=Og80nUsuN3A"
+    "playlistUrl": "https://www.youtube.com/watch?v=Og80nUsuN3A",
+    "aliases": [
+      "аризона саншайн"
+    ]
   },
   {
     "id": "ark-survival-evolved-0291c2fc",
@@ -293,7 +372,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7J6bmRna6bLtcKVvDylXky",
-    "note": "Перші 30 хв грав без українізатора"
+    "note": "Перші 30 хв грав без українізатора",
+    "aliases": [
+      "арк виживання"
+    ]
   },
   {
     "id": "ashen-e616a88b",
@@ -305,7 +387,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=UbPZAHj03Ck",
-    "note": "Стрім перегляду кількох ігор"
+    "note": "Стрім перегляду кількох ігор",
+    "aliases": [
+      "ешен"
+    ]
   },
   {
     "id": "assassins-creed-ab37f6a0",
@@ -317,7 +402,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-9Ck4mVL_zKmPCPn4_40L0",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "асасин крід",
+      "кредо вбивці"
+    ]
   },
   {
     "id": "assassins-creed-2-5a197b1d",
@@ -329,7 +418,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_bWtz5I5HLxawnno_UpTbQ",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "асасин крід 2",
+      "AC2"
+    ]
   },
   {
     "id": "assassins-creed-brotherhood-cd576f73",
@@ -340,7 +433,11 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8W1P2KJw0KvJ7ikJymGfrC"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8W1P2KJw0KvJ7ikJymGfrC",
+    "aliases": [
+      "асасин крід братство",
+      "AC Brotherhood"
+    ]
   },
   {
     "id": "assassins-creed-mirage-73c58a5b",
@@ -351,7 +448,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7CNH_QwVWKI0RamLPQ5sH4"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7CNH_QwVWKI0RamLPQ5sH4",
+    "aliases": [
+      "асасин крід міраж"
+    ]
   },
   {
     "id": "assassins-creed-odyssey-5dff923d",
@@ -362,7 +462,10 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9WGICr5AGkN1leG8l_Kdxo"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9WGICr5AGkN1leG8l_Kdxo",
+    "aliases": [
+      "асасин крід одіссея"
+    ]
   },
   {
     "id": "assassins-creed-origins-56f2db9e",
@@ -374,7 +477,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_-0BRniARzq9We6vmjcnU9",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "асасин крід витоки"
+    ]
   },
   {
     "id": "astro-bot-7bbf20cc",
@@ -385,7 +491,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
+    "aliases": [
+      "астро бот"
+    ]
   },
   {
     "id": "astros-playroom-5246b1b6",
@@ -397,7 +506,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ughnMHM6ZAU6_qOCQKnQW",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "астро плейрум"
+    ]
   },
   {
     "id": "awita-journey-of-hope-fcc2230c",
@@ -409,7 +521,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4grf182HEZdCOO1bjL5IIx",
-	"note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "авіта подорож надії"
+    ]
   },
   {
     "id": "baba-is-you-636b7e58",
@@ -420,7 +535,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf648zBifcG2Ux4g05Y4F_mR"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf648zBifcG2Ux4g05Y4F_mR",
+    "aliases": [
+      "баба із ю"
+    ]
   },
   {
     "id": "back-to-hearth-06d8bc46",
@@ -432,7 +550,10 @@
     "subtitles": "ua",
     "voice": "ua",
     "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=2780",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "бек ту харт"
+    ]
   },
   {
     "id": "balan-wonderworld-2695b22f",
@@ -443,7 +564,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=2RUUl7srAbk"
+    "playlistUrl": "https://www.youtube.com/watch?v=2RUUl7srAbk",
+    "aliases": [
+      "балан вондерворлд"
+    ]
   },
   {
     "id": "baldurs-gate-3-cadbf69f",
@@ -455,7 +579,12 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf77R0deJ_Q_go8nYZZFY76M",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "балдурс гейт 3",
+      "BG3",
+      "брама балдура 3"
+    ]
   },
   {
     "id": "barbie-secret-agent-7e332480",
@@ -466,7 +595,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=ZSWo6d5uorM"
+    "playlistUrl": "https://www.youtube.com/watch?v=ZSWo6d5uorM",
+    "aliases": [
+      "секретний агент барбі"
+    ]
   },
   {
     "id": "batman-the-enemy-within-dc9845e8",
@@ -477,7 +609,10 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl948OF8bWaZe8M8t-RbWhbb"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl948OF8bWaZe8M8t-RbWhbb",
+    "aliases": [
+      "бетмен ворог усередині"
+    ]
   },
   {
     "id": "batman-the-telltale-games-series-ba99c75f",
@@ -489,7 +624,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_sXqlvAEGqYJOU5Eo9jna4",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "бетмен телтейл"
+    ]
   },
   {
     "id": "battlefield-1-a8e98a33",
@@ -501,7 +639,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88_Tmw9jNEa7oAau5zbFLO",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "батлфілд 1",
+      "BF1"
+    ]
   },
   {
     "id": "battlefield-3-aa2f085c",
@@ -512,7 +654,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-KrYaQ3sUeeficv78LQdsi"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-KrYaQ3sUeeficv78LQdsi",
+    "aliases": [
+      "батлфілд 3",
+      "BF3"
+    ]
   },
   {
     "id": "beat-saber-36c61366",
@@ -523,7 +669,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=YznkndEKsdE"
+    "playlistUrl": "https://www.youtube.com/watch?v=YznkndEKsdE",
+    "aliases": [
+      "біт сейбер"
+    ]
   },
   {
     "id": "belko-escape-quest-vr-de56da1a",
@@ -534,7 +683,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=CPB9rqIvRRo"
+    "playlistUrl": "https://www.youtube.com/watch?v=CPB9rqIvRRo",
+    "aliases": [
+      "белко вр"
+    ]
   },
   {
     "id": "bendy-and-the-ink-machine-831e8776",
@@ -545,7 +697,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf56fViSUnM5IFmNYSMIXffq"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf56fViSUnM5IFmNYSMIXffq",
+    "aliases": [
+      "бенді і чорнильна машина"
+    ]
   },
   {
     "id": "beyond-good-and-evil-remastered-74c8d39f",
@@ -556,7 +711,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6kBMiHZueVtnwN9H_P9H0u"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6kBMiHZueVtnwN9H_P9H0u",
+    "aliases": [
+      "поза добром і злом"
+    ]
   },
   {
     "id": "beyond-two-souls-eedad5eb",
@@ -568,7 +726,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Kl9Lch8z2bjcq8uetdjcB",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "за межею дві душі"
+    ]
   },
   {
     "id": "biomutant-8f86d293",
@@ -579,7 +740,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6DByT_h1hlzcf-m9eIwN7N"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6DByT_h1hlzcf-m9eIwN7N",
+    "aliases": [
+      "біомутант"
+    ]
   },
   {
     "id": "bioshock-infinite-8b58dec1",
@@ -591,7 +755,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bTyFXFek4E2zB9RmpQEpa",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "біошок інфініт"
+    ]
   },
   {
     "id": "biped-c24d8e7e",
@@ -602,7 +769,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf78A-ziV_OlBFOj5wMjLDSY"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf78A-ziV_OlBFOj5wMjLDSY",
+    "aliases": [
+      "біпед"
+    ]
   },
   {
     "id": "blacksad-under-the-skin-7ce98e34",
@@ -614,7 +784,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_BRSocK_8x04CR5fjKX9oB",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "блексед під шкірою"
+    ]
   },
   {
     "id": "bloodborne-4f2fc070",
@@ -626,7 +799,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BptomCexfq4sMHN4BGmVS",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "бладборн"
+    ]
   },
   {
     "id": "borderlands-3-04293364",
@@ -637,7 +813,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=SU48rHBV0cQ"
+    "playlistUrl": "https://www.youtube.com/watch?v=SU48rHBV0cQ",
+    "aliases": [
+      "бордерлендс 3"
+    ]
   },
   {
     "id": "boxville-dda8999b",
@@ -649,7 +828,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-kAqrFErMNq6yoS8j1TQl",
-    "note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "боксвіль"
+    ]
   },
   {
     "id": "brothers-a-tale-of-two-sons-remake-e2b8cad7",
@@ -660,7 +842,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UrfnimZZPru7pzTFO020e"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UrfnimZZPru7pzTFO020e",
+    "aliases": [
+      "брати історія двох синів"
+    ]
   },
   {
     "id": "call-of-duty-modern-warfare-2019-a04e927f",
@@ -671,7 +856,11 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl87Rh6pbhopuLzzBPE7q7GZ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl87Rh6pbhopuLzzBPE7q7GZ",
+    "aliases": [
+      "кол оф дьюті модерн варфер",
+      "COD MW 2019"
+    ]
   },
   {
     "id": "call-of-duty-modern-warfare-remastered-74b6b8de",
@@ -683,7 +872,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl90Iuosr2zKn0hOFiKtujCu",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "кол оф дьюті ремастер",
+      "COD MWR"
+    ]
   },
   {
     "id": "call-of-duty-ww-ii-629b8dd1",
@@ -695,7 +888,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5N1cYA8S7TQXKSYMuN7SNk",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "кол оф дьюті друга світова",
+      "COD WW2"
+    ]
   },
   {
     "id": "catfall-236e46d4",
@@ -707,7 +904,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=1397",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "кетфол"
+    ]
   },
   {
     "id": "chained-echoes-406a4b24",
@@ -718,7 +918,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-mTHFyqqq-BAF-mnoYax9"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-mTHFyqqq-BAF-mnoYax9",
+    "aliases": [
+      "чейнд екоз"
+    ]
   },
   {
     "id": "chronicles-of-vipers-65152636",
@@ -729,7 +932,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4R8AYybayqUPj2pFgbxBpS"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4R8AYybayqUPj2pFgbxBpS",
+    "aliases": [
+      "хроніки гадюк"
+    ]
   },
   {
     "id": "cities-skylines-e77ce60a",
@@ -741,7 +947,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl81Pg9A6q_8clR_b2gbz2vg",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "сітіс скайлайнс"
+    ]
   },
   {
     "id": "clair-obscur-expedition-33-24b57c9a",
@@ -752,7 +961,11 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HVVaX9uTDWsaJgRTGiH0v"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HVVaX9uTDWsaJgRTGiH0v",
+    "aliases": [
+      "експедиція 33",
+      "клер обскур"
+    ]
   },
   {
     "id": "clarc-b20ddf9e",
@@ -763,7 +976,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=tZR94CPBbCY"
+    "playlistUrl": "https://www.youtube.com/watch?v=tZR94CPBbCY",
+    "aliases": [
+      "кларк"
+    ]
   },
   {
     "id": "close-to-the-sun-b5ca76fa",
@@ -775,7 +991,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_lZp-HNvIxeSmjfucDkGh2",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "близько до сонця"
+    ]
   },
   {
     "id": "constant-c-457c1c11",
@@ -786,7 +1005,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-ltOX5qjtoTKpLsvTSGucQ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-ltOX5qjtoTKpLsvTSGucQ",
+    "aliases": [
+      "константа сі"
+    ]
   },
   {
     "id": "content-warning-cd3b891a",
@@ -797,7 +1019,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=8LQkS99_1ao"
+    "playlistUrl": "https://www.youtube.com/watch?v=8LQkS99_1ao",
+    "aliases": [
+      "контент ворнінг"
+    ]
   },
   {
     "id": "control-74d79d40",
@@ -808,7 +1033,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
+    "aliases": [
+      "контроль"
+    ]
   },
   {
     "id": "control-071a8fdc",
@@ -820,7 +1048,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=UFB5Y8Gx5QY",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "контрол",
+      "контроль"
+    ]
   },
   {
     "id": "control-resonant-a6d046ea",
@@ -831,7 +1063,10 @@
     "status": "unfinished",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLORt1KezRQe0"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLORt1KezRQe0",
+    "aliases": [
+      "контрол резонант"
+    ]
   },
   {
     "id": "cooking-simulator-f857bdc6",
@@ -842,7 +1077,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=jPico3AseI0"
+    "playlistUrl": "https://www.youtube.com/watch?v=jPico3AseI0",
+    "aliases": [
+      "симулятор кухаря"
+    ]
   },
   {
     "id": "cossacks-3-3-6025962b",
@@ -853,7 +1091,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8-ffk7M5dAoYjd_h3TqsrW"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8-ffk7M5dAoYjd_h3TqsrW",
+    "aliases": [
+      "козаки 3"
+    ]
   },
   {
     "id": "counter-strike-global-offensive-48025967",
@@ -865,7 +1106,12 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=b83ggD--N-s",
-    "note": "Не повірите, грав тоді, коли ще не було українізатора"
+    "note": "Не повірите, грав тоді, коли ще не було українізатора",
+    "aliases": [
+      "кс го",
+      "CSGO",
+      "контр страйк"
+    ]
   },
   {
     "id": "cradle-741527e6",
@@ -876,7 +1122,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9bUtkFNSQOyH-pq4Lh8qwx"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9bUtkFNSQOyH-pq4Lh8qwx",
+    "aliases": [
+      "колиска"
+    ]
   },
   {
     "id": "crash-bandicoot-4-94962eb8",
@@ -888,7 +1137,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf59btoqgOMxJM5c6VIv6S3b",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "краш бандикут 4"
+    ]
   },
   {
     "id": "crimson-desert-ff95855e",
@@ -899,7 +1151,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6LKvUuwoh9IdMzPECkeIHF"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6LKvUuwoh9IdMzPECkeIHF",
+    "aliases": [
+      "багряна пустеля"
+    ]
   },
   {
     "id": "cronos-the-new-dawn-c7f0b384",
@@ -910,7 +1165,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dxJfZ1_aam2Vqvm96jTu6"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dxJfZ1_aam2Vqvm96jTu6",
+    "aliases": [
+      "кронос новий світанок"
+    ]
   },
   {
     "id": "cuphead-b5e7f22e",
@@ -921,7 +1179,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_cBnTl_Ql8BfUPh2dDbdy9"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_cBnTl_Ql8BfUPh2dDbdy9",
+    "aliases": [
+      "капхед"
+    ]
   },
   {
     "id": "cyberpunk-2077-7c6a3995",
@@ -933,7 +1194,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4gipQyN5xIfT-29l3CZ5ex",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Кіберпанк 2077",
+      "CP2077"
+    ]
   },
   {
     "id": "cyberpunk-2077-2-0-0a57e895",
@@ -948,7 +1213,11 @@
     "note": "Окремий погляд на оновлення й українську локалізацію 2023 року.",
     "parent": "cyberpunk-2077-7c6a3995",
     "extra": "update",
-    "shortName": "Update 2.0"
+    "shortName": "Update 2.0",
+    "aliases": [
+      "Кіберпанк 2077: Update 2.0",
+      "кіберпанк оновлення 2.0"
+    ]
   },
   {
     "id": "cyberpunk-2077-phantom-liberty-9d244bea",
@@ -963,7 +1232,12 @@
     "note": "",
     "parent": "cyberpunk-2077-7c6a3995",
     "dlc": true,
-    "shortName": "Phantom Liberty"
+    "shortName": "Phantom Liberty",
+    "aliases": [
+      "Кіберпанк 2077: Phantom Liberty",
+      "фантомна свобода",
+      "ілюзія свободи"
+    ]
   },
   {
     "id": "dangerous-driving-215466fe",
@@ -974,7 +1248,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=uzK3GM0FoR4"
+    "playlistUrl": "https://www.youtube.com/watch?v=uzK3GM0FoR4",
+    "aliases": [
+      "небезпечне водіння"
+    ]
   },
   {
     "id": "dark-carrot-bdc3f6ee",
@@ -986,7 +1263,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=2JOQ1m6UgvM",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "темна морква"
+    ]
   },
   {
     "id": "dark-souls-2-cc4933da",
@@ -998,7 +1278,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6YWNGFYMnnLgpPOlgY-N3s",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "дарк соулс 2",
+      "DS2"
+    ]
   },
   {
     "id": "darksiders-iii-1fae9472",
@@ -1010,7 +1294,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7JBvwOA8kq3-B8Uzq1QPmR",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "дарксайдерс 3"
+    ]
   },
   {
     "id": "days-gone-f7c79dcb",
@@ -1021,7 +1308,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70P44u9ESXPpKJbb_tJx44"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70P44u9ESXPpKJbb_tJx44",
+    "aliases": [
+      "дні минули",
+      "дейз гон"
+    ]
   },
   {
     "id": "dead-island-2-f9555a98",
@@ -1032,7 +1323,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5ACGEGsguKAlPAe-Fbuaj_"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5ACGEGsguKAlPAe-Fbuaj_",
+    "aliases": [
+      "дед айленд 2"
+    ]
   },
   {
     "id": "dead-island-riptide-0c6f5661",
@@ -1043,7 +1337,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=K8wRRPM6Dqo"
+    "playlistUrl": "https://www.youtube.com/watch?v=K8wRRPM6Dqo",
+    "aliases": [
+      "дед айленд ріптайд"
+    ]
   },
   {
     "id": "dead-space-d48d46ed",
@@ -1055,7 +1352,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=vyruqHnjzT4",
-    "note": "Погляд в рамках 24 годинного стріму 2021"
+    "note": "Погляд в рамках 24 годинного стріму 2021",
+    "aliases": [
+      "дед спейс 2008"
+    ]
   },
   {
     "id": "dead-space-remake-151f9821",
@@ -1066,7 +1366,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5U_WVinrBiEI5_IBWHIEZW"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5U_WVinrBiEI5_IBWHIEZW",
+    "aliases": [
+      "дед спейс ремейк"
+    ]
   },
   {
     "id": "death-from-above-1cb002ed",
@@ -1077,7 +1380,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6xVy13g74cshjyZhsiN6kF"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6xVy13g74cshjyZhsiN6kF",
+    "aliases": [
+      "смерть згори"
+    ]
   },
   {
     "id": "death-stranding-aa736948",
@@ -1089,7 +1395,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9snPS85keyYudNKnNRlMel",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "дез стрендінг"
+    ]
   },
   {
     "id": "death-stranding-2-on-the-beach-3b81701b",
@@ -1100,7 +1409,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-L9TNIfLrp_M_NJdUaWZL"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-L9TNIfLrp_M_NJdUaWZL",
+    "aliases": [
+      "дез стрендінг 2"
+    ]
   },
   {
     "id": "deaths-door-57630c4e",
@@ -1111,7 +1423,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7-Lu1CGBL5riU7NfUmcehr"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7-Lu1CGBL5riU7NfUmcehr",
+    "aliases": [
+      "двері смерті"
+    ]
   },
   {
     "id": "deep-rock-galactic-25d353d7",
@@ -1122,7 +1437,11 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=8BP53Z7XW0o"
+    "playlistUrl": "https://www.youtube.com/watch?v=8BP53Z7XW0o",
+    "aliases": [
+      "діп рок галактік",
+      "DRG"
+    ]
   },
   {
     "id": "delusion-out-of-space-6a24bf24",
@@ -1134,7 +1453,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=7630",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "делюжн аут оф спейс"
+    ]
   },
   {
     "id": "demons-souls-cb6d9325",
@@ -1146,7 +1468,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7gUPa2V-AV-y7k5akkQEve",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "демон соулс"
+    ]
   },
   {
     "id": "detention-b5b2da85",
@@ -1157,7 +1482,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gGdohV4i2oj_GgHUl4BAx"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gGdohV4i2oj_GgHUl4BAx",
+    "aliases": [
+      "детеншн"
+    ]
   },
   {
     "id": "detroit-become-human-d3ab4661",
@@ -1169,7 +1497,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-D464oPGsn7OnS49Tp8tL8",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "детройт стати людиною"
+    ]
   },
   {
     "id": "devil-may-cry-5-7c487a9b",
@@ -1181,7 +1512,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9ZRSG35IOiZ-vqWhhqIWX_",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "девіл мей край 5",
+      "DMC5"
+    ]
   },
   {
     "id": "diablo-iv-dbbe2069",
@@ -1192,7 +1527,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TFh4Cq0kXtJ4eIuYmYxXq"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TFh4Cq0kXtJ4eIuYmYxXq",
+    "aliases": [
+      "діабло 4"
+    ]
   },
   {
     "id": "dishonored-2-909bb955",
@@ -1203,7 +1541,10 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9LXR7ArOapSc3NIO1oT6GL"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9LXR7ArOapSc3NIO1oT6GL",
+    "aliases": [
+      "дісхоноред 2"
+    ]
   },
   {
     "id": "dispatch-996840ff",
@@ -1214,7 +1555,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf66VpOveXNBG9tnLsW_ugZY"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf66VpOveXNBG9tnLsW_ugZY",
+    "aliases": [
+      "диспетчер",
+      "діспатч"
+    ]
   },
   {
     "id": "dmc-devil-may-cry-2013-10172a7f",
@@ -1225,7 +1570,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=ymk_yZ2IA1Q"
+    "playlistUrl": "https://www.youtube.com/watch?v=ymk_yZ2IA1Q",
+    "aliases": [
+      "девіл мей край"
+    ]
   },
   {
     "id": "doki-doki-literature-club-8840af79",
@@ -1237,7 +1585,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-GlrCGiR6jYf7PWWUVOmfm",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "докі докі літературний клуб",
+      "DDLC"
+    ]
   },
   {
     "id": "doom-2016-b35e0f8b",
@@ -1249,7 +1601,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_xa4HHTMIBdfrMxq9b3kfY",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "дум 2016"
+    ]
   },
   {
     "id": "doom-eternal-7577aa68",
@@ -1261,7 +1616,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "дум етернал"
+    ]
   },
   {
     "id": "doom-the-dark-ages-673752b6",
@@ -1272,7 +1630,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4f9Wyf5Yn57AkhsfNpnOFM"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4f9Wyf5Yn57AkhsfNpnOFM",
+    "aliases": [
+      "дум темні віки"
+    ]
   },
   {
     "id": "dragons-dogma-2-d90c3033",
@@ -1284,7 +1645,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf512I8AYO4isocz5CHM1b8H",
-	 "note": "Українізатор з'явився на 3му стрімі"
+    "note": "Українізатор з'явився на 3му стрімі",
+    "aliases": [
+      "драгонс догма 2"
+    ]
   },
   {
     "id": "dread-fields-0fbd6f94",
@@ -1295,7 +1659,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLIStm45pKdsY"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLIStm45pKdsY",
+    "aliases": [
+      "дред філдс"
+    ]
   },
   {
     "id": "dying-light-992bbab5",
@@ -1307,7 +1674,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8IjJuW3DbSrDsHtgPYR7Ts",
-    "note": "Остання серія не записалась через технічні неполадки, а сейвів вже не було"
+    "note": "Остання серія не записалась через технічні неполадки, а сейвів вже не було",
+    "aliases": [
+      "даїнг лайт"
+    ]
   },
   {
     "id": "dying-light-2-a29618f1",
@@ -1319,7 +1689,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5ZW_LuPzlejdFWuyd1-V4u",
-    "note": "Проходження перервалось повномашстабним вторгненням"
+    "note": "Проходження перервалось повномашстабним вторгненням",
+    "aliases": [
+      "даїнг лайт 2"
+    ]
   },
   {
     "id": "erra-exordium-10b53618",
@@ -1331,7 +1704,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=ruPJeKB-n8A",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки."
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки.",
+    "aliases": [
+      "ерра екзордіум"
+    ]
   },
   {
     "id": "euro-truck-simulator-2-505c5609",
@@ -1343,7 +1719,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uhnIK38QrQYkXdG1cuuWx",
-    "note": "Розмовні стріми подорожі Українською мапою"
+    "note": "Розмовні стріми подорожі Українською мапою",
+    "aliases": [
+      "євро трак симулятор 2",
+      "ETS2"
+    ]
   },
   {
     "id": "f-e-a-r-d47d00ab",
@@ -1355,7 +1735,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_KzscReKsqc7Al-cvBk0k",
-    "note": "Враження в межах 24-годинного ретромарафону 2018"
+    "note": "Враження в межах 24-годинного ретромарафону 2018",
+    "aliases": [
+      "фір",
+      "FEAR"
+    ]
   },
   {
     "id": "fable-2018-d9d33408",
@@ -1367,7 +1751,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=238",
-    "note": "Враження в межах 24-годинного ретромарафону 2018"
+    "note": "Враження в межах 24-годинного ретромарафону 2018",
+    "aliases": [
+      "фейбл"
+    ]
   },
   {
     "id": "fahrenheit-indigo-prophecy-2018-5ac96e21",
@@ -1380,7 +1767,10 @@
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5oXKwyC_ApA-tes4jT6cMZ",
     "note": "Враження в межах 24-годинного ретромарафону 2018",
-	"archived": true
+    "archived": true,
+    "aliases": [
+      "фаренгейт"
+    ]
   },
   {
     "id": "fahrenheit-indigo-prophecy-2019-7087bc78",
@@ -1392,7 +1782,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-EA-xGNPt1FSEjX0Of6tfD",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фаренгейт"
+    ]
   },
   {
     "id": "fall-guys-3c001d3c",
@@ -1403,7 +1796,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BFm5MphVkuIBST6q-_Cna"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4BFm5MphVkuIBST6q-_Cna",
+    "aliases": [
+      "фол гайс"
+    ]
   },
   {
     "id": "fallout-4-f095ce11",
@@ -1415,7 +1811,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-TOZuy1pvyag4TsDPY8oOF",
-    "note": "В якийсь момент зрозумів, що гра зовсім не така як попередні і дропнув"
+    "note": "В якийсь момент зрозумів, що гра зовсім не така як попередні і дропнув",
+    "aliases": [
+      "фолаут 4"
+    ]
   },
   {
     "id": "far-cry-3-defe7a39",
@@ -1427,7 +1826,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_YL5cGimCr8M3v1V6Khq5y",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фар край 3"
+    ]
   },
   {
     "id": "far-cry-5-7254e1b1",
@@ -1439,7 +1841,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8FLJ-MqTnvT85zfhnSGICa",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фар край 5"
+    ]
   },
   {
     "id": "far-cry-6-dfb403ff",
@@ -1451,7 +1856,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5SRTao6rMlsQmEuVCOSrSV",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фар край 6"
+    ]
   },
   {
     "id": "far-cry-new-dawn-37a758f0",
@@ -1462,7 +1870,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=GKKSUuWn_HY"
+    "playlistUrl": "https://www.youtube.com/watch?v=GKKSUuWn_HY",
+    "aliases": [
+      "фар край новий світанок"
+    ]
   },
   {
     "id": "far-cry-primal-d1ec06a7",
@@ -1474,7 +1885,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9IzomFapL3gURtVEErhtva",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фар край праймал"
+    ]
   },
   {
     "id": "far-lone-sails-ec97d9be",
@@ -1486,7 +1900,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4wbGUcF-0HdUospBFEmZC5",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "самотні вітрила"
+    ]
   },
   {
     "id": "farlanders-0228c2e9",
@@ -1498,7 +1915,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=f6UombZuuUc",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки",
+    "aliases": [
+      "фарлендерс"
+    ]
   },
   {
     "id": "fez-ec254480",
@@ -1509,7 +1929,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf75fGSSEVEyrjNIt5-kbNYA",
+    "aliases": [
+      "фез"
+    ]
   },
   {
     "id": "fez-7c022bbe",
@@ -1521,7 +1944,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8_plVatNGhlBHOjC7U-clx",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "фез"
+    ]
   },
   {
     "id": "fight-life-vanguard-c8cff13a",
@@ -1533,7 +1959,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://youtu.be/4yneD8xHhso?t=922",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки",
+    "aliases": [
+      "файт лайф авангард"
+    ]
   },
   {
     "id": "finding-paradise-fa99d1a8",
@@ -1544,7 +1973,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_uTw1uEIiisDesHY4ORaPd"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_uTw1uEIiisDesHY4ORaPd",
+    "aliases": [
+      "у пошуках раю"
+    ]
   },
   {
     "id": "firewatch-96b34fa9",
@@ -1556,7 +1988,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_jQc2yOHjGbgvK0tHJ4Zrb",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фаєрвотч"
+    ]
   },
   {
     "id": "five-nights-at-freddys-3b7c0482",
@@ -1567,7 +2002,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-scalsCSJyYkilFdciSCpL"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-scalsCSJyYkilFdciSCpL",
+    "aliases": [
+      "п'ять ночей у фредді",
+      "FNAF"
+    ]
   },
   {
     "id": "five-nights-at-freddys-2-c003be52",
@@ -1578,7 +2017,11 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8V-C2dD3rOGcAU_JDMg0OA"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8V-C2dD3rOGcAU_JDMg0OA",
+    "aliases": [
+      "п'ять ночей у фредді 2",
+      "FNAF 2"
+    ]
   },
   {
     "id": "flappy-padon-05a0a761",
@@ -1590,7 +2033,10 @@
     "subtitles": "ua",
     "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=NwS_IJ_qsDE",
-    "note": "Комедійна гра про мене"
+    "note": "Комедійна гра про мене",
+    "aliases": [
+      "флеппі падон"
+    ]
   },
   {
     "id": "floralis-84d42fec",
@@ -1602,7 +2048,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://youtu.be/jfVuQgR9YJI?t=4497",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. Гра без озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. Гра без озвучки",
+    "aliases": [
+      "флораліс"
+    ]
   },
   {
     "id": "fortnite-b4ef5157",
@@ -1613,7 +2062,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=sIpxPg-B_bE"
+    "playlistUrl": "https://www.youtube.com/watch?v=sIpxPg-B_bE",
+    "aliases": [
+      "фортнайт"
+    ]
   },
   {
     "id": "foxtail-c7e12970",
@@ -1625,7 +2077,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=VvjlS_-xN4c",
-    "note": "Українська гра, без озвучки"
+    "note": "Українська гра, без озвучки",
+    "aliases": [
+      "фокстейл"
+    ]
   },
   {
     "id": "fran-bow-6b3ba3fc",
@@ -1637,7 +2092,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9ySgAYMBIhfCyb1Nt2iTA4",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фран боу"
+    ]
   },
   {
     "id": "freedom-planet-8bee9e66",
@@ -1648,7 +2106,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=FC7caVvkmyY"
+    "playlistUrl": "https://www.youtube.com/watch?v=FC7caVvkmyY",
+    "aliases": [
+      "планета свободи"
+    ]
   },
   {
     "id": "frostpunk-c3238d97",
@@ -1660,7 +2121,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6apUEScK5bHl97XULLIyXZ",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "фростпанк"
+    ]
   },
   {
     "id": "frostpunk-2-bcfc553c",
@@ -1671,7 +2135,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=nDWapPbgGbo"
+    "playlistUrl": "https://www.youtube.com/watch?v=nDWapPbgGbo",
+    "aliases": [
+      "фростпанк 2"
+    ]
   },
   {
     "id": "game-of-thrones-telltale-game-series-fc5decf9",
@@ -1683,7 +2150,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8MfRaR06wuoZUaziBrmx0L",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "гра престолів"
+    ]
   },
   {
     "id": "geoguessr-2014-4b44ce7b",
@@ -1694,7 +2164,11 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLNxKCG_Gg43k"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLNxKCG_Gg43k",
+    "aliases": [
+      "геогесер",
+      "геогессер"
+    ]
   },
   {
     "id": "get-even-f7e63158",
@@ -1705,7 +2179,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=zOcB-nyaH7Q"
+    "playlistUrl": "https://www.youtube.com/watch?v=zOcB-nyaH7Q",
+    "aliases": [
+      "гет івен"
+    ]
   },
   {
     "id": "ghost-of-tsushima-9d5bbef1",
@@ -1717,7 +2194,10 @@
     "subtitles": "ru",
     "voice": "jp",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7OKMHRW_n1MoPd5QxRfnV6",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "привид цусіми"
+    ]
   },
   {
     "id": "ghost-of-yotei-9564379c",
@@ -1728,7 +2208,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "jp",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf79Nc-HwPJNF9lOoPLDMM_v"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf79Nc-HwPJNF9lOoPLDMM_v",
+    "aliases": [
+      "привид йотея"
+    ]
   },
   {
     "id": "goat-simulator-9c448368",
@@ -1739,7 +2222,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=2tJ3uOFxJMM"
+    "playlistUrl": "https://www.youtube.com/watch?v=2tJ3uOFxJMM",
+    "aliases": [
+      "симулятор козла"
+    ]
   },
   {
     "id": "god-of-war-2018-42e1f76d",
@@ -1751,7 +2237,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_EypqhZwS96OipQC6jUmNv",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "бог війни",
+      "GoW"
+    ]
   },
   {
     "id": "god-of-war-ragnarok-37fbc808",
@@ -1762,7 +2252,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ped21heWUCd0TJr7_CMu0"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ped21heWUCd0TJr7_CMu0",
+    "aliases": [
+      "бог війни рагнарок"
+    ]
   },
   {
     "id": "gothic-2014-389f3845",
@@ -1775,7 +2268,10 @@
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_43lY-EA7PyH5yCTfyJFba",
     "note": "Після оновлення ноутбука злетіли сейви",
-	"archived": true
+    "archived": true,
+    "aliases": [
+      "готика"
+    ]
   },
   {
     "id": "gothic-2021-0af1605b",
@@ -1786,7 +2282,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "de",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_M2PPEkivM3AHiY4Ux8E4"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_M2PPEkivM3AHiY4Ux8E4",
+    "aliases": [
+      "готика"
+    ]
   },
   {
     "id": "gothic-1-remake-023e173b",
@@ -1798,9 +2297,12 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=JMgggXn6kHI",
-	"note": "Перші пару хв ремейка",
-	"parent": "gothic-2021-0af1605b",
-    "extra": "update"
+    "note": "Перші пару хв ремейка",
+    "parent": "gothic-2021-0af1605b",
+    "extra": "update",
+    "aliases": [
+      "готика 1 ремейк"
+    ]
   },
   {
     "id": "gothic-playable-teaser-12cea08d",
@@ -1813,8 +2315,11 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=EScYe_8rm8U",
     "note": "Перший тизер ремейка",
-	"parent": "gothic-2021-0af1605b",
-    "extra": "update"
+    "parent": "gothic-2021-0af1605b",
+    "extra": "update",
+    "aliases": [
+      "готика тизер"
+    ]
   },
   {
     "id": "grand-theft-auto-v-b17d8d94",
@@ -1827,7 +2332,13 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl92VHu8ioC3dtQkgo_8PXDa",
     "note": "Перша спроба пройти гру, архів",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "ГТА V",
+      "ГТА 5",
+      "GTA V",
+      "GTA 5"
+    ]
   },
   {
     "id": "grand-theft-auto-v-6d10a2ab",
@@ -1839,7 +2350,13 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ki1x0Ctd9E27nxN0tA0NT",
-    "note": "Трохи погравши, вирішив закинути, не моє"
+    "note": "Трохи погравши, вирішив закинути, не моє",
+    "aliases": [
+      "ГТА V",
+      "ГТА 5",
+      "GTA V",
+      "GTA 5"
+    ]
   },
   {
     "id": "grand-theft-auto-vi-c54c1b15",
@@ -1850,7 +2367,13 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLHxdsc08yhtc"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLHxdsc08yhtc",
+    "aliases": [
+      "ГТА VI",
+      "ГТА 6",
+      "GTA VI",
+      "GTA 6"
+    ]
   },
   {
     "id": "grand-theft-auto-san-andreas-2018-f29f77db",
@@ -1862,7 +2385,13 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=23109",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "ГТА: San Andreas",
+      "GTA: San Andreas",
+      "гта сан андреас",
+      "GTA SA"
+    ]
   },
   {
     "id": "gray-dawn-b83156f8",
@@ -1873,7 +2402,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5tmoQoveDiCbeSp-Z-uVET"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5tmoQoveDiCbeSp-Z-uVET",
+    "aliases": [
+      "сірий світанок"
+    ]
   },
   {
     "id": "great-hopes-city-8ab6e1eb",
@@ -1885,7 +2417,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=s3FPf069o5U",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки",
+    "aliases": [
+      "місто великих надій"
+    ]
   },
   {
     "id": "greetings-c0d21c27",
@@ -1896,7 +2431,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=5WPG48KzpsI"
+    "playlistUrl": "https://www.youtube.com/watch?v=5WPG48KzpsI",
+    "aliases": [
+      "привітання"
+    ]
   },
   {
     "id": "grow-home-7c615809",
@@ -1907,7 +2445,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88AIObI3_t0ywoMmzXLtrR"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl88AIObI3_t0ywoMmzXLtrR",
+    "aliases": [
+      "гроу хоум"
+    ]
   },
   {
     "id": "grow-up-27b753c8",
@@ -1918,7 +2459,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_PMfNSqlmXRQTxEK60Nzi5"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_PMfNSqlmXRQTxEK60Nzi5",
+    "aliases": [
+      "гроу ап"
+    ]
   },
   {
     "id": "guardians-of-the-galaxy-the-telltale-series-614ab207",
@@ -1930,7 +2474,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9mEqXMeN4fjJG9MNfqdwgT",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вартові галактики телтейл"
+    ]
   },
   {
     "id": "gym-simulator-ebc29814",
@@ -1942,7 +2489,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=5353",
-    "note": "Стрім перегляду кількох ігор"
+    "note": "Стрім перегляду кількох ігор",
+    "aliases": [
+      "симулятор спортзалу"
+    ]
   },
   {
     "id": "half-life-bd3f7f6f",
@@ -1954,7 +2504,12 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9YD4Bu_72N4473NGiIuvgV",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Халф Лайф",
+      "халф лайф 1",
+      "HL1"
+    ]
   },
   {
     "id": "half-life-2-b5387a46",
@@ -1966,7 +2521,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
-    "note": "Перша серія без українізатора, від другої і до кінця - з ним"
+    "note": "Перша серія без українізатора, від другої і до кінця - з ним",
+    "aliases": [
+      "Халф Лайф 2",
+      "HL2"
+    ]
   },
   {
     "id": "half-life-alyx-2020-71fef7da",
@@ -1979,7 +2538,11 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4snChIJOqwnIROonHGB-s9",
     "note": "Старе перше проходження, до виходу української локалізації",
-	"archived": true
+    "archived": true,
+    "aliases": [
+      "Халф Лайф: Alyx",
+      "халф лайф алікс"
+    ]
   },
   {
     "id": "half-life-alyx-2026-e6200923",
@@ -1990,7 +2553,11 @@
     "status": "unfinished",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4RH9796IblCQxQ29MxK2oD"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4RH9796IblCQxQ29MxK2oD",
+    "aliases": [
+      "Халф Лайф: Alyx",
+      "халф лайф алікс"
+    ]
   },
   {
     "id": "hanako-s-flower-shop-51fbc62c",
@@ -2002,7 +2569,10 @@
     "subtitles": "ua",
     "voice": "ua",
     "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=14117",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "квіткова крамниця ханако"
+    ]
   },
   {
     "id": "hanna-must-run-23051db7",
@@ -2013,7 +2583,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5WV2jTQ7r1959uuXrHxil5"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5WV2jTQ7r1959uuXrHxil5",
+    "aliases": [
+      "ганна має бігти"
+    ]
   },
   {
     "id": "happy-wheels-fe48c281",
@@ -2024,7 +2597,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl97y687wdCqEp3NUMJOb11M"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl97y687wdCqEp3NUMJOb11M",
+    "aliases": [
+      "хеппі вілс"
+    ]
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-ps1-a5ae9481",
@@ -2035,7 +2611,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6O_XdjstPY7BNzl6PiPs4n"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6O_XdjstPY7BNzl6PiPs4n",
+    "aliases": [
+      "Гаррі Поттер and the Chamber of Secrets (PS1)",
+      "гаррі поттер і таємна кімната PS1"
+    ]
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-ps2-446af184",
@@ -2046,7 +2626,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6w-WQe-rJM0OKmlgL9o-nO"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6w-WQe-rJM0OKmlgL9o-nO",
+    "aliases": [
+      "Гаррі Поттер and the Chamber of Secrets (PS2)",
+      "гаррі поттер і таємна кімната PS2"
+    ]
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-923fbcd8",
@@ -2057,7 +2641,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TtNZmVMp98ocZ5gusRsRy"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TtNZmVMp98ocZ5gusRsRy",
+    "aliases": [
+      "Гаррі Поттер and the Chamber of Secrets (PC)",
+      "гаррі поттер і таємна кімната PC"
+    ]
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-pc-2018-2fc10ac4",
@@ -2070,7 +2658,11 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5kh9EeMFyqaOymNfP_npt",
     "note": "Старе перше проходження, тепер архівне",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "Гаррі Поттер and the Philosopher’s Stone (PC)",
+      "гаррі поттер і філософський камінь PC"
+    ]
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-pc-2025-3e038b1f",
@@ -2082,7 +2674,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5y_eZu_UIGkFabmQmTozmN",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Гаррі Поттер and the Philosopher’s Stone (PC)",
+      "гаррі поттер і філософський камінь PC"
+    ]
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-ps1-2021-a5b4499b",
@@ -2095,7 +2691,11 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5uk-Q_0CWP2UgB6nhlOUF3",
     "note": "Старе перше проходження, тепер архівне",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "Гаррі Поттер and the Philosopher’s Stone (PS1)",
+      "гаррі поттер і філософський камінь PS1"
+    ]
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-ps1-2025-7a546fdd",
@@ -2106,7 +2706,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aVH1nEt0zS1nEvRZQNBmW"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aVH1nEt0zS1nEvRZQNBmW",
+    "aliases": [
+      "Гаррі Поттер and the Philosopher’s Stone (PS1)",
+      "гаррі поттер і філософський камінь PS1"
+    ]
   },
   {
     "id": "harry-potter-and-the-philosophers-stone-ps2-7df22c0a",
@@ -2117,7 +2721,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41HXw4tm1dnkBFgexWM5fJ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41HXw4tm1dnkBFgexWM5fJ",
+    "aliases": [
+      "Гаррі Поттер and the Philosopher’s Stone (PS2)",
+      "гаррі поттер і філософський камінь PS2"
+    ]
   },
   {
     "id": "harry-potter-and-the-prisoner-of-azkaban-ps2-aa4cfd81",
@@ -2128,7 +2736,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7tmLarbidskgAIg_TK87JA"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7tmLarbidskgAIg_TK87JA",
+    "aliases": [
+      "Гаррі Поттер and the Prisoner of Azkaban (PS2)",
+      "гаррі поттер і в'язень азкабану PS2"
+    ]
   },
   {
     "id": "harry-potter-and-the-prisoner-of-azkaban-9ca80ba6",
@@ -2139,7 +2751,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uTVEBTM0x5SkRqo1xSBA8"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4uTVEBTM0x5SkRqo1xSBA8",
+    "aliases": [
+      "Гаррі Поттер and the Prisoner of Azkaban (PC)",
+      "гаррі поттер і в'язень азкабану PC"
+    ]
   },
   {
     "id": "hazy-mind-72501d0c",
@@ -2150,7 +2766,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4AyrGPzkV6bGdhiIIZxa_t"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4AyrGPzkV6bGdhiIIZxa_t",
+    "aliases": [
+      "хейзі майнд"
+    ]
   },
   {
     "id": "heat-guardian-6b519b1f",
@@ -2162,7 +2781,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5EfUbeLUMh0pQVImo2UrCr",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "хіт гардіан"
+    ]
   },
   {
     "id": "heavy-rain-6703c3a5",
@@ -2174,7 +2796,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_bYoql-BIJbUQyVw8Eb__P",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "сильний дощ",
+      "хеві рейн"
+    ]
   },
   {
     "id": "hellblade-2-senuas-saga-c127ec8b",
@@ -2185,7 +2811,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6mhVRH93pbCjMku-EC1U-2"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6mhVRH93pbCjMku-EC1U-2",
+    "aliases": [
+      "хеллблейд 2 сага сенуї"
+    ]
   },
   {
     "id": "hellblade-senuas-sacrifice-e5516eb5",
@@ -2197,7 +2826,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl84OW_EHj2wJUP2nxBA1PvS",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "хеллблейд жертва сенуї"
+    ]
   },
   {
     "id": "heralds-of-the-avirentes-c30c05dc",
@@ -2208,7 +2840,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Uy7NbmNIRbAEggqHqYVw7"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Uy7NbmNIRbAEggqHqYVw7",
+    "aliases": [
+      "вісники авірентес"
+    ]
   },
   {
     "id": "hitman-2016-04e37187",
@@ -2220,7 +2855,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4M3gRUPIjDIpF3xU_zXA3L",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "хітмен"
+    ]
   },
   {
     "id": "hitman-iii-2021-d55af86f",
@@ -2231,7 +2869,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6WwLKxnP0Hs9iK_PK0v6Ok"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6WwLKxnP0Hs9iK_PK0v6Ok",
+    "aliases": [
+      "хітмен 3"
+    ]
   },
   {
     "id": "hoglands-796cd0fa",
@@ -2243,7 +2884,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://youtu.be/6zUNT2hmzYE?t=3858",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "хоглендс"
+    ]
   },
   {
     "id": "hogwarts-legacy-72e646ca",
@@ -2255,7 +2899,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Jatg1y0dtwpULtn-ecWYG",
-    "note": "Українізатор з'явився в 7 серії"
+    "note": "Українізатор з'явився в 7 серії",
+    "aliases": [
+      "спадщина гоґвортсу",
+      "хогвартс"
+    ]
   },
   {
     "id": "hollow-home-6f1065d8",
@@ -2267,7 +2915,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://youtu.be/g5ezXZ8xMR4?t=9063",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "голлоу хоум"
+    ]
   },
   {
     "id": "horizon-forbidden-west-9e46bffa",
@@ -2278,7 +2929,12 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gZNsb9uum5bpSIPjCaek4"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gZNsb9uum5bpSIPjCaek4",
+    "aliases": [
+      "Горайзон Forbidden West",
+      "горизонт заборонений захід",
+      "HFW"
+    ]
   },
   {
     "id": "horizon-zero-dawn-baf36e84",
@@ -2290,7 +2946,12 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-2xZEl3JQ_BVgwG2ih1BtL",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Горайзон Zero Dawn",
+      "горизонт нульовий світанок",
+      "HZD"
+    ]
   },
   {
     "id": "horizon-zero-dawn-frozen-wilds-444ae4c9",
@@ -2305,7 +2966,11 @@
     "note": "",
     "parent": "horizon-zero-dawn-baf36e84",
     "dlc": true,
-    "shortName": "The Frozen Wilds"
+    "shortName": "The Frozen Wilds",
+    "aliases": [
+      "Горайзон Zero Dawn: The Frozen Wilds",
+      "замерзлі дикі землі"
+    ]
   },
   {
     "id": "house-party-b3b9cc47",
@@ -2316,7 +2981,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=x8CYq3wyow0"
+    "playlistUrl": "https://www.youtube.com/watch?v=x8CYq3wyow0",
+    "aliases": [
+      "хаус паті"
+    ]
   },
   {
     "id": "i-want-to-believe-540f5849",
@@ -2328,7 +2996,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=3390",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "хочу вірити"
+    ]
   },
   {
     "id": "impostor-factory-80bd2ac1",
@@ -2339,7 +3010,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf71PFV8diWKHUHo7wzNBI92"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf71PFV8diWKHUHo7wzNBI92",
+    "aliases": [
+      "фабрика самозванців"
+    ]
   },
   {
     "id": "in-memory-vr-447cbd97",
@@ -2350,7 +3024,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=EDyRqDra4u8"
+    "playlistUrl": "https://www.youtube.com/watch?v=EDyRqDra4u8",
+    "aliases": [
+      "у пам'яті"
+    ]
   },
   {
     "id": "indiana-jones-and-the-great-circle-b0f129c2",
@@ -2361,7 +3038,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4YljyZKHLTs5npFRz4f2Ba"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4YljyZKHLTs5npFRz4f2Ba",
+    "aliases": [
+      "індіана джонс і велике коло"
+    ]
   },
   {
     "id": "industries-of-titan-892f2372",
@@ -2372,7 +3052,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=b3rj7sa6AZs"
+    "playlistUrl": "https://www.youtube.com/watch?v=b3rj7sa6AZs",
+    "aliases": [
+      "індустрії титана"
+    ]
   },
   {
     "id": "inside-c6ac9272",
@@ -2383,7 +3066,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl89TmLSjJByDaxJn_QhjLWB"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl89TmLSjJByDaxJn_QhjLWB",
+    "aliases": [
+      "інсайд"
+    ]
   },
   {
     "id": "it-takes-two-cef27462",
@@ -2394,7 +3080,11 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pjB1TtI_g3pnFcxhJsrK1"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7pjB1TtI_g3pnFcxhJsrK1",
+    "aliases": [
+      "іт тейкс ту",
+      "потрібні двоє"
+    ]
   },
   {
     "id": "journey-8dfee727",
@@ -2405,7 +3095,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9fnMZGJuCxJN_jRSEUHLWp"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9fnMZGJuCxJN_jRSEUHLWp",
+    "aliases": [
+      "подорож"
+    ]
   },
   {
     "id": "jurassic-world-evolution-032e15a3",
@@ -2416,7 +3109,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4Y23vPFg-GlnQkWWjErfsj"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4Y23vPFg-GlnQkWWjErfsj",
+    "aliases": [
+      "світ юрського періоду"
+    ]
   },
   {
     "id": "jusant-b9214067",
@@ -2427,7 +3123,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-aBEJEBEPGsLWchwknaxJ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-aBEJEBEPGsLWchwknaxJ",
+    "aliases": [
+      "жюзан"
+    ]
   },
   {
     "id": "kena-bridge-of-spirits-139dc055",
@@ -2438,7 +3137,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7fs3CEAbmmd8NIx_QI5HXm"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7fs3CEAbmmd8NIx_QI5HXm",
+    "aliases": [
+      "кена міст духів"
+    ]
   },
   {
     "id": "kingdom-come-deliverance-5eb512af",
@@ -2449,7 +3151,11 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "cz",
-    "playlistUrl": "https://www.youtube.com/watch?v=GQEMPssPIEI&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr"
+    "playlistUrl": "https://www.youtube.com/watch?v=GQEMPssPIEI&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr",
+    "aliases": [
+      "кінгдом кам деліверенс",
+      "KCD"
+    ]
   },
   {
     "id": "knights-of-the-temple-infernal-crusade-342dd013",
@@ -2461,7 +3167,10 @@
     "subtitles": "ua",
     "voice": "ua",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EpIzqyuKVPwkX4vLKcE4B",
-    "note": "Я в цій грі озвучив антагоніста"
+    "note": "Я в цій грі озвучив антагоніста",
+    "aliases": [
+      "лицарі храму"
+    ]
   },
   {
     "id": "knock-knock-60e84057",
@@ -2472,7 +3181,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=AgnJkpyGEec"
+    "playlistUrl": "https://www.youtube.com/watch?v=AgnJkpyGEec",
+    "aliases": [
+      "тук тук"
+    ]
   },
   {
     "id": "kona-fdc9d488",
@@ -2483,7 +3195,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8XEBTYIS4zkm0Gxal25U4l"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8XEBTYIS4zkm0Gxal25U4l",
+    "aliases": [
+      "кона"
+    ]
   },
   {
     "id": "l-a-noire-03f655b2",
@@ -2494,7 +3209,11 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4oyS3vdslD32rTiEfqirGE"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4oyS3vdslD32rTiEfqirGE",
+    "aliases": [
+      "ла нуар",
+      "LA Noire"
+    ]
   },
   {
     "id": "lake-a1505da5",
@@ -2506,7 +3225,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7oQUMyofnQWGCp1qy_DjsP",
-    "note": "Основну частину пройшов якраз до повномашстабки, тому субтитри смердючою ще"
+    "note": "Основну частину пройшов якраз до повномашстабки, тому субтитри смердючою ще",
+    "aliases": [
+      "озеро"
+    ]
   },
   {
     "id": "last-day-of-june-bae1cc6d",
@@ -2518,7 +3240,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9oNLsALZtBSV7gTF3wAAQ2",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "останній день червня"
+    ]
   },
   {
     "id": "layers-of-fear-fd248362",
@@ -2529,7 +3254,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_H2bhJbAQ8EaD1k6S0std0"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_H2bhJbAQ8EaD1k6S0std0",
+    "aliases": [
+      "шари страху"
+    ]
   },
   {
     "id": "layers-of-fear-2-46b73e00",
@@ -2541,7 +3269,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-FgzXqxsC96tyVxUmKZjmU",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "шари страху 2"
+    ]
   },
   {
     "id": "layers-of-fear-2023-72f5889e",
@@ -2553,7 +3284,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4XXKTMmlfpOXkpBhjWCK3O",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "шари страху ремейк"
+    ]
   },
   {
     "id": "lethal-company-08bbc116",
@@ -2564,7 +3298,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=LakbnBIQDQs"
+    "playlistUrl": "https://www.youtube.com/watch?v=LakbnBIQDQs",
+    "aliases": [
+      "летал компані"
+    ]
   },
   {
     "id": "lies-of-p-1f485b8d",
@@ -2575,7 +3312,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7j7e_IwVbIzuGV27qptHVZ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7j7e_IwVbIzuGV27qptHVZ",
+    "aliases": [
+      "брехня пі"
+    ]
   },
   {
     "id": "life-is-strange-9f3534de",
@@ -2587,7 +3327,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-1HgsSOQhjjVhd7IObPuFz",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "життя дивне",
+      "LiS"
+    ]
   },
   {
     "id": "life-is-strange-2-cb1d381a",
@@ -2599,7 +3343,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7n5WHkyXz5l4Tp1WTos8Hy",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "життя дивне 2",
+      "LiS2"
+    ]
   },
   {
     "id": "life-is-strange-before-the-storm-7098ed53",
@@ -2611,7 +3359,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5FzvCw1qQw7PGnCc2jvzLR",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "життя дивне перед бурею"
+    ]
   },
   {
     "id": "life-is-strange-double-exposure-a363f414",
@@ -2622,7 +3373,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7cYxqvna-OfIyqMH9bHbrC"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7cYxqvna-OfIyqMH9bHbrC",
+    "aliases": [
+      "життя дивне подвійна експозиція"
+    ]
   },
   {
     "id": "life-is-strange-reunion-c9c2b1cf",
@@ -2633,7 +3387,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5awa8yeU9_7wxNU9TtQxOv"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5awa8yeU9_7wxNU9TtQxOv",
+    "aliases": [
+      "життя дивне возз'єднання"
+    ]
   },
   {
     "id": "life-is-strange-true-colors-b33d06ea",
@@ -2644,7 +3401,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UARxth9r_L8USiC3swsap"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UARxth9r_L8USiC3swsap",
+    "aliases": [
+      "життя дивне справжні кольори"
+    ]
   },
   {
     "id": "lifeless-planet-83dba677",
@@ -2655,7 +3415,10 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5JYxT8OhnE1fSMOAMiimx"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_5JYxT8OhnE1fSMOAMiimx",
+    "aliases": [
+      "безжиттєва планета"
+    ]
   },
   {
     "id": "lilly-looking-through-760ccb69",
@@ -2666,7 +3429,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=yPh2Uby3SF8"
+    "playlistUrl": "https://www.youtube.com/watch?v=yPh2Uby3SF8",
+    "aliases": [
+      "ліллі лукінг тру"
+    ]
   },
   {
     "id": "limbo-9a32199e",
@@ -2677,8 +3443,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ldu95YkgPpaZFjkp0IVAA"
-	},
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5Ldu95YkgPpaZFjkp0IVAA",
+    "aliases": [
+      "лімбо"
+    ]
+  },
   {
     "id": "little-inferno-817a96f7",
     "name": "Little Inferno",
@@ -2688,7 +3457,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=TRge1dXWwFo"
+    "playlistUrl": "https://www.youtube.com/watch?v=TRge1dXWwFo",
+    "aliases": [
+      "маленьке пекло"
+    ]
   },
   {
     "id": "little-kite-111fd56a",
@@ -2699,7 +3471,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7KryKt8EMoHwQsdmiC_QcS"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7KryKt8EMoHwQsdmiC_QcS",
+    "aliases": [
+      "маленький повітряний змій"
+    ]
   },
   {
     "id": "little-misfortune-7787f820",
@@ -2710,7 +3485,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf57YGWTNpUQoQI6rBeFXuTj"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf57YGWTNpUQoQI6rBeFXuTj",
+    "aliases": [
+      "маленька халепа"
+    ]
   },
   {
     "id": "little-nightmares-832358d8",
@@ -2722,7 +3500,10 @@
     "subtitles": "ru",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8uksYc5-6pja7pJ27ErGQz",
-    "note": "В грі майже немає тексту, але я тоді ідіот все ще обрав грати кацапетівською, мда"
+    "note": "В грі майже немає тексту, але я тоді ідіот все ще обрав грати кацапетівською, мда",
+    "aliases": [
+      "маленькі кошмари"
+    ]
   },
   {
     "id": "little-nightmares-2-ad213b20",
@@ -2733,7 +3514,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5GhQ_NvD0T6d18iTfNgmQA"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5GhQ_NvD0T6d18iTfNgmQA",
+    "aliases": [
+      "маленькі кошмари 2"
+    ]
   },
   {
     "id": "little-nightmares-3-cdd40559",
@@ -2744,7 +3528,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6p1twxVxaE4sRgpszi4uiH"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6p1twxVxaE4sRgpszi4uiH",
+    "aliases": [
+      "маленькі кошмари 3"
+    ]
   },
   {
     "id": "little-thieves-72519251",
@@ -2756,7 +3543,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=FIZUZd4D33s",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки",
+    "aliases": [
+      "маленькі злодії"
+    ]
   },
   {
     "id": "littlebigplanet-efffe335",
@@ -2767,7 +3557,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=lzmzhl2FaZE"
+    "playlistUrl": "https://www.youtube.com/watch?v=lzmzhl2FaZE",
+    "aliases": [
+      "літл біг планет",
+      "LBP"
+    ]
   },
   {
     "id": "lucius-13d55958",
@@ -2778,7 +3572,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=iAA0gD7ANYE"
+    "playlistUrl": "https://www.youtube.com/watch?v=iAA0gD7ANYE",
+    "aliases": [
+      "люціус"
+    ]
   },
   {
     "id": "mad-nords-probably-an-epic-quest-b6c7e220",
@@ -2790,7 +3587,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9JxWnTwXbqgyqHjHKy12Oi",
-    "note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "шалені норди"
+    ]
   },
   {
     "id": "madagascar-104b0c99",
@@ -2801,7 +3601,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4sjax5qWdILEQUvlqCWN8q"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4sjax5qWdILEQUvlqCWN8q",
+    "aliases": [
+      "мадагаскар"
+    ]
   },
   {
     "id": "madagascar-2018-c2eeca18",
@@ -2814,7 +3617,10 @@
     "voice": "ru",
     "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=6147",
     "note": "Враження під час 24-годинного ретромарафону 2018",
-	"archived": true
+    "archived": true,
+    "aliases": [
+      "мадагаскар"
+    ]
   },
   {
     "id": "mafia-2-31aa02fe",
@@ -2825,7 +3631,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4X5nZA7twKXVJwQfpOZduy"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4X5nZA7twKXVJwQfpOZduy",
+    "aliases": [
+      "мафія 2"
+    ]
   },
   {
     "id": "mafia-definitive-edition-41572c51",
@@ -2836,7 +3645,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6QD2zKMEh_PeOiW4KZf_U2"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6QD2zKMEh_PeOiW4KZf_U2",
+    "aliases": [
+      "мафія ремейк"
+    ]
   },
   {
     "id": "mafia-the-city-of-lost-heaven-28f9d4e2",
@@ -2847,7 +3659,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aY2wBboBD5xhig8zF_uHN"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7aY2wBboBD5xhig8zF_uHN",
+    "aliases": [
+      "мафія 1"
+    ]
   },
   {
     "id": "mafia-the-city-of-lost-heaven-2018-a32b101d",
@@ -2860,7 +3675,10 @@
     "voice": "ru",
     "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=9863",
     "note": "Враження під час 24-годинного ретромарафону 2018",
-	"archived": true
+    "archived": true,
+    "aliases": [
+      "мафія 1"
+    ]
   },
   {
     "id": "mafia-the-old-country-e8cfbc3b",
@@ -2871,7 +3689,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "it",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7AstJQYGleznb-JCoCDjOO"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7AstJQYGleznb-JCoCDjOO",
+    "aliases": [
+      "мафія стара країна"
+    ]
   },
   {
     "id": "manor-lords-c691a806",
@@ -2883,7 +3704,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf61fLrT8KykPIIuDGa4R4iG",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "манор лордс"
+    ]
   },
   {
     "id": "marvel-s-wolverine-a788355d",
@@ -2894,7 +3718,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLHnECbOHgjuE"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLHnECbOHgjuE",
+    "aliases": [
+      "росомаха"
+    ]
   },
   {
     "id": "marvels-guardians-of-the-galaxy-22b10639",
@@ -2906,7 +3733,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf59OYk0oCj-AIJUu5jA11cV",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вартові галактики марвел"
+    ]
   },
   {
     "id": "marvels-spider-man-9c44446a",
@@ -2918,7 +3748,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "людина павук"
+    ]
   },
   {
     "id": "marvels-spider-man-2-a22598e1",
@@ -2929,7 +3762,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf602raL2MsfqfJtkQTMiGZk"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf602raL2MsfqfJtkQTMiGZk",
+    "aliases": [
+      "людина павук 2"
+    ]
   },
   {
     "id": "marvels-spider-man-miles-morales-1e494a96",
@@ -2941,7 +3777,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6LxHzxxHnV3CT8_xHs7TSX",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "людина павук майлз моралес"
+    ]
   },
   {
     "id": "max-payne-2018-aff06bf5",
@@ -2953,7 +3792,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=4827",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "макс пейн"
+    ]
   },
   {
     "id": "max-the-curse-of-brotherhood-517ea270",
@@ -2965,7 +3807,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_p_PmhpTmGej9yh8rK9GBE",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "макс прокляття братства"
+    ]
   },
   {
     "id": "mcpixel-ce4511f1",
@@ -2976,7 +3821,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8r5hXCT1qsR1BMAt7iPtgI"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8r5hXCT1qsR1BMAt7iPtgI",
+    "aliases": [
+      "макпіксель"
+    ]
   },
   {
     "id": "metal-gear-solid-56f38207",
@@ -2988,7 +3836,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7DNveUo-Bd2LiYcQJNCpDi",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "метал гір солід",
+      "MGS"
+    ]
   },
   {
     "id": "metal-gear-solid-delta-snake-eater-8326fa4d",
@@ -3000,7 +3852,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6e1k9CrxZD3a2bIg4shNbO",
-    "note": "Українізатор з'явився уже в 2 серії"
+    "note": "Українізатор з'явився уже в 2 серії",
+    "aliases": [
+      "метал гір солід дельта",
+      "MGS3"
+    ]
   },
   {
     "id": "metal-hellsinger-8d136ed8",
@@ -3011,7 +3867,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ESsKnxOzrt7e30wnKlDbk"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4ESsKnxOzrt7e30wnKlDbk",
+    "aliases": [
+      "метал хеллсінгер"
+    ]
   },
   {
     "id": "metro-2033-redux-9650ee86",
@@ -3022,7 +3881,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8guabijwSv3V4eOJ7itBpQ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8guabijwSv3V4eOJ7itBpQ",
+    "aliases": [
+      "Метро 2033 Redux",
+      "метро 2033 редукс"
+    ]
   },
   {
     "id": "metro-exodus-dlc-6cc9f09f",
@@ -3034,7 +3897,12 @@
     "subtitles": "ua",
     "voice": "ua",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-xt4BXBcuMq9pkYt-iaoob",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Метро Exodus",
+      "метро вихід",
+      "метро екзодус"
+    ]
   },
   {
     "id": "metro-exodus-sam-s-story-d2ed4072",
@@ -3048,7 +3916,11 @@
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4-SRSqoK5raDjc0oQxsg7M",
     "parent": "metro-exodus-dlc-6cc9f09f",
     "dlc": true,
-    "shortName": "Sam’s Story"
+    "shortName": "Sam’s Story",
+    "aliases": [
+      "Метро Exodus: Sam’s Story",
+      "історія сема"
+    ]
   },
   {
     "id": "metro-last-light-redux-16a59698",
@@ -3059,7 +3931,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_nNNBoVdN8KjJE5-ICtlll"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_nNNBoVdN8KjJE5-ICtlll",
+    "aliases": [
+      "Метро: Last Light Redux",
+      "метро останній промінь"
+    ]
   },
   {
     "id": "minecraft-2016-bd636ad9",
@@ -3070,7 +3946,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9VhaFgpyn6BJsfCK2xYf4B"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9VhaFgpyn6BJsfCK2xYf4B",
+    "aliases": [
+      "Майнкрафт"
+    ]
   },
   {
     "id": "minecraft-2020-6de3bbac",
@@ -3082,9 +3961,13 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLFtPQU_qN1GI",
-	"parent": "minecraft-2016-bd636ad9",
-    "dlc": true,
-    "shortName": "Minecraft VR"
+    "parent": "minecraft-2016-bd636ad9",
+    "shortName": "Minecraft VR",
+    "extra": "vr",
+    "aliases": [
+      "Майнкрафт VR",
+      "майнкрафт вр"
+    ]
   },
   {
     "id": "minecraft-kill-the-runner-41c9506c",
@@ -3096,9 +3979,13 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8M-bKPNxhUIvBJXh02qSqF",
-	"parent": "minecraft-2016-bd636ad9",
-    "dlc": true,
-    "shortName": "Kill the Runner (карта)"
+    "parent": "minecraft-2016-bd636ad9",
+    "shortName": "Kill the Runner",
+    "extra": "map",
+    "aliases": [
+      "Майнкрафт: Kill the Runner (карта)",
+      "вбий бігуна"
+    ]
   },
   {
     "id": "minecraft-abd32d9a",
@@ -3110,9 +3997,14 @@
     "subtitles": "ru",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLC7D221D9496CAD48",
-	"parent": "minecraft-2016-bd636ad9",
-    "dlc": true,
-    "shortName": "Ultra Hardcore"
+    "parent": "minecraft-2016-bd636ad9",
+    "shortName": "Ultra Hardcore",
+    "extra": "mode",
+    "aliases": [
+      "Майнкрафт: Ultra Hardcore",
+      "ультра хардкор",
+      "UHC"
+    ]
   },
   {
     "id": "minez-5622cbbb",
@@ -3124,9 +4016,12 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HnME-8zgoQbKYyVF-MDoO",
-	"parent": "minecraft-2016-bd636ad9",
-    "dlc": true,
-    "shortName": "MineZ"
+    "parent": "minecraft-2016-bd636ad9",
+    "shortName": "MineZ",
+    "extra": "mode",
+    "aliases": [
+      "майн зет"
+    ]
   },
   {
     "id": "mirrors-edge-7b4d17aa",
@@ -3138,7 +4033,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9iVNlbSDwmEHZHP075ec29",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "мірорс едж"
+    ]
   },
   {
     "id": "mirrors-edge-catalyst-c7b48f6a",
@@ -3150,7 +4048,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8Sv2OdkvykgDMmnI67zGiT",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "мірорс едж каталізатор"
+    ]
   },
   {
     "id": "mirrors-edge-catalyst-5b71c381",
@@ -3162,10 +4063,13 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=ukxWrovGZMg",
-	"parent": "mirrors-edge-catalyst-c7b48f6a",
+    "parent": "mirrors-edge-catalyst-c7b48f6a",
     "dlc": true,
     "shortName": "Catalyst (демо)",
-	"note": "Дорелізна демка"
+    "note": "Дорелізна демка",
+    "aliases": [
+      "каталізатор демо"
+    ]
   },
   {
     "id": "missi-30697875",
@@ -3177,7 +4081,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://youtu.be/g-ff_oejRX8?t=1728",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "міссі"
+    ]
   },
   {
     "id": "mortal-kombat-x-b51367ed",
@@ -3188,7 +4095,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=y8Jfu_pdcwM"
+    "playlistUrl": "https://www.youtube.com/watch?v=y8Jfu_pdcwM",
+    "aliases": [
+      "мортал комбат 10",
+      "MKX"
+    ]
   },
   {
     "id": "mouse-p-i-for-hire-b0c65df7",
@@ -3199,7 +4110,10 @@
     "status": "unfinished",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Sc_3ZWZEo1aGFAp2gIXQ3"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Sc_3ZWZEo1aGFAp2gIXQ3",
+    "aliases": [
+      "миша приватний детектив"
+    ]
   },
   {
     "id": "mutant-year-zero-b157615d",
@@ -3211,7 +4125,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=uqd-PHgOsm0",
-    "note": "Враження під час 24-годинного стріму 2021"
+    "note": "Враження під час 24-годинного стріму 2021",
+    "aliases": [
+      "мутант дорога до едему"
+    ]
   },
   {
     "id": "my-friend-pedro-c0c44047",
@@ -3222,7 +4139,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_kXF3HtoumNFzvPmNj-ak1"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_kXF3HtoumNFzvPmNj-ak1",
+    "aliases": [
+      "мій друг педро"
+    ]
   },
   {
     "id": "need-for-speed-most-wanted-2005-8aabfc8f",
@@ -3233,7 +4153,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=w49Gc22I_0Y"
+    "playlistUrl": "https://www.youtube.com/watch?v=w49Gc22I_0Y",
+    "aliases": [
+      "нід фор спід мост вонтед",
+      "NFS MW"
+    ]
   },
   {
     "id": "need-for-speed-payback-2191b26d",
@@ -3245,7 +4169,11 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=3S7TDyjog08",
-    "note": "Враження під час 24-годинного стріму 2021"
+    "note": "Враження під час 24-годинного стріму 2021",
+    "aliases": [
+      "нід фор спід пейбек",
+      "NFS Payback"
+    ]
   },
   {
     "id": "neurosa-prelude-b8692d40",
@@ -3256,7 +4184,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=W4tz11Ttpgg"
+    "playlistUrl": "https://www.youtube.com/watch?v=W4tz11Ttpgg",
+    "aliases": [
+      "невроза прелюдія"
+    ]
   },
   {
     "id": "neverending-nightmares-61b7adc9",
@@ -3267,7 +4198,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-tVDNst0xkV20XtSzWhiD3"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-tVDNst0xkV20XtSzWhiD3",
+    "aliases": [
+      "нескінченні кошмари"
+    ]
   },
   {
     "id": "neverhood-e06529fa",
@@ -3279,7 +4213,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7oiw7Q8AOUulmJCUqsdYqV",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "неверхуд"
+    ]
   },
   {
     "id": "nier-replicant-d9afe165",
@@ -3290,7 +4227,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "jp",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5393ZMwm3z5Clx1yF3JzNL"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5393ZMwm3z5Clx1yF3JzNL",
+    "aliases": [
+      "нір реплікант"
+    ]
   },
   {
     "id": "night-in-the-woods-9bb6548c",
@@ -3301,7 +4241,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl81biuJE4Rup-JUifZGCGp8"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl81biuJE4Rup-JUifZGCGp8",
+    "aliases": [
+      "ніч у лісі"
+    ]
   },
   {
     "id": "njorun-s-will-ff6141d5",
@@ -3313,7 +4256,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=L-wp9KgtxxI",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки",
+    "aliases": [
+      "воля ньорун"
+    ]
   },
   {
     "id": "nobody-wants-to-die-fc91d437",
@@ -3324,7 +4270,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CJneKJppAsXZPaqL3jmGI"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CJneKJppAsXZPaqL3jmGI",
+    "aliases": [
+      "ніхто не хоче помирати"
+    ]
   },
   {
     "id": "oberty-11eebac7",
@@ -3336,7 +4285,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://youtu.be/2JOQ1m6UgvM?t=4694",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки. В грі немає озвучки",
+    "aliases": [
+      "оберті"
+    ]
   },
   {
     "id": "observer-a5e42ac8",
@@ -3348,7 +4300,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-2mKyeSalqrtRJIli7EVSk",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "спостерігач"
+    ]
   },
   {
     "id": "octodad-dadliest-catch-7531f3c7",
@@ -3360,7 +4315,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-fiyFWHatsnRzjiIDQY5WW",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "октодед"
+    ]
   },
   {
     "id": "one-hour-one-life-509323af",
@@ -3372,7 +4330,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=15995",
-    "note": "Стрім перегляду кількох ігор"
+    "note": "Стрім перегляду кількох ігор",
+    "aliases": [
+      "одна година одне життя"
+    ]
   },
   {
     "id": "ori-and-the-blind-forest-ee489486",
@@ -3384,7 +4345,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9auX75k3ZceA_H-Mi3bJw2",
-    "note": "Бомбануло і я закинув. Перепройшов сам для себе через 12 років і теж ледь не розбив геймпад"
+    "note": "Бомбануло і я закинув. Перепройшов сам для себе через 12 років і теж ледь не розбив геймпад",
+    "aliases": [
+      "орі та сліпий ліс"
+    ]
   },
   {
     "id": "ostriv-640fa231",
@@ -3396,7 +4360,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7H8Md2s6tCGX1rv46qx-xW",
-	"note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "острів"
+    ]
   },
   {
     "id": "outer-wilds-3a525344",
@@ -3408,7 +4375,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ftOhq4bcv-pu91zhwzmDJ",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "аутер вайлдс"
+    ]
   },
   {
     "id": "outlast-9a886a24",
@@ -3419,7 +4389,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8erl23fRPyQX6brxqB1SZs"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8erl23fRPyQX6brxqB1SZs",
+    "aliases": [
+      "аутласт"
+    ]
   },
   {
     "id": "outlast-2-e54ddf7d",
@@ -3431,7 +4404,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_YL-iJKZMVsBQRb0JEtq_d",
-    "note": "Демка була англійською, саму гру проходив з ру сабами :("
+    "note": "Демка була англійською, саму гру проходив з ру сабами :(",
+    "aliases": [
+      "аутласт 2"
+    ]
   },
   {
     "id": "outriders-edbe2b3f",
@@ -3442,7 +4418,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "pl",
-    "playlistUrl": "https://www.youtube.com/watch?v=90JzP6z5YFM"
+    "playlistUrl": "https://www.youtube.com/watch?v=90JzP6z5YFM",
+    "aliases": [
+      "аутрайдери"
+    ]
   },
   {
     "id": "overcooked-2-7bd581b7",
@@ -3453,7 +4432,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=0iIejsUTXI8"
+    "playlistUrl": "https://www.youtube.com/watch?v=0iIejsUTXI8",
+    "aliases": [
+      "оверкукед 2"
+    ]
   },
   {
     "id": "owlboy-91b065e6",
@@ -3464,7 +4446,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl849ze87BaeKQ9_RpcJjxIa"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl849ze87BaeKQ9_RpcJjxIa",
+    "aliases": [
+      "совеня"
+    ]
   },
   {
     "id": "oxenfree-64788337",
@@ -3475,7 +4460,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-B72XRApHA3y-R6wr4sRDR"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-B72XRApHA3y-R6wr4sRDR",
+    "aliases": [
+      "оксенфрі"
+    ]
   },
   {
     "id": "oxenfree-ii-lost-signals-b549b28f",
@@ -3487,7 +4475,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5K904lPUWUrAFVNGfXn3Kp",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "оксенфрі 2 втрачені сигнали"
+    ]
   },
   {
     "id": "papers-please-1a32de5f",
@@ -3498,7 +4489,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/watch?v=eiRx3_pI2lo"
+    "playlistUrl": "https://www.youtube.com/watch?v=eiRx3_pI2lo",
+    "aliases": [
+      "документи будь ласка"
+    ]
   },
   {
     "id": "penumbra-overture-13619d1c",
@@ -3510,7 +4504,10 @@
     "subtitles": "ua",
     "voice": "ua",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HzUST45MgYmInGFEOcbzZ",
-    "note": "Брав участь в озвученні цієї гри"
+    "note": "Брав участь в озвученні цієї гри",
+    "aliases": [
+      "пенумбра увертюра"
+    ]
   },
   {
     "id": "planet-of-lana-6f3bd309",
@@ -3521,7 +4518,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf51i-wzdhVxTvKUUaFexren"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf51i-wzdhVxTvKUUaFexren",
+    "aliases": [
+      "планета лани"
+    ]
   },
   {
     "id": "planet-of-lana-2-f208b16f",
@@ -3532,7 +4532,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Y78q0Lrt6R9ejSCr5__6M"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Y78q0Lrt6R9ejSCr5__6M",
+    "aliases": [
+      "планета лани 2"
+    ]
   },
   {
     "id": "plastomorphosis-a7be3db2",
@@ -3544,7 +4547,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://youtu.be/g5ezXZ8xMR4?t=2908",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "пластоморфоз"
+    ]
   },
   {
     "id": "portal-acd42ebf",
@@ -3555,7 +4561,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=145nh3xiiMc"
+    "playlistUrl": "https://www.youtube.com/watch?v=145nh3xiiMc",
+    "aliases": [
+      "портал"
+    ]
   },
   {
     "id": "portal-2-1ced8522",
@@ -3568,9 +4577,12 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=RmfRy9tQqaU",
     "note": "Складні кооп головоломки з підписниками",
-	"parent": "portal-2-coop",
-    "dlc": true,
-    "shortName": "Кастомні кооп мапи"
+    "parent": "portal-2-coop",
+    "shortName": "Кастомні кооп мапи",
+    "extra": "map",
+    "aliases": [
+      "кастомні карти портал"
+    ]
   },
   {
     "id": "portal-2-coop",
@@ -3581,7 +4593,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8R_Xkzwf2nXlN2E9qmgacC"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8R_Xkzwf2nXlN2E9qmgacC",
+    "aliases": [
+      "портал 2 кооп"
+    ]
   },
   {
     "id": "portal-2-minecraft-map-2e74ea2f",
@@ -3593,10 +4608,13 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_Qk-L5jOOTAC0vJcXeanPx",
-	"note": "Неофіційний мод",
-	"parent": "portal-2-coop",
-    "dlc": true,
-    "shortName": "Minecraft Map"
+    "note": "Неофіційний мод",
+    "parent": "portal-2-coop",
+    "shortName": "Minecraft Map",
+    "extra": "map",
+    "aliases": [
+      "мапа майнкрафт"
+    ]
   },
   {
     "id": "portal-revolution-73b7a9ab",
@@ -3609,9 +4627,12 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7J0NZTid-05A8N7025s-T1",
     "note": "Неофіційний мод з сюжетом",
-	"parent": "portal-2-coop",
-    "dlc": true,
-    "shortName": "Portal: Revolution"
+    "parent": "portal-2-coop",
+    "shortName": "Portal: Revolution",
+    "extra": "mod",
+    "aliases": [
+      "портал революція"
+    ]
   },
   {
     "id": "portal-stories-mel-2c7b8002",
@@ -3624,9 +4645,12 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7KdJg6dzN_UQRn0lJMMBDE",
     "note": "Неофіційний мод з сюжетом",
-	"parent": "portal-2-coop",
-    "dlc": true,
-    "shortName": "Portal Stories: Mel"
+    "parent": "portal-2-coop",
+    "shortName": "Portal Stories: Mel",
+    "extra": "mod",
+    "aliases": [
+      "портал історії мел"
+    ]
   },
   {
     "id": "portal-stories-vr-996b6d19",
@@ -3639,9 +4663,12 @@
     "voice": "en",
     "playlistUrl": "https://youtu.be/o-xrlK1AQ5o?t=2392",
     "note": "Неофіційний мод з сюжетом",
-	"parent": "portal-2-coop",
+    "parent": "portal-2-coop",
     "dlc": true,
-    "shortName": "Portal Stories: VR"
+    "shortName": "Portal Stories: VR",
+    "aliases": [
+      "портал історії вр"
+    ]
   },
   {
     "id": "pragmata-33ff47eb",
@@ -3653,7 +4680,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4pN5OxjvWoeu5ZvZuCmmo7",
-	"note": "На другому стрімі вже був українізатор"
+    "note": "На другому стрімі вже був українізатор",
+    "aliases": [
+      "прагмата"
+    ]
   },
   {
     "id": "prey-4f751ea9",
@@ -3665,7 +4695,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9wa1MrmFJA0RcDRRo_NhXu",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "прей"
+    ]
   },
   {
     "id": "prince-of-persia-the-lost-crown-61c5fd25",
@@ -3676,7 +4709,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf49Rgb-ybp8ld5Fw8SJzTs5"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf49Rgb-ybp8ld5Fw8SJzTs5",
+    "aliases": [
+      "принц персії втрачена корона"
+    ]
   },
   {
     "id": "prince-of-persia-the-sands-of-time-2018-5b05d2e3",
@@ -3688,7 +4724,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=20325",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "принц персії піски часу"
+    ]
   },
   {
     "id": "prince-of-persia-warrior-within-2018-d438bf66",
@@ -3700,7 +4739,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=24600",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "принц персії дух воїна"
+    ]
   },
   {
     "id": "pubg-battlegrounds-c864603d",
@@ -3711,7 +4753,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9BgYciR7njhpfCQyNCY0HH"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9BgYciR7njhpfCQyNCY0HH",
+    "aliases": [
+      "пабг"
+    ]
   },
   {
     "id": "puss-2688180c",
@@ -3722,7 +4767,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=QrnlN5BsUkA"
+    "playlistUrl": "https://www.youtube.com/watch?v=QrnlN5BsUkA",
+    "aliases": [
+      "пусс"
+    ]
   },
   {
     "id": "puzzles-for-clef",
@@ -3734,7 +4782,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf68vTxaouH73IBf5vWjX6An",
-	"note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "головоломки для клеф"
+    ]
   },
   {
     "id": "puzzles-for-clef-5d9bdec1",
@@ -3747,7 +4798,10 @@
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=ZLwuFpu9gkM",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
-	"archived":true
+    "archived": true,
+    "aliases": [
+      "головоломки для клеф"
+    ]
   },
   {
     "id": "quake-iii-arena-2018-5c67acbb",
@@ -3759,7 +4813,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://youtu.be/26WMT0mCYgA?t=17477",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "квейк 3 арена"
+    ]
   },
   {
     "id": "quantum-break-61756a59",
@@ -3770,7 +4827,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mIv7lFXe2A1ALw10sb_Cd"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mIv7lFXe2A1ALw10sb_Cd",
+    "aliases": [
+      "квантовий розлом"
+    ]
   },
   {
     "id": "rage-2-bc371511",
@@ -3781,7 +4841,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=Kd5EF9gY5cs"
+    "playlistUrl": "https://www.youtube.com/watch?v=Kd5EF9gY5cs",
+    "aliases": [
+      "рейдж 2"
+    ]
   },
   {
     "id": "ratchet-clank-2016-87952fa9",
@@ -3793,7 +4856,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7MZzlL4qR_T9X5nUIhOMvz",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "ретчет і кланк"
+    ]
   },
   {
     "id": "ratchet-clank-rift-apart-d36d1944",
@@ -3804,7 +4870,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6eRY0kK-IAkCmkdX5hCvyq"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6eRY0kK-IAkCmkdX5hCvyq",
+    "aliases": [
+      "ретчет і кланк крізь світи"
+    ]
   },
   {
     "id": "ravenlok-b4d9964e",
@@ -3815,7 +4884,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7sK_LfkMEqgf22opBgqgCl"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7sK_LfkMEqgf22opBgqgCl",
+    "aliases": [
+      "рейвенлок"
+    ]
   },
   {
     "id": "reanimal-08624b3c",
@@ -3826,7 +4898,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70L9dOfVjHXLsZWvbeRXeN"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70L9dOfVjHXLsZWvbeRXeN",
+    "aliases": [
+      "реанімал"
+    ]
   },
   {
     "id": "red-alert-2-b00988df",
@@ -3838,7 +4913,11 @@
     "subtitles": "ua",
     "voice": "completed",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EkDOMIO8-HRyPyt0R_gKm",
-    "note": "Брав участь в озвученні цієї гри"
+    "note": "Брав участь в озвученні цієї гри",
+    "aliases": [
+      "ред алерт 2",
+      "RA2"
+    ]
   },
   {
     "id": "red-dead-online-d5eb99a7",
@@ -3849,7 +4928,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=GGlfSeVAbTQ"
+    "playlistUrl": "https://www.youtube.com/watch?v=GGlfSeVAbTQ",
+    "aliases": [
+      "ред дед онлайн",
+      "RDO"
+    ]
   },
   {
     "id": "red-dead-redemption-1c8ad0b4",
@@ -3860,7 +4943,11 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bpmWfs4f4jfDbthZ4JDqU"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bpmWfs4f4jfDbthZ4JDqU",
+    "aliases": [
+      "ред дед редемпшн",
+      "RDR1"
+    ]
   },
   {
     "id": "red-dead-redemption-2-d6f504f6",
@@ -3872,7 +4959,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-M5prSt3SrOtXEy47AYBM1",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "ред дед редемпшн 2",
+      "RDR2"
+    ]
   },
   {
     "id": "remember-me-7316079b",
@@ -3883,7 +4974,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=5LyYsj9MzwM"
+    "playlistUrl": "https://www.youtube.com/watch?v=5LyYsj9MzwM",
+    "aliases": [
+      "пам'ятай мене"
+    ]
   },
   {
     "id": "resident-evil-2-remake-971fb5fd",
@@ -3895,7 +4989,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-qfqoWzM3r_qEDS-Walak2",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "резидент івел 2",
+      "RE2"
+    ]
   },
   {
     "id": "resident-evil-3-remake-52bdd0ac",
@@ -3906,7 +5004,11 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5HL2cfmZQvLPFxrCOW45ri"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5HL2cfmZQvLPFxrCOW45ri",
+    "aliases": [
+      "резидент івел 3",
+      "RE3"
+    ]
   },
   {
     "id": "resident-evil-4-remake-b941ee5a",
@@ -3917,7 +5019,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Gw4JavV9cSsLPQsSCXMkj"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Gw4JavV9cSsLPQsSCXMkj",
+    "aliases": [
+      "резидент івел 4",
+      "RE4"
+    ]
   },
   {
     "id": "resident-evil-7-04b1e55a",
@@ -3929,7 +5035,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-pZLETZPZuMSMgWwMUjfrO",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "резидент івел 7",
+      "RE7"
+    ]
   },
   {
     "id": "resident-evil-requiem-18de5184",
@@ -3941,7 +5051,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5S0UumQ_XlaEBWpjxE0QGx",
-    "note": "Українізатор з другої серії"
+    "note": "Українізатор з другої серії",
+    "aliases": [
+      "резидент івел реквієм",
+      "RE9"
+    ]
   },
   {
     "id": "resident-evil-village-5f9d4395",
@@ -3952,7 +5066,11 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5FfoWiAmXFcYWLFwLb90Lm"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5FfoWiAmXFcYWLFwLb90Lm",
+    "aliases": [
+      "резидент івел село",
+      "RE8"
+    ]
   },
   {
     "id": "rick-and-morty-virtual-rick-ality-803af719",
@@ -3964,7 +5082,10 @@
     "subtitles": "none",
     "voice": "ua",
     "playlistUrl": "https://www.youtube.com/watch?v=m8w6JkDUz2U",
-    "note": "Ми з акторами озвучки переозвучили гру поверх стріму"
+    "note": "Ми з акторами озвучки переозвучили гру поверх стріму",
+    "aliases": [
+      "рік і морті"
+    ]
   },
   {
     "id": "rime-6dc29594",
@@ -3976,7 +5097,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf41IJo7hYaCxu1RoD0ymMk9",
-    "note": "В рамках ШБТ турніру по спідранах."
+    "note": "В рамках ШБТ турніру по спідранах.",
+    "aliases": [
+      "райм"
+    ]
   },
   {
     "id": "rise-of-the-tomb-raider-6d115e03",
@@ -3988,7 +5112,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-D5G2-wIUNs0_4ITFhtmB4",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "розкрадачка гробниць лара крофт"
+    ]
   },
   {
     "id": "road-96-ad3a2b6d",
@@ -4000,7 +5127,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6gfUGMoyfBa__tZBeU_K2L",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "дорога 96"
+    ]
   },
   {
     "id": "road-96-mile-0-d4fee35b",
@@ -4011,7 +5141,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5nBYldD0NwQYTHKwnaOSWh"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5nBYldD0NwQYTHKwnaOSWh",
+    "aliases": [
+      "дорога 96 миля 0"
+    ]
   },
   {
     "id": "rocket-arena-dea7c7f2",
@@ -4022,7 +5155,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=Iby9NfgHl1A"
+    "playlistUrl": "https://www.youtube.com/watch?v=Iby9NfgHl1A",
+    "aliases": [
+      "рокет арена"
+    ]
   },
   {
     "id": "s-t-a-l-k-e-r-shadow-of-chernobyl-02da972f",
@@ -4033,7 +5169,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_FyD8Dguj8YQ7DHh9QV-4G"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_FyD8Dguj8YQ7DHh9QV-4G",
+    "aliases": [
+      "Сталкер: Shadow of Chernobyl",
+      "сталкер тінь чорнобиля"
+    ]
   },
   {
     "id": "s-t-a-l-k-e-r-clear-sky-34b9a195",
@@ -4044,7 +5184,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_6NjuzH9yLwDk0SfWx732W"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_6NjuzH9yLwDk0SfWx732W",
+    "aliases": [
+      "Сталкер: Clear Sky",
+      "сталкер чисте небо"
+    ]
   },
   {
     "id": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
@@ -4055,7 +5199,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
+    "aliases": [
+      "Сталкер 2: Heart of Chornobyl",
+      "сталкер 2 серце чорнобиля"
+    ]
   },
   {
     "id": "s-t-a-l-k-e-r-3d7c4c62",
@@ -4066,7 +5214,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-c5juURJ18eozdA_72FyWM"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-c5juURJ18eozdA_72FyWM",
+    "aliases": [
+      "Сталкер: Call of Pripyat",
+      "сталкер поклик прип'яті"
+    ]
   },
   {
     "id": "sackboy-a-big-adventure-f484040a",
@@ -4077,7 +5229,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5I6E0a_MzH-MrayrZZYHQN"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5I6E0a_MzH-MrayrZZYHQN",
+    "aliases": [
+      "секбой велика пригода"
+    ]
   },
   {
     "id": "saints-row-the-third-98576307",
@@ -4089,7 +5244,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-d6IBlaUj7U7CUTTGi9d42",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "сейнтс роу 3"
+    ]
   },
   {
     "id": "sally-face-5ad7a380",
@@ -4100,7 +5258,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-GpdSrubYtKYf316CXtJg_"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-GpdSrubYtKYf316CXtJg_",
+    "aliases": [
+      "саллі фейс"
+    ]
   },
   {
     "id": "savant-ascent-cbcecbb0",
@@ -4111,7 +5272,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=50upqDWkbEA"
+    "playlistUrl": "https://www.youtube.com/watch?v=50upqDWkbEA",
+    "aliases": [
+      "савант"
+    ]
   },
   {
     "id": "sayonara-wild-hearts-808d3042",
@@ -4122,7 +5286,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hHOIizS4XJ8jneAxUVdqN"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hHOIizS4XJ8jneAxUVdqN",
+    "aliases": [
+      "сайонара дикі серця"
+    ]
   },
   {
     "id": "scorn-60f5f06f",
@@ -4133,7 +5300,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_RMDiurL55xufSw6SaJxm"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5_RMDiurL55xufSw6SaJxm",
+    "aliases": [
+      "скорн"
+    ]
   },
   {
     "id": "scp-087-a5b866e2",
@@ -4144,7 +5314,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=Cu04SlF5bek"
+    "playlistUrl": "https://www.youtube.com/watch?v=Cu04SlF5bek",
+    "aliases": [
+      "сцп 087"
+    ]
   },
   {
     "id": "scribblenauts-unlimited-9161ad60",
@@ -4155,7 +5328,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8fe9QGu52hzcbCovFEaMdP"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8fe9QGu52hzcbCovFEaMdP",
+    "aliases": [
+      "скрібблнотс"
+    ]
   },
   {
     "id": "serious-sam-hd-the-first-encounter-cfda3fb0",
@@ -4167,7 +5343,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=jUBDcQpwwp8",
-	"note": "Стрім з підписниками"
+    "note": "Стрім з підписниками",
+    "aliases": [
+      "серйозний сем перша зустріч"
+    ]
   },
   {
     "id": "shadow-of-the-tomb-raider-82a0beee",
@@ -4178,7 +5357,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-4mAOyrkhcln8R1ggTUPv"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6-4mAOyrkhcln8R1ggTUPv",
+    "aliases": [
+      "тінь розкрадачки гробниць лара крофт"
+    ]
   },
   {
     "id": "shakedown-hawaii-bb7e8815",
@@ -4189,7 +5371,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-w3dXPT3hlQypBGfiUDdvh"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-w3dXPT3hlQypBGfiUDdvh",
+    "aliases": [
+      "шейкдаун гаваї"
+    ]
   },
   {
     "id": "shapik-the-moon-quest-9d5ef7a3",
@@ -4201,7 +5386,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6n3QIq8vaZxgRwrG3QlsX4",
-	"note": "Українська гра без тексту та озвучки"
+    "note": "Українська гра без тексту та озвучки",
+    "aliases": [
+      "шапік місячний квест"
+    ]
   },
   {
     "id": "shapik-the-quest-05d11694",
@@ -4213,7 +5401,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5kDeyVHFwHQHEvYML9hwzf",
-    "note": "Українська гра без тексту та озвучки"
+    "note": "Українська гра без тексту та озвучки",
+    "aliases": [
+      "шапік квест"
+    ]
   },
   {
     "id": "shapik-the-quest-c46630ee",
@@ -4226,7 +5417,10 @@
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/watch?v=4Tk6DDW78-s",
     "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
-	"archived": true
+    "archived": true,
+    "aliases": [
+      "шапік квест"
+    ]
   },
   {
     "id": "sheep-dog-n-wolf-12976713",
@@ -4239,7 +5433,11 @@
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_CfTiajSxN9dXpKp48KwAY",
     "note": "Перша спроба пройти гру - тепер архів",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "вівця пес і вовк",
+      "Sheep Raider"
+    ]
   },
   {
     "id": "sheep-dog-n-wolf-414b3ab6",
@@ -4251,7 +5449,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6D_TKoIxMFPg-aUMB_ZVZy",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вівця пес і вовк",
+      "Sheep Raider"
+    ]
   },
   {
     "id": "sherlock-holmes-chapter-one-3289b112",
@@ -4262,7 +5464,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5GxSZ54Fi7cYowARWbmCZe"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5GxSZ54Fi7cYowARWbmCZe",
+    "aliases": [
+      "шерлок холмс розділ перший"
+    ]
   },
   {
     "id": "sherlock-holmes-crimes-punishments-9cd90d3f",
@@ -4273,7 +5478,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4qQFYmYyFfMlRHXPs6hKpX"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4qQFYmYyFfMlRHXPs6hKpX",
+    "aliases": [
+      "шерлок холмс злочини і покарання"
+    ]
   },
   {
     "id": "sherlock-holmes-the-awakened-2023-f1bcc0b3",
@@ -4285,7 +5493,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6DX7xidtVEH0fXqZUxkozp",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "шерлок холмс пробудження"
+    ]
   },
   {
     "id": "sherlock-holmes-the-devils-daughter-75a62ecd",
@@ -4296,7 +5507,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf44x8AqGpQeqTB3RHmRD3Fz"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf44x8AqGpQeqTB3RHmRD3Fz",
+    "aliases": [
+      "шерлок холмс дочка диявола"
+    ]
   },
   {
     "id": "shrek-2-2018-2c429ba5",
@@ -4308,7 +5522,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=1610",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "шрек 2"
+    ]
   },
   {
     "id": "silent-hill-544e294d",
@@ -4319,7 +5536,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EYSk4GmsS8m1J4kdsTdpq"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4EYSk4GmsS8m1J4kdsTdpq",
+    "aliases": [
+      "сайлент хілл"
+    ]
   },
   {
     "id": "silent-hill-2018-76c84b50",
@@ -4332,7 +5552,10 @@
     "voice": "en",
     "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=11159",
     "note": "Стрім перегляду кількох ігор",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "сайлент хілл"
+    ]
   },
   {
     "id": "silent-hill-2-47aa2235",
@@ -4343,7 +5566,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5HO_YyY-mysT4y2Hn0SqgR"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5HO_YyY-mysT4y2Hn0SqgR",
+    "aliases": [
+      "сайлент хілл 2"
+    ]
   },
   {
     "id": "silent-hill-2-remake-dfcfcccb",
@@ -4354,7 +5580,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IcNYGI2QnoxCsthv3IJqf"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IcNYGI2QnoxCsthv3IJqf",
+    "aliases": [
+      "сайлент хілл 2 ремейк"
+    ]
   },
   {
     "id": "silent-hill-3-8ab501cb",
@@ -4365,7 +5594,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UY942_r2gBIrH0nGtwugy"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UY942_r2gBIrH0nGtwugy",
+    "aliases": [
+      "сайлент хілл 3"
+    ]
   },
   {
     "id": "silent-hill-4-30251e31",
@@ -4376,7 +5608,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5aucKPCbQPMYVfRVBShq7F"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5aucKPCbQPMYVfRVBShq7F",
+    "aliases": [
+      "сайлент хілл 4 кімната"
+    ]
   },
   {
     "id": "silent-hill-f-fdae1ac3",
@@ -4387,7 +5622,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "jp",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4d3A7O0QWPPpKH2PB-yNDK"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4d3A7O0QWPPpKH2PB-yNDK",
+    "aliases": [
+      "сайлент хілл ф"
+    ]
   },
   {
     "id": "silent-hill-the-short-message-fb6223a7",
@@ -4398,7 +5636,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4NnTHKk-XcvySM6A5zogYo"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4NnTHKk-XcvySM6A5zogYo",
+    "aliases": [
+      "сайлент хілл коротке повідомлення"
+    ]
   },
   {
     "id": "silent-hill-townfall-1317e0a6",
@@ -4410,7 +5651,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLac4w3S6-wxM",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "сайлент хілл таунфол"
+    ]
   },
   {
     "id": "simcity-babf50e2",
@@ -4421,7 +5665,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bi0BRMUGKyUZJZs5JV8NY"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-bi0BRMUGKyUZJZs5JV8NY",
+    "aliases": [
+      "сім сіті"
+    ]
   },
   {
     "id": "skyrim-39ad82fe",
@@ -4432,7 +5679,11 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9CsAPfj52fTBcmcnnxu9q-"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9CsAPfj52fTBcmcnnxu9q-",
+    "aliases": [
+      "скайрім",
+      "TES 5"
+    ]
   },
   {
     "id": "slender-933e8203",
@@ -4443,7 +5694,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9aNUeovwUYfq8ebmKmGiwr"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9aNUeovwUYfq8ebmKmGiwr",
+    "aliases": [
+      "слендер"
+    ]
   },
   {
     "id": "soma-c6188531",
@@ -4454,7 +5708,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_vytixDDS1Ojf-N0VkjP59"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_vytixDDS1Ojf-N0VkjP59",
+    "aliases": [
+      "сома"
+    ]
   },
   {
     "id": "sonic-adventure-dx-a2269e3a",
@@ -4465,7 +5722,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf46wJy3RhwM45Vd-jt__upU"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf46wJy3RhwM45Vd-jt__upU",
+    "aliases": [
+      "сонік адвенчер"
+    ]
   },
   {
     "id": "sonic-adventure-dx-2018-b3648d5f",
@@ -4478,7 +5738,10 @@
     "voice": "ru",
     "playlistUrl": "https://youtu.be/-Q-WUrZuGZI?t=5048",
     "note": "Враження під час 24-годинного ретромарафону 2018",
-	 "archived": true
+    "archived": true,
+    "aliases": [
+      "сонік адвенчер"
+    ]
   },
   {
     "id": "south-park-the-stick-of-truth-5ee3582d",
@@ -4490,7 +5753,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl87p0EBunF9H7SH_CdTKx5T",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "південний парк палиця істини"
+    ]
   },
   {
     "id": "south-park-the-fractured-but-whole-45ce8b77",
@@ -4502,7 +5768,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_vC79_fq12j3NhJBw7bOJj",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "південний парк фрактуред"
+    ]
   },
   {
     "id": "space-me-out-cfd5ea4a",
@@ -4514,7 +5783,10 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=1200",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "спейс мі аут"
+    ]
   },
   {
     "id": "spider-man-2018-b655fbcf",
@@ -4526,7 +5798,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=19703",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "людина павук 2"
+    ]
   },
   {
     "id": "spider-man-homecoming-vr-experience-b67aa132",
@@ -4537,7 +5812,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=2P0N1-6WzsY"
+    "playlistUrl": "https://www.youtube.com/watch?v=2P0N1-6WzsY",
+    "aliases": [
+      "людина павук повернення додому"
+    ]
   },
   {
     "id": "split-fiction-e48bd905",
@@ -4549,7 +5827,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4TZjahqMDNPk8S72nO6yYj",
-    "note": "Українізатор з 2 серії"
+    "note": "Українізатор з 2 серії",
+    "aliases": [
+      "спліт фікшн"
+    ]
   },
   {
     "id": "spongebob-squarepants-battle-for-bikini-bottom-93aceeaa",
@@ -4561,7 +5842,11 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6uyioJRQAnfHFwUzeTKsFT",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "губка боб квадратні штани",
+      "спанч боб"
+    ]
   },
   {
     "id": "spyro-reignited-trilogy-b7d9d350",
@@ -4573,7 +5858,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6cl_HK_AKrfbjQUNg_Yb-F",
-    "note": "Пройдено лише першу гру з трилогії"
+    "note": "Пройдено лише першу гру з трилогії",
+    "aliases": [
+      "спайро трилогія"
+    ]
   },
   {
     "id": "star-wars-jedi-fallen-order-52e1687a",
@@ -4585,7 +5873,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8PmXWTwhi-4keiO_3Tblm_",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "зоряні війни джедай полеглий орден"
+    ]
   },
   {
     "id": "star-wars-jedi-survivor-4428f028",
@@ -4596,7 +5887,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5sXh_tpCl379guMW0SQJoB"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5sXh_tpCl379guMW0SQJoB",
+    "aliases": [
+      "зоряні війни джедай вцілілий"
+    ]
   },
   {
     "id": "star-wars-outlaws-0707374a",
@@ -4607,7 +5901,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6rXQEvuwj8Ip9W1_xaYDBb"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6rXQEvuwj8Ip9W1_xaYDBb",
+    "aliases": [
+      "зоряні війни вигнанці"
+    ]
   },
   {
     "id": "starfield-76f96781",
@@ -4619,7 +5916,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6UOYR0v1iqRhYX0Cao_wjQ",
-    "note": "Українізатор з'явився з 2 серії"
+    "note": "Українізатор з'явився з 2 серії",
+    "aliases": [
+      "старфілд"
+    ]
   },
   {
     "id": "stray-eb4aa038",
@@ -4630,7 +5930,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6p9eqLYwj8fA8_0pgSLCnd"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6p9eqLYwj8fA8_0pgSLCnd",
+    "aliases": [
+      "стрей",
+      "кіт"
+    ]
   },
   {
     "id": "streets-of-rage-003e267b",
@@ -4641,7 +5945,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=yOhU6uWageE&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk"
+    "playlistUrl": "https://www.youtube.com/watch?v=yOhU6uWageE&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk",
+    "aliases": [
+      "вулиці люті"
+    ]
   },
   {
     "id": "streets-of-rage-2-3b869dcb",
@@ -4652,7 +5959,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=7eif99dEGZY&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk"
+    "playlistUrl": "https://www.youtube.com/watch?v=7eif99dEGZY&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk",
+    "aliases": [
+      "вулиці люті 2"
+    ]
   },
   {
     "id": "streets-of-rage-3-f648fb39",
@@ -4663,7 +5973,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=D9bBQHd8t8A&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk"
+    "playlistUrl": "https://www.youtube.com/watch?v=D9bBQHd8t8A&list=PLU_j-pKRjWf52B2Oj5rcKaRrpvQzb21wk",
+    "aliases": [
+      "вулиці люті 3"
+    ]
   },
   {
     "id": "streets-of-rage-4-47c31f95",
@@ -4674,7 +5987,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLEWNYtykb-QU"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLEWNYtykb-QU",
+    "aliases": [
+      "вулиці люті 4"
+    ]
   },
   {
     "id": "suicide-guy-ff5442ce",
@@ -4685,7 +6001,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=j4gNwplMfjw"
+    "playlistUrl": "https://www.youtube.com/watch?v=j4gNwplMfjw",
+    "aliases": [
+      "суїсайд гай"
+    ]
   },
   {
     "id": "super-hostile-12-inferno-mines-pad0n-mik787-207c5a56",
@@ -4697,9 +6016,13 @@
     "subtitles": "en",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl__dZpbRLM0Rl8G_0duK9OR",
-	"parent": "minecraft-2016-bd636ad9",
-    "dlc": true,
-    "shortName": "Super Hostile #12 – Inferno Mines (карта)"
+    "parent": "minecraft-2016-bd636ad9",
+    "shortName": "Super Hostile #12 – Inferno Mines",
+    "extra": "map",
+    "aliases": [
+      "Майнкрафт: Super Hostile #12 – Inferno Mines (карта)",
+      "супер хостайл інферно майнс"
+    ]
   },
   {
     "id": "super-hostile-14-waking-up-minecraft-mik787-325e4901",
@@ -4711,9 +6034,13 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PL36B0D5098B2BA717",
-	"parent": "minecraft-2016-bd636ad9",
-    "dlc": true,
-    "shortName": "Super Hostile #14 – Waking Up (карта)"
+    "parent": "minecraft-2016-bd636ad9",
+    "shortName": "Super Hostile #14 – Waking Up",
+    "extra": "map",
+    "aliases": [
+      "Майнкрафт: Super Hostile #14 – Waking Up (карта)",
+      "супер хостайл пробудження"
+    ]
   },
   {
     "id": "super-seducer-2-a60205ca",
@@ -4724,7 +6051,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=jDPrKT-_3Ls"
+    "playlistUrl": "https://www.youtube.com/watch?v=jDPrKT-_3Ls",
+    "aliases": [
+      "супер спокусник 2"
+    ]
   },
   {
     "id": "superfighters-deluxe-e6ea3f29",
@@ -4735,7 +6065,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=TzPerWlSh9Q"
+    "playlistUrl": "https://www.youtube.com/watch?v=TzPerWlSh9Q",
+    "aliases": [
+      "суперфайтерс"
+    ]
   },
   {
     "id": "superhot-76aaf3d2",
@@ -4747,7 +6080,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_v8RoV0Uzga4U8Td9UIJfV",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "суперхот"
+    ]
   },
   {
     "id": "superliminal-a8780d07",
@@ -4759,7 +6095,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9hwsX_4P5ul4hLrYOWB4bQ",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "суперлімінал"
+    ]
   },
   {
     "id": "syobon-no-action-9581ed6a",
@@ -4770,7 +6109,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Z7M6aLxPXiXLppOFiHb23"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9Z7M6aLxPXiXLppOFiHb23",
+    "aliases": [
+      "котячий маріо",
+      "Cat Mario"
+    ]
   },
   {
     "id": "tales-from-the-borderlands-telltale-game-series-c870ec1c",
@@ -4782,7 +6125,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8xxpCbYtjzJvR8Zf3r-9m1",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "історії бордерлендс"
+    ]
   },
   {
     "id": "tales-of-monkey-island-b71862a8",
@@ -4793,7 +6139,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Lex_euIWbOxAz2CMEiHQ8"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6Lex_euIWbOxAz2CMEiHQ8",
+    "aliases": [
+      "історії мавпячого острова"
+    ]
   },
   {
     "id": "the-awesome-adventures-of-captain-spirit-49a6a0d7",
@@ -4804,7 +6153,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=4S5XbbosPKs"
+    "playlistUrl": "https://www.youtube.com/watch?v=4S5XbbosPKs",
+    "aliases": [
+      "пригоди капітана духа"
+    ]
   },
   {
     "id": "the-beginners-guide-e70b7606",
@@ -4815,7 +6167,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-mYU_7Av8ThkZ6_9pLsAKD"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-mYU_7Av8ThkZ6_9pLsAKD",
+    "aliases": [
+      "посібник для початківців"
+    ]
   },
   {
     "id": "the-callisto-protocol-e40912f7",
@@ -4826,7 +6181,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sOIwJe7m9IWQv4Sus5ZKH"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sOIwJe7m9IWQv4Sus5ZKH",
+    "aliases": [
+      "протокол каллісто"
+    ]
   },
   {
     "id": "the-casting-of-frank-stone-b03186a0",
@@ -4837,7 +6195,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4OpqVXkI0XzgkBE6AVEhC6"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4OpqVXkI0XzgkBE6AVEhC6",
+    "aliases": [
+      "кастинг френка стоуна"
+    ]
   },
   {
     "id": "the-conjuring-house-804416d5",
@@ -4848,7 +6209,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=SZZRxnHaRes"
+    "playlistUrl": "https://www.youtube.com/watch?v=SZZRxnHaRes",
+    "aliases": [
+      "будинок закляття"
+    ]
   },
   {
     "id": "the-dark-pictures-house-of-ashes-1565df58",
@@ -4859,7 +6223,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60QycxKCq3_bP9TRMLaRSN"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60QycxKCq3_bP9TRMLaRSN",
+    "aliases": [
+      "темні картини дім попелу"
+    ]
   },
   {
     "id": "the-dark-pictures-little-hope-c4245845",
@@ -4870,7 +6237,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UtqMXe4jzjbZl0JmI7bDl"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7UtqMXe4jzjbZl0JmI7bDl",
+    "aliases": [
+      "темні картини маленька надія"
+    ]
   },
   {
     "id": "the-dark-pictures-man-of-medan-e2504048",
@@ -4882,7 +6252,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8MpjAN5Uvo4KNl1l03nb70",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "темні картини людина з медану"
+    ]
   },
   {
     "id": "the-dark-pictures-the-devil-in-me-15be9752",
@@ -4893,7 +6266,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5MAKciy2cLZmY8OIHrUBDM"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5MAKciy2cLZmY8OIHrUBDM",
+    "aliases": [
+      "темні картини диявол у мені"
+    ]
   },
   {
     "id": "the-elder-scrolls-iv-oblivion-remastered-a611b5bd",
@@ -4905,7 +6281,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60ukdG7Vd6NeuQ3iZ8WcwW",
-    "note": "Українізатор в другому стрімі"
+    "note": "Українізатор в другому стрімі",
+    "aliases": [
+      "облівіон ремастер",
+      "TES 4"
+    ]
   },
   {
     "id": "the-escapists-76fd64aa",
@@ -4916,7 +6296,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=sIksmj4Fgpg"
+    "playlistUrl": "https://www.youtube.com/watch?v=sIksmj4Fgpg",
+    "aliases": [
+      "втікачі"
+    ]
   },
   {
     "id": "the-forest-549224f3",
@@ -4927,7 +6310,11 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=fM1eYCNAyyw"
+    "playlistUrl": "https://www.youtube.com/watch?v=fM1eYCNAyyw",
+    "aliases": [
+      "ліс",
+      "зе форест"
+    ]
   },
   {
     "id": "the-gardens-between-c432237c",
@@ -4938,7 +6325,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=XYkTkENVIEQ"
+    "playlistUrl": "https://www.youtube.com/watch?v=XYkTkENVIEQ",
+    "aliases": [
+      "сади між світами"
+    ]
   },
   {
     "id": "the-invincible-b09c073e",
@@ -4949,7 +6339,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-XmVx0GveGaI25-CJl6_r"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5-XmVx0GveGaI25-CJl6_r",
+    "aliases": [
+      "непереможний"
+    ]
   },
   {
     "id": "the-jackbox-party-pack-da1c510b",
@@ -4961,7 +6354,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf56YiA3gbNr-ZKNxJXwiCRF",
-    "note": "Перші стріми (2020) російською, після появи українізатора в 2023 - рідною"
+    "note": "Перші стріми (2020) російською, після появи українізатора в 2023 - рідною",
+    "aliases": [
+      "джекбокс"
+    ]
   },
   {
     "id": "the-last-guardian-e5d44d97",
@@ -4972,7 +6368,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4b9wUC6VSl2PLK1fwHp981"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4b9wUC6VSl2PLK1fwHp981",
+    "aliases": [
+      "останній вартовий"
+    ]
   },
   {
     "id": "the-last-of-us-7b2440a4",
@@ -4984,7 +6383,12 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ngLdM5_b20MxW2GUPeEUn",
-    "note": "Ремейк"
+    "note": "Ремейк",
+    "aliases": [
+      "Останні з нас Part I (2022)",
+      "останні з нас 1",
+      "TLOU 1"
+    ]
   },
   {
     "id": "the-last-of-us-2-02aafc8b",
@@ -4996,7 +6400,12 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf76mnGAI6NMIrs9sL7kdUe7",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Останні з нас Part II",
+      "останні з нас 2",
+      "TLOU 2"
+    ]
   },
   {
     "id": "the-last-of-us-2019-160823f4",
@@ -5009,7 +6418,12 @@
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9moLqK6vnlZq2r4pyLILTP",
     "note": "Старе перше проходження, тепер архівне",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "Останні з нас (2013)",
+      "останні з нас 2013",
+      "TLOU"
+    ]
   },
   {
     "id": "the-long-dark-f8673aa0",
@@ -5020,7 +6434,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=t96jgHOf-Xk"
+    "playlistUrl": "https://www.youtube.com/watch?v=t96jgHOf-Xk",
+    "aliases": [
+      "довга темрява"
+    ]
   },
   {
     "id": "the-looker-4c8aaf75",
@@ -5031,7 +6448,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ZLLH9AO_AyFSFw7QgmJRL"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6ZLLH9AO_AyFSFw7QgmJRL",
+    "aliases": [
+      "лукер"
+    ]
   },
   {
     "id": "the-medium-9af8f9eb",
@@ -5042,7 +6462,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7vPWo-6ryXxgLpG5czYdoY"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7vPWo-6ryXxgLpG5czYdoY",
+    "aliases": [
+      "медіум"
+    ]
   },
   {
     "id": "the-outer-worlds-a815946e",
@@ -5053,7 +6476,10 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-nOXaCOZwX7foNOH0y69yQ"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-nOXaCOZwX7foNOH0y69yQ",
+    "aliases": [
+      "зовнішні світи"
+    ]
   },
   {
     "id": "the-quarry-cdc64864",
@@ -5064,7 +6490,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4yQZE3B-kwu1FdDCY1aSGq"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4yQZE3B-kwu1FdDCY1aSGq",
+    "aliases": [
+      "кар'єр"
+    ]
   },
   {
     "id": "the-safe-place-7ef93989",
@@ -5075,7 +6504,10 @@
     "status": "unfinished",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LB3ElkSMkjyEgnr1BizKh"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LB3ElkSMkjyEgnr1BizKh",
+    "aliases": [
+      "безпечне місце"
+    ]
   },
   {
     "id": "the-simpsons-hit-run-df751193",
@@ -5086,7 +6518,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IgJiIz_lVOW9CRa_5APDT"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7IgJiIz_lVOW9CRa_5APDT",
+    "aliases": [
+      "сімпсони"
+    ]
   },
   {
     "id": "the-simpsons-hit-run-2018-b555a2fb",
@@ -5099,7 +6534,10 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=P5W81SWg2iQ",
     "note": "Враження під час 24-годинного ретромарафону 2018",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "сімпсони"
+    ]
   },
   {
     "id": "the-sims-4-37f71c9c",
@@ -5110,7 +6548,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "none",
-    "playlistUrl": "https://www.youtube.com/watch?v=cwN4Kbultbs"
+    "playlistUrl": "https://www.youtube.com/watch?v=cwN4Kbultbs",
+    "aliases": [
+      "сімс 4"
+    ]
   },
   {
     "id": "the-sinking-city-e467ea8c",
@@ -5122,7 +6563,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf60Bpxm7aT7T62iD807RynQ",
-    "note": "Через невелику залученість глядачів допройшов гру сам"
+    "note": "Через невелику залученість глядачів допройшов гру сам",
+    "aliases": [
+      "місто що тоне"
+    ]
   },
   {
     "id": "the-sinking-city-2-d0a15a25",
@@ -5134,7 +6578,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLaOZVBtazZM4",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "місто що тоне 2"
+    ]
   },
   {
     "id": "the-stanley-parable-cd3f63a9",
@@ -5147,7 +6594,10 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_ttkFxLfS9k4jIbyLiaOoY",
     "note": "Старе перше проходження, тепер архівне",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "притча про стенлі"
+    ]
   },
   {
     "id": "the-stanley-parable-ultra-deluxe-5ee698ac",
@@ -5158,7 +6608,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5n_eLniRFoDICsZ4KXY7Lj"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5n_eLniRFoDICsZ4KXY7Lj",
+    "aliases": [
+      "притча про стенлі ультра делюкс"
+    ]
   },
   {
     "id": "the-vanishing-of-ethan-carter-dba9af4d",
@@ -5169,7 +6622,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=Up_CwIaVP1I"
+    "playlistUrl": "https://www.youtube.com/watch?v=Up_CwIaVP1I",
+    "aliases": [
+      "зникнення ітана картера"
+    ]
   },
   {
     "id": "the-very-organized-thief-a7016cca",
@@ -5180,7 +6636,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=D5ll-zKji4Y"
+    "playlistUrl": "https://www.youtube.com/watch?v=D5ll-zKji4Y",
+    "aliases": [
+      "дуже організований злодій"
+    ]
   },
   {
     "id": "the-walking-dead-400-days-402c83b7",
@@ -5194,7 +6653,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=JZBmIUKl_yU&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
     "parent": "the-walking-dead-season-one-9c01fd64",
     "dlc": true,
-    "shortName": "400 Days"
+    "shortName": "400 Days",
+    "aliases": [
+      "ходячі мерці 400 днів"
+    ]
   },
   {
     "id": "the-walking-dead-a-new-frontier-79f68397",
@@ -5205,7 +6667,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=35RmGZrqWII&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
+    "playlistUrl": "https://www.youtube.com/watch?v=35RmGZrqWII&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "aliases": [
+      "ходячі мерці новий рубіж"
+    ]
   },
   {
     "id": "the-walking-dead-michonne-5121b80f",
@@ -5218,8 +6683,11 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=K35V_kiqvLc&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
     "parent": "the-walking-dead-season-two-ea7f1dd2",
-	"dlc": true,
-    "shortName": "Michonne"
+    "dlc": true,
+    "shortName": "Michonne",
+    "aliases": [
+      "ходячі мерці мішон"
+    ]
   },
   {
     "id": "the-walking-dead-season-one-9c01fd64",
@@ -5230,7 +6698,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "aliases": [
+      "ходячі мерці сезон 1"
+    ]
   },
   {
     "id": "the-walking-dead-season-two-ea7f1dd2",
@@ -5241,7 +6712,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=jn6DqpRAj6k&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
+    "playlistUrl": "https://www.youtube.com/watch?v=jn6DqpRAj6k&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "aliases": [
+      "ходячі мерці сезон 2"
+    ]
   },
   {
     "id": "the-walking-dead-the-final-season-8eff225f",
@@ -5252,7 +6726,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=dk9fKu2CsVA&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73"
+    "playlistUrl": "https://www.youtube.com/watch?v=dk9fKu2CsVA&list=PLo0GuC5uNXl8pqQqfWfkHdHpe7eux0s73",
+    "aliases": [
+      "ходячі мерці фінальний сезон"
+    ]
   },
   {
     "id": "the-witcher-bb8c8013",
@@ -5264,7 +6741,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9c-Bnjw_azGQ7NHVmvLRxG",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Відьмак",
+      "відьмак 1"
+    ]
   },
   {
     "id": "the-witcher-2-06fee4af",
@@ -5276,7 +6757,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8UtfJUmGLDiQaqGUiqF6Ac",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Відьмак 2: Assassins of Kings",
+      "відьмак 2 вбивці королів"
+    ]
   },
   {
     "id": "the-witcher-3-remastered-e00bcb22",
@@ -5288,7 +6773,11 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLNztWZaw7z3E",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Відьмак 3: Wild Hunt — Remastered",
+      "відьмак 3 дикий гін ремастер"
+    ]
   },
   {
     "id": "the-witcher-3-wild-hunt-b6ca9532",
@@ -5300,7 +6789,11 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/watch?v=Z_sej-8TZPs",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "Відьмак 3: Wild Hunt",
+      "відьмак 3 дикий гін"
+    ]
   },
   {
     "id": "the-witness-7bb6d51e",
@@ -5311,7 +6804,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6PfkxiXLcYv0geBeJzd7oh"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6PfkxiXLcYv0geBeJzd7oh",
+    "aliases": [
+      "свідок"
+    ]
   },
   {
     "id": "the-wolf-among-us-3eff8c5c",
@@ -5323,7 +6819,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-5h9w_ipr5rDN-wRZ2ZCEw",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вовк серед нас"
+    ]
   },
   {
     "id": "thief-simulator-436648f6",
@@ -5335,7 +6834,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://youtu.be/UbPZAHj03Ck?t=7224",
-    "note": "Стрім перегляду кількох ігор"
+    "note": "Стрім перегляду кількох ігор",
+    "aliases": [
+      "симулятор злодія"
+    ]
   },
   {
     "id": "this-war-of-mine-2015-2bf3fb34",
@@ -5348,7 +6850,10 @@
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/watch?v=a3GRlfbHnhA",
     "note": "Старі перші враження, архів",
-    "archived": true
+    "archived": true,
+    "aliases": [
+      "ця війна моя"
+    ]
   },
   {
     "id": "this-war-of-mine-2020-25ccaf4d",
@@ -5359,7 +6864,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf73z0Ku5uObCy4Cwu7-lSaH"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf73z0Ku5uObCy4Cwu7-lSaH",
+    "aliases": [
+      "ця війна моя"
+    ]
   },
   {
     "id": "through-the-nightmares-a6f3597f",
@@ -5371,7 +6879,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://youtu.be/l8c4AcLvMZg?t=3214",
-    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "крізь кошмари"
+    ]
   },
   {
     "id": "through-the-woods-15a3bd28",
@@ -5383,7 +6894,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf42coCR2AAyOgdcjNj7tezs",
-    "note": "Українізатор встановлено після першої години гри"
+    "note": "Українізатор встановлено після першої години гри",
+    "aliases": [
+      "крізь ліс"
+    ]
   },
   {
     "id": "timeloop-sink-again-beach-c2551559",
@@ -5394,7 +6908,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6XtNAvnwGwZGbAaN_aanFR"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6XtNAvnwGwZGbAaN_aanFR",
+    "aliases": [
+      "петля часу"
+    ]
   },
   {
     "id": "to-the-moon-7d086d1b",
@@ -5406,7 +6923,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9pMXb1gfKSTD2wXNdt0rGJ",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "на місяць"
+    ]
   },
   {
     "id": "tomato-way-0f2f8ef9",
@@ -5417,7 +6937,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/watch?v=cS_hu_B2bxQ"
+    "playlistUrl": "https://www.youtube.com/watch?v=cS_hu_B2bxQ",
+    "aliases": [
+      "томатний шлях"
+    ]
   },
   {
     "id": "tomb-raider-2013-0718ec6c",
@@ -5429,7 +6952,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8gdklaLWUgHCO6KZ_4fs7l",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "розкрадачка гробниць лара крофт"
+    ]
   },
   {
     "id": "tony-hawks-pro-skater-1-2-0efbc0b1",
@@ -5440,7 +6966,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7PwvSGO1lJHhRWrXcJwd80"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7PwvSGO1lJHhRWrXcJwd80",
+    "aliases": [
+      "тоні хоук скейтборд"
+    ]
   },
   {
     "id": "tukoni-forest-keepers-b7c181fe",
@@ -5452,7 +6981,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLbEXQ8iXfDXs",
-	"note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "туконі лісові хранителі"
+    ]
   },
   {
     "id": "twelve-oclock-785f842d",
@@ -5464,7 +6996,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://youtu.be/g5ezXZ8xMR4?t=870",
-    "note":"Був членом журі на Indie Cup Ukraine, де оглядав українські демки"
+    "note": "Був членом журі на Indie Cup Ukraine, де оглядав українські демки",
+    "aliases": [
+      "дванадцята година"
+    ]
   },
   {
     "id": "twenty-second-history-from-underground-kharkiv-5f97311a",
@@ -5475,7 +7010,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "ua",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4tFXEoXl2PXahfF7RPF47y"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4tFXEoXl2PXahfF7RPF47y",
+    "aliases": [
+      "історії підземного харкова"
+    ]
   },
   {
     "id": "uncharted-1-drakes-fortune-1037294d",
@@ -5487,7 +7025,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7gMRmkuMK5POsvPA6314Sr",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "анчартед доля дрейка"
+    ]
   },
   {
     "id": "uncharted-2-among-thieves-8be0f87b",
@@ -5499,7 +7040,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4m45D3QKbbHSKqxdT20mE9",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "анчартед 2 серед злодіїв"
+    ]
   },
   {
     "id": "uncharted-3-drakes-deception-099ddc92",
@@ -5510,7 +7054,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hyjiuDG7TXuUMTahOL0By"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4hyjiuDG7TXuUMTahOL0By",
+    "aliases": [
+      "анчартед 3 обман дрейка"
+    ]
   },
   {
     "id": "uncharted-4-a-thiefs-end-452a3f15",
@@ -5521,7 +7068,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sg04MY_0gNpIbHkpfJEv8"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6sg04MY_0gNpIbHkpfJEv8",
+    "aliases": [
+      "анчартед 4 кінець злодія"
+    ]
   },
   {
     "id": "uncharted-the-lost-legacy-9fc2742e",
@@ -5532,7 +7082,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mebB9LBflAhaCtnILHnuT"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5mebB9LBflAhaCtnILHnuT",
+    "aliases": [
+      "анчартед втрачена спадщина"
+    ]
   },
   {
     "id": "undertale-80aeb8ed",
@@ -5544,7 +7097,10 @@
     "subtitles": "ru",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-NFzRMVO2xDpho2Z-8PHM-",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "андертейл"
+    ]
   },
   {
     "id": "unravel-dffff9cb",
@@ -5555,7 +7111,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9EK9a3T0RG8riGCcKWFcws"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9EK9a3T0RG8riGCcKWFcws",
+    "aliases": [
+      "анравел"
+    ]
   },
   {
     "id": "unravel-two-4aa8c7e5",
@@ -5566,8 +7125,12 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70AAgOUScORReOE7Bvpxlm"
-  },  {
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf70AAgOUScORReOE7Bvpxlm",
+    "aliases": [
+      "анравел 2"
+    ]
+  },
+  {
     "id": "until-dawn-remake-2024-02b9c80e",
     "name": "Until Dawn Remake (2024)",
     "year": 2024,
@@ -5576,7 +7139,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dUYiOyxySPY-kEqHnN93H"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4dUYiOyxySPY-kEqHnN93H",
+    "aliases": [
+      "до світанку ремейк"
+    ]
   },
   {
     "id": "untitled-goose-game-c089a1f7",
@@ -5587,7 +7153,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=9cCPC7hUZuo"
+    "playlistUrl": "https://www.youtube.com/watch?v=9cCPC7hUZuo",
+    "aliases": [
+      "гра про гусака"
+    ]
   },
   {
     "id": "valiant-hearts-the-great-war-95bec847",
@@ -5599,7 +7168,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl_ImF9x9l-AHskENnM8LTVw",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "відважні серця велика війна"
+    ]
   },
   {
     "id": "vampire-the-masquerade-bloodlines-2-023ff767",
@@ -5610,7 +7182,10 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6yiwIIHwCFyGD1MoPjNXFT"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6yiwIIHwCFyGD1MoPjNXFT",
+    "aliases": [
+      "вампір маскарад бладлайнс 2"
+    ]
   },
   {
     "id": "vampyr-910aef2f",
@@ -5622,7 +7197,10 @@
     "subtitles": "en",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4HMZFUPSrwi79wG-GZaG7p",
-    "note": "Виявив згодом, що видавець гри дуже любить росіян і вирішив не продовжувати далі"
+    "note": "Виявив згодом, що видавець гри дуже любить росіян і вирішив не продовжувати далі",
+    "aliases": [
+      "вампір"
+    ]
   },
   {
     "id": "verlet-swing-adaba018",
@@ -5633,7 +7211,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=VE_4hdkxBgc"
+    "playlistUrl": "https://www.youtube.com/watch?v=VE_4hdkxBgc",
+    "aliases": [
+      "верлет свінг"
+    ]
   },
   {
     "id": "viewfinder-7c0143bb",
@@ -5644,7 +7225,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LrJlsgr1NoliVwCoG1oYG"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf7LrJlsgr1NoliVwCoG1oYG",
+    "aliases": [
+      "видошукач"
+    ]
   },
   {
     "id": "virginia-eb8fb97f",
@@ -5656,7 +7240,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl__xsYDmaYRLs1pg7PBBsAP",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вірджинія"
+    ]
   },
   {
     "id": "warcraft-3-reforged-da9c1238",
@@ -5667,7 +7254,10 @@
     "status": "unfinished",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5YmnsqaikZ0AKvWQNDPmVG"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5YmnsqaikZ0AKvWQNDPmVG",
+    "aliases": [
+      "варкрафт 3 рефорджед"
+    ]
   },
   {
     "id": "warcraft-iii-2018-b6b87555",
@@ -5679,7 +7269,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=27521",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "варкрафт 3"
+    ]
   },
   {
     "id": "watch-dogs-2-ab9687f4",
@@ -5691,7 +7284,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl83tPs-g1P6tVYWLf_uO9dr",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вотч догс 2"
+    ]
   },
   {
     "id": "way-496ccc27",
@@ -5702,7 +7298,10 @@
     "status": "impressions",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=YGxapuJpaJk"
+    "playlistUrl": "https://www.youtube.com/watch?v=YGxapuJpaJk",
+    "aliases": [
+      "шлях"
+    ]
   },
   {
     "id": "we-are-eva-136e90f2",
@@ -5714,7 +7313,10 @@
     "subtitles": "ua",
     "voice": "none",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5G6T70AiR_QkJQBsxpmOSI",
-	"note": "Українська гра без озвучки"
+    "note": "Українська гра без озвучки",
+    "aliases": [
+      "ми ева"
+    ]
   },
   {
     "id": "we-were-here-224d6780",
@@ -5725,7 +7327,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=zVh0oTgIC_0&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb"
+    "playlistUrl": "https://www.youtube.com/watch?v=zVh0oTgIC_0&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
+    "aliases": [
+      "ві вер хір"
+    ]
   },
   {
     "id": "we-were-here-forever-4-e4bb7761",
@@ -5736,7 +7341,10 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5fRRhEjwz866pQxvHuN9R_"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5fRRhEjwz866pQxvHuN9R_",
+    "aliases": [
+      "ві вер хір форевер"
+    ]
   },
   {
     "id": "we-were-here-together-a824d656",
@@ -5747,7 +7355,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=VIWA_cz3zB8&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb"
+    "playlistUrl": "https://www.youtube.com/watch?v=VIWA_cz3zB8&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
+    "aliases": [
+      "ві вер хір тугезер"
+    ]
   },
   {
     "id": "we-were-here-too-19717bfd",
@@ -5758,7 +7369,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=2fsMWqkCO_A&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb"
+    "playlistUrl": "https://www.youtube.com/watch?v=2fsMWqkCO_A&list=PLU_j-pKRjWf7o0Lxy7Sy0TrUAFPm8ZDkb",
+    "aliases": [
+      "ві вер хір ту"
+    ]
   },
   {
     "id": "what-remains-of-edith-finch-d8e30988",
@@ -5770,7 +7384,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-MZgZkszh4Obd5YDtQvyCk",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "що залишилося від едіт фінч"
+    ]
   },
   {
     "id": "witch-it-eb65d18f",
@@ -5781,7 +7398,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=gRiyo7pn8T4"
+    "playlistUrl": "https://www.youtube.com/watch?v=gRiyo7pn8T4",
+    "aliases": [
+      "відьомські хованки"
+    ]
   },
   {
     "id": "wolfenstein-the-new-order-063b1d70",
@@ -5793,7 +7413,10 @@
     "subtitles": "ru",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl9-hjqfBOSIa_gSgMhHYD27",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "вольфенштайн новий порядок"
+    ]
   },
   {
     "id": "world-of-warcraft-c975e511",
@@ -5804,7 +7427,11 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/watch?v=UcUiuAMuh9c"
+    "playlistUrl": "https://www.youtube.com/watch?v=UcUiuAMuh9c",
+    "aliases": [
+      "світ варкрафту",
+      "WoW"
+    ]
   },
   {
     "id": "world-war-z-8bba89f4",
@@ -5815,7 +7442,10 @@
     "status": "impressions",
     "subtitles": "ru",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=aP3XI-Mgr0k"
+    "playlistUrl": "https://www.youtube.com/watch?v=aP3XI-Mgr0k",
+    "aliases": [
+      "світова війна зет"
+    ]
   },
   {
     "id": "youtubers-life-9910a1d4",
@@ -5826,7 +7456,10 @@
     "status": "unfinished",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HxRnFFyGy2u97zPphK1wo"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl8HxRnFFyGy2u97zPphK1wo",
+    "aliases": [
+      "життя ютубера"
+    ]
   },
   {
     "id": "zanzarah-the-hidden-portal-2018-8eed126a",
@@ -5838,7 +7471,10 @@
     "subtitles": "ru",
     "voice": "ru",
     "playlistUrl": "https://youtu.be/P5W81SWg2iQ?t=10588",
-    "note": "Враження під час 24-годинного ретромарафону 2018"
+    "note": "Враження під час 24-годинного ретромарафону 2018",
+    "aliases": [
+      "занзара прихований портал"
+    ]
   },
   {
     "id": "game-655c8a14",
@@ -5850,7 +7486,10 @@
     "subtitles": "ua",
     "voice": "en",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLo0GuC5uNXl-F5qFn_cQWbEl_KlMNO-S9",
-    "note": ""
+    "note": "",
+    "aliases": [
+      "Cryostasis Sleep of Reason"
+    ]
   },
   {
     "id": "harry-potter-and-the-goblet-of-fire-b9ae2bab",
@@ -5861,7 +7500,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4PaNghlPrSzPhXmPym-gNL"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf4PaNghlPrSzPhXmPym-gNL",
+    "aliases": [
+      "Гаррі Поттер and the Goblet of Fire",
+      "гаррі поттер і келих вогню"
+    ]
   },
   {
     "id": "harry-potter-and-the-order-of-the-phoenix-4240059e",
@@ -5872,7 +7515,11 @@
     "status": "completed",
     "subtitles": "en",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5i61bWGMT-fDywTJUSnfx5"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf5i61bWGMT-fDywTJUSnfx5",
+    "aliases": [
+      "Гаррі Поттер and the Order of the Phoenix",
+      "гаррі поттер і орден фенікса"
+    ]
   },
   {
     "id": "freddi-fish-91e3c073",
@@ -5883,7 +7530,10 @@
     "status": "completed",
     "subtitles": "ru",
     "voice": "ru",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CPsg8UKZp998Qtlql8mQl"
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLU_j-pKRjWf6CPsg8UKZp998Qtlql8mQl",
+    "aliases": [
+      "рибка фредді"
+    ]
   },
   {
     "id": "alan-wake-the-signal-cf0812e6",
@@ -5898,7 +7548,11 @@
     "parent": "alan-wake-b9d564f7",
     "dlc": true,
     "shortName": "The Signal",
-	"note": "Обидва DLC пройдені в рамках одного стріму"
+    "note": "Обидва DLC пройдені в рамках одного стріму",
+    "aliases": [
+      "Алан Вейк: The Signal",
+      "сигнал"
+    ]
   },
   {
     "id": "alan-wake-the-writer-df13bb16",
@@ -5913,7 +7567,11 @@
     "parent": "alan-wake-b9d564f7",
     "dlc": true,
     "shortName": "The Writer",
-	"note": "Обидва DLC пройдені в рамках одного стріму"
+    "note": "Обидва DLC пройдені в рамках одного стріму",
+    "aliases": [
+      "Алан Вейк: The Writer",
+      "письменник"
+    ]
   },
   {
     "id": "alan-wake-s-american-nightmare-4e15ff1a",
@@ -5924,7 +7582,11 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=3Bya8Xym5xA&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-"
+    "playlistUrl": "https://www.youtube.com/watch?v=3Bya8Xym5xA&list=PLU_j-pKRjWf7IWkx33JFCEyPv0a4joNM-",
+    "aliases": [
+      "Алан Вейк American Nightmare",
+      "алан вейк американський кошмар"
+    ]
   },
   {
     "id": "metro-exodus-the-two-colonels-9c21fa2e",
@@ -5938,7 +7600,11 @@
     "playlistUrl": "https://www.youtube.com/watch?v=vR57YVyEQRY&list=PLo0GuC5uNXl-xt4BXBcuMq9pkYt-iaoob",
     "parent": "metro-exodus-dlc-6cc9f09f",
     "dlc": true,
-    "shortName": "The Two Colonels"
+    "shortName": "The Two Colonels",
+    "aliases": [
+      "Метро Exodus: The Two Colonels",
+      "два полковники"
+    ]
   },
   {
     "id": "control-the-foundation-54049562",
@@ -5952,7 +7618,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=UaCf5iJx9R8&list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
     "parent": "control-74d79d40",
     "dlc": true,
-    "shortName": "The Foundation"
+    "shortName": "The Foundation",
+    "aliases": [
+      "фундамент"
+    ]
   },
   {
     "id": "control-awe-223b1e76",
@@ -5966,7 +7635,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=oFEc4EkRXHA&list=PLU_j-pKRjWf77b3zIJLEtdTFUqZooflEw",
     "parent": "control-74d79d40",
     "dlc": true,
-    "shortName": "AWE"
+    "shortName": "AWE",
+    "aliases": [
+      "контроль аномальні події"
+    ]
   },
   {
     "id": "outlast-whistleblower-480b6cae",
@@ -5980,7 +7652,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=lw4WjVpoVJE&list=PLo0GuC5uNXl8erl23fRPyQX6brxqB1SZs",
     "parent": "outlast-9a886a24",
     "dlc": true,
-    "shortName": "Whistleblower"
+    "shortName": "Whistleblower",
+    "aliases": [
+      "викривач"
+    ]
   },
   {
     "id": "doom-eternal-the-ancient-gods-part-one-c1efc5d2",
@@ -5994,7 +7669,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=RQDvCuv0KfI&list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
     "parent": "doom-eternal-7577aa68",
     "dlc": true,
-    "shortName": "The Ancient Gods – Part One"
+    "shortName": "The Ancient Gods – Part One",
+    "aliases": [
+      "стародавні боги частина 1"
+    ]
   },
   {
     "id": "doom-eternal-the-ancient-gods-part-two-4241fda8",
@@ -6008,7 +7686,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=4jClXlwtGys&list=PLU_j-pKRjWf5oQxNT24_kt8M3mfogV0Fg",
     "parent": "doom-eternal-7577aa68",
     "dlc": true,
-    "shortName": "The Ancient Gods – Part Two"
+    "shortName": "The Ancient Gods – Part Two",
+    "aliases": [
+      "стародавні боги частина 2"
+    ]
   },
   {
     "id": "little-nightmares-the-depths-0d7ce195",
@@ -6022,7 +7703,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=smADgnmZkyQ&list=PLo0GuC5uNXl8uksYc5-6pja7pJ27ErGQz",
     "parent": "little-nightmares-832358d8",
     "dlc": true,
-    "shortName": "Secrets of the Maw"
+    "shortName": "Secrets of the Maw",
+    "aliases": [
+      "таємниці пащі"
+    ]
   },
   {
     "id": "resident-evil-7-biohazard-banned-footage-ce5e2814",
@@ -6036,7 +7720,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=MYomCwVBjHA&list=PLo0GuC5uNXl-pZLETZPZuMSMgWwMUjfrO",
     "parent": "resident-evil-7-04b1e55a",
     "dlc": true,
-    "shortName": "Banned Footage Vol 1"
+    "shortName": "Banned Footage Vol 1",
+    "aliases": [
+      "заборонені записи 1"
+    ]
   },
   {
     "id": "assassin-s-creed-origins-the-hidden-ones-c09d65d0",
@@ -6050,7 +7737,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=fs8ZyiTBAyQ&list=PLo0GuC5uNXl_-0BRniARzq9We6vmjcnU9",
     "parent": "assassins-creed-origins-56f2db9e",
     "dlc": true,
-    "shortName": "The Hidden Ones"
+    "shortName": "The Hidden Ones",
+    "aliases": [
+      "приховані"
+    ]
   },
   {
     "id": "marvel-s-spider-man-the-heist-18a6449a",
@@ -6064,7 +7754,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=OwR8qur281A&list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
     "parent": "marvels-spider-man-9c44446a",
     "dlc": true,
-    "shortName": "The Heist"
+    "shortName": "The Heist",
+    "aliases": [
+      "пограбування"
+    ]
   },
   {
     "id": "marvel-s-spider-man-turf-wars-8b8a9a37",
@@ -6078,7 +7771,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=nMqAL6KhXlo&list=PLo0GuC5uNXl9228vz40jG63PN7KDsRzqG",
     "parent": "marvels-spider-man-9c44446a",
     "dlc": true,
-    "shortName": "Turf Wars"
+    "shortName": "Turf Wars",
+    "aliases": [
+      "війни за територію"
+    ]
   },
   {
     "id": "the-last-of-us-part-i-left-behind-5587a943",
@@ -6092,7 +7788,11 @@
     "playlistUrl": "https://www.youtube.com/watch?v=Vra_9qn09l8&list=PLU_j-pKRjWf6ngLdM5_b20MxW2GUPeEUn",
     "parent": "the-last-of-us-7b2440a4",
     "dlc": true,
-    "shortName": "Left Behind"
+    "shortName": "Left Behind",
+    "aliases": [
+      "Останні з нас Part I: Left Behind",
+      "залишені позаду"
+    ]
   },
   {
     "id": "the-last-of-us-left-behind-103aeedc",
@@ -6108,7 +7808,11 @@
     "dlc": true,
     "shortName": "Left Behind",
     "archived": true,
-    "note": "Старе перше проходження, тепер архівне"
+    "note": "Старе перше проходження, тепер архівне",
+    "aliases": [
+      "Останні з нас: Left Behind",
+      "залишені позаду"
+    ]
   },
   {
     "id": "layers-of-fear-inheritance-b8848618",
@@ -6122,7 +7826,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=4dB9ZC1VX8M&list=PLo0GuC5uNXl_H2bhJbAQ8EaD1k6S0std0",
     "parent": "layers-of-fear-fd248362",
     "dlc": true,
-    "shortName": "Inheritance"
+    "shortName": "Inheritance",
+    "aliases": [
+      "спадщина"
+    ]
   },
   {
     "id": "life-is-strange-before-the-storm-farewell-2072c106",
@@ -6136,7 +7843,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=TqTjBU-2DwM&list=PLU_j-pKRjWf5FzvCw1qQw7PGnCc2jvzLR",
     "parent": "life-is-strange-before-the-storm-7098ed53",
     "dlc": true,
-    "shortName": "Farewell"
+    "shortName": "Farewell",
+    "aliases": [
+      "прощання"
+    ]
   },
   {
     "id": "ghost-of-tsushima-iki-island-59d5f662",
@@ -6150,7 +7860,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=JZHjWexAsjk&list=PLU_j-pKRjWf7OKMHRW_n1MoPd5QxRfnV6",
     "parent": "ghost-of-tsushima-9d5bbef1",
     "dlc": true,
-    "shortName": "Iki Island"
+    "shortName": "Iki Island",
+    "aliases": [
+      "острів ікі"
+    ]
   },
   {
     "id": "lake-season-s-greetings-3f61bb82",
@@ -6164,7 +7877,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=bq5C8uFOLFw&list=PLU_j-pKRjWf7oQUMyofnQWGCp1qy_DjsP",
     "parent": "lake-a1505da5",
     "dlc": true,
-    "shortName": "Season’s Greetings"
+    "shortName": "Season’s Greetings",
+    "aliases": [
+      "святкові привітання"
+    ]
   },
   {
     "id": "to-the-moon-sigmund-minisode-1-holiday-special-dda34a38",
@@ -6178,7 +7894,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=gGG-B3htak8&list=PLo0GuC5uNXl9pMXb1gfKSTD2wXNdt0rGJ",
     "parent": "to-the-moon-7d086d1b",
     "dlc": true,
-    "shortName": "Sigmund Minisode 1"
+    "shortName": "Sigmund Minisode 1",
+    "aliases": [
+      "зігмунд мініепізод 1"
+    ]
   },
   {
     "id": "to-the-moon-sigmund-minisode-2-holiday-special-2a4931d3",
@@ -6192,7 +7911,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=-LUqnp3BncI",
     "parent": "to-the-moon-7d086d1b",
     "dlc": true,
-    "shortName": "Sigmund Minisode 2"
+    "shortName": "Sigmund Minisode 2",
+    "aliases": [
+      "зігмунд мініепізод 2"
+    ]
   },
   {
     "id": "s-t-a-l-k-e-r-2-cost-of-hope-76e30c11",
@@ -6206,7 +7928,11 @@
     "playlistUrl": "https://www.youtube.com/watch?v=51fYvyXgkTE&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
     "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
     "dlc": true,
-    "shortName": "Cost of Hope"
+    "shortName": "Cost of Hope",
+    "aliases": [
+      "Сталкер 2: Cost of Hope",
+      "ціна надії"
+    ]
   },
   {
     "id": "s-t-a-l-k-e-r-2-stories-untold-bbc4db68",
@@ -6220,7 +7946,11 @@
     "playlistUrl": "https://www.youtube.com/watch?v=lZfYF8BRcDA&list=PLU_j-pKRjWf7Hr4q8SxmhUHjk0OEw0Koj",
     "parent": "s-t-a-l-k-e-r-2-heart-of-chornobyl-6e35721a",
     "dlc": true,
-    "shortName": "Stories Untold"
+    "shortName": "Stories Untold",
+    "aliases": [
+      "Сталкер 2: Stories Untold",
+      "нерозказані історії"
+    ]
   },
   {
     "id": "the-sinking-city-2-the-holloway-manor-7c178f41",
@@ -6234,7 +7964,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=qtwic4dWVAs&list=PLaOZVBtazZM4",
     "parent": "the-sinking-city-2-d0a15a25",
     "dlc": true,
-    "shortName": "The Holloway Manor"
+    "shortName": "The Holloway Manor",
+    "aliases": [
+      "маєток холловей"
+    ]
   },
   {
     "id": "astro-bot-speedrun-levels-5dce4d67",
@@ -6248,7 +7981,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=vtSEZGnpwY0&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
     "parent": "astro-bot-7bbf20cc",
     "extra": "update",
-    "shortName": "Speedrun Levels"
+    "shortName": "Speedrun Levels",
+    "aliases": [
+      "рівні на швидкість"
+    ]
   },
   {
     "id": "astro-bot-winter-wonder-78cdd63b",
@@ -6262,7 +7998,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=RRrbOh6ZOMM&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
     "parent": "astro-bot-7bbf20cc",
     "extra": "update",
-    "shortName": "Winter Wonder"
+    "shortName": "Winter Wonder",
+    "aliases": [
+      "зимове диво"
+    ]
   },
   {
     "id": "astro-bot-vicious-void-galaxy-25e8c273",
@@ -6276,7 +8015,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=RRrbOh6ZOMM&list=PLU_j-pKRjWf7uR2cEEdpq_aMK4hQWn0lT",
     "parent": "astro-bot-7bbf20cc",
     "extra": "update",
-    "shortName": "Vicious Void Galaxy"
+    "shortName": "Vicious Void Galaxy",
+    "aliases": [
+      "галактика порожнечі"
+    ]
   },
   {
     "id": "sherlock-holmes-chapter-one-dlc-7d62e99b",
@@ -6290,7 +8032,10 @@
     "playlistUrl": "https://www.youtube.com/watch?v=PsIC5As4i5k&list=PLU_j-pKRjWf5GxSZ54Fi7cYowARWbmCZe",
     "parent": "sherlock-holmes-chapter-one-3289b112",
     "dlc": true,
-    "shortName": "Mycroft’s Pride"
+    "shortName": "Mycroft’s Pride",
+    "aliases": [
+      "гордість майкрофта"
+    ]
   },
   {
     "id": "half-life-2-episode-one-ee70dd6d",
@@ -6301,7 +8046,12 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=8rF-CFp0vSM&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n"
+    "playlistUrl": "https://www.youtube.com/watch?v=8rF-CFp0vSM&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
+    "aliases": [
+      "Халф Лайф 2: Episode One",
+      "халф лайф 2 епізод 1",
+      "HL2 EP1"
+    ]
   },
   {
     "id": "half-life-2-episode-two-d5607af7",
@@ -6312,7 +8062,12 @@
     "status": "completed",
     "subtitles": "ua",
     "voice": "en",
-    "playlistUrl": "https://www.youtube.com/watch?v=EaRFEoYvOEc&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n"
+    "playlistUrl": "https://www.youtube.com/watch?v=EaRFEoYvOEc&list=PLU_j-pKRjWf4EETHS8QDElTW7gsIfaJ6n",
+    "aliases": [
+      "Халф Лайф 2: Episode Two",
+      "халф лайф 2 епізод 2",
+      "HL2 EP2"
+    ]
   },
   {
     "id": "kingdom-come-deliverance-ii-20c8720e",
@@ -6323,6 +8078,10 @@
     "status": "impressions",
     "subtitles": "ua",
     "voice": "cz",
-    "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr"
+    "playlistUrl": "https://www.youtube.com/watch?v=jfQp21cg2fk&list=PLU_j-pKRjWf6PPUD93bnrngWn04EM7bsr",
+    "aliases": [
+      "кінгдом кам деліверенс 2",
+      "KCD2"
+    ]
   }
 ]
